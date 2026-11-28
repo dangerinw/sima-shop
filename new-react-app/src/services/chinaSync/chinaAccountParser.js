@@ -430,20 +430,25 @@ export function calculateTieredPrice(rmbPrice, config = {}) {
   let activeMarkupPercent = 0;
 
   if (rawThb < 500) {
-    // ไอดีที่ต่ำกว่า 500 บาท บวกเพิ่ม 50 บาท
+    // ไอดีต่ำกว่า 500 + 50 บาท
     profitTHB = 50;
     priceTHB = Math.round((rawThb + 50) / 10) * 10;
     activeMarkupPercent = rawThb > 0 ? Math.round((50 / rawThb) * 100) : 0;
-  } else if (rawThb <= 1000) {
-    // ไอดีที่ 500 - 1000 บาท บวกเพิ่ม 100 บาท
+  } else if (rawThb < 1000) {
+    // ต่ำกว่า 1000 + 100 บาท
     profitTHB = 100;
     priceTHB = Math.round((rawThb + 100) / 10) * 10;
     activeMarkupPercent = rawThb > 0 ? Math.round((100 / rawThb) * 100) : 0;
-  } else {
-    // ไอดีที่มากกว่า 1000 บาท คิด 10%
+  } else if (rawThb < 100000) {
+    // ต่ำกว่า 100000 + 10%
     activeMarkupPercent = 10;
     profitTHB = Math.round(rawThb * 0.10);
     priceTHB = Math.round((rawThb * 1.10) / 10) * 10;
+  } else {
+    // มากกว่า 100000 + 13%
+    activeMarkupPercent = 13;
+    profitTHB = Math.round(rawThb * 0.13);
+    priceTHB = Math.round((rawThb * 1.13) / 10) * 10;
   }
 
   const multiplier = rawThb > 0 ? priceTHB / rawThb : 1.10;

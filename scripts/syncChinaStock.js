@@ -432,20 +432,25 @@ function calculateTieredPrice(rmbPrice) {
   let activeMarkupPercent = 0;
 
   if (rawThb < 500) {
-    // ไอดีที่ต่ำกว่า 500 บาท บวกเพิ่ม 50 บาท
+    // ไอดีต่ำกว่า 500 + 50 บาท
     profitTHB = 50;
     priceTHB = Math.round((rawThb + 50) / 10) * 10;
     activeMarkupPercent = rawThb > 0 ? Math.round((50 / rawThb) * 100) : 0;
-  } else if (rawThb <= 1000) {
-    // ไอดีที่ 500 - 1000 บาท บวกเพิ่ม 100 บาท
+  } else if (rawThb < 1000) {
+    // ต่ำกว่า 1000 + 100 บาท
     profitTHB = 100;
     priceTHB = Math.round((rawThb + 100) / 10) * 10;
     activeMarkupPercent = rawThb > 0 ? Math.round((100 / rawThb) * 100) : 0;
-  } else {
-    // ไอดีที่มากกว่า 1000 บาท คิด 10%
+  } else if (rawThb < 100000) {
+    // ต่ำกว่า 100000 + 10%
     activeMarkupPercent = 10;
     profitTHB = Math.round(rawThb * 0.10);
     priceTHB = Math.round((rawThb * 1.10) / 10) * 10;
+  } else {
+    // มากกว่า 100000 + 13%
+    activeMarkupPercent = 13;
+    profitTHB = Math.round(rawThb * 0.13);
+    priceTHB = Math.round((rawThb * 1.13) / 10) * 10;
   }
 
   const multiplier = rawThb > 0 ? priceTHB / rawThb : 1.10;
@@ -500,13 +505,51 @@ function httpRequest(url, method, payload, customHeaders = {}) {
 const SOURCES = [
   { key: 'xgkk', name: 'XueGaoKK (Link 4)', origin: 'https://xuegaokk.ayxds.com', type: 'ayxds' },
   { key: 'xf', name: 'XF Shop (Link 1)', origin: 'https://xf.ayxds.com', type: 'ayxds' },
-  { key: 'xmgg', name: 'XMGG Shop (Link 3)', origin: 'https://xmgg.ayxds.com', type: 'ayxds' }
+  { key: 'xmgg', name: 'XMGG Shop (Link 3)', origin: 'https://xmgg.ayxds.com', type: 'ayxds' },
+  { key: 'yyy', name: 'YiYou Shop (Link 2)', origin: 'https://www.yyyxkch.com', type: 'yyy' },
+  { key: 'xf_jc', name: 'Xiafei JCDianwan (Link 5)', origin: 'https://xiafei.jcdianwan.com', type: 'xiafei' }
 ];
 
 async function fetchSourcePage(src, page, retries = 2) {
   for (let attempt = 0; attempt <= retries; attempt++) {
     try {
-      if (src.type === 'yyy') {
+      if (src.type === 'xiafei') {
+        const res = await httpRequest('https://xiafei.jcdianwan.com/api/goods/front/goods/list', 'POST', {
+          sortField: 'goods_sort',
+          sortFlag: 'DESC',
+          pageNum: page,
+          pageSize: 50,
+          gameId: '7',
+          pages: 0,
+          keyword: '',
+          goodsStatus: '',
+          goodsType: '',
+          salePriceStart: '',
+          salePriceEnd: '',
+          subsiteCode: '',
+          tagIdList: []
+        }, {
+          'Accept': 'application/json, text/plain, */*',
+          'Origin': 'https://xiafei.jcdianwan.com',
+          'Referer': 'https://xiafei.jcdianwan.com/goods/list?id=7',
+          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36',
+          'Cookie': '_c_WBKFRo=fbI8jDsspOcYT08wWiH4McdJnSv7TejaWZUCoNm0; cw_conversation=eyJhbGciOiJIUzI1NiJ9.eyJzb3VyY2VfaWQiOiI1N2UyNzI5YS0zOTRkLTRiZWMtYmVjNS0wZGE1YWY5MmMwZjIiLCJpbmJveF9pZCI6MiwiZXhwIjoxODExNDIwNjg1LCJpYXQiOjE3OTU4Njg2ODV9.J5yhTfpQwjayllFSEZRIdzQCDfsINFk6XzoEdkSqe98; acw_tc=2ff6089717958787908013582e04fdc2ea1735a7307cd61b0016f878a6; cdn_sec_tc=2ff6089717958787908013582e04fdc2ea1735a7307cd61b0016f878a6; acw_sc__v3=6b0af50132e7037c6f8786e218bc6dda70b550c0'
+        });
+        if (res.data?.list) {
+          return {
+            total: res.data.total,
+            last_page: Math.ceil((res.data.total || 0) / 50),
+            data: (res.data.list || []).map(x => ({
+              id: x.id,
+              bianhao: x.goodsCode || String(x.id),
+              title: x.goodsName,
+              shoujia: x.salePrice,
+              img: x.fileIdList && x.fileIdList.length > 0 ? `https://static.jcdianwan.com/${x.fileIdList[0]}?x-oss-process=image/resize,w_800,m_lfit` : '',
+              fileIdList: x.fileIdList
+            }))
+          };
+        }
+      } else if (src.type === 'yyy') {
         const res = await httpRequest('https://www.yyyxkch.com/api/goods_list', 'POST', {
           page,
           limit: 20,
@@ -551,7 +594,7 @@ async function fetchSourcePage(src, page, retries = 2) {
 
 async function syncCycle() {
   console.log(`\n======================================================`);
-  console.log(`[${new Date().toLocaleString()}] 🚀 เริ่มต้นรอบซิงค์สต็อกไอดีจีน 4 แพลตฟอร์มพาร์ทเนอร์ (Multi-Source Engine)...`);
+  console.log(`[${new Date().toLocaleString()}] 🚀 เริ่มต้นรอบซิงค์สต็อกไอดีจีน 5 แพลตฟอร์มพาร์ทเนอร์ (Multi-Source Engine)...`);
   
   if (fetchAll && fs.existsSync(CONFIG.outputPath)) {
     try {
@@ -630,8 +673,6 @@ async function syncCycle() {
 
           const rmbPrice = Number(item.shoujia || 0);
           const priceInfo = calculateTieredPrice(rmbPrice);
-          // Exclude Chinese accounts under 500 THB
-          if (priceInfo.priceTHB < 500) return;
           const rawTitle = item.title || 'PUBG PC Steam Account';
 
           let rankTierTh = 'แรงค์ Tier 3 (Rank Ready Plus)';

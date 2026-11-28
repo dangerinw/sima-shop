@@ -14,9 +14,10 @@ const CN_ID_MAP = {
 };
 
 const SOURCES = [
-  { key: 'xgkk', name: 'XueGaoKK (Link 4)', origin: 'https://xuegaokk.ayxds.com' },
-  { key: 'xf', name: 'XF Shop (Link 1)', origin: 'https://xf.ayxds.com' },
-  { key: 'xmgg', name: 'XMGG Shop (Link 3)', origin: 'https://xmgg.ayxds.com' }
+  { key: 'xgkk', name: 'XueGaoKK (Link 4)', origin: 'https://xuegaokk.ayxds.com', type: 'ayxds' },
+  { key: 'xf', name: 'XF Shop (Link 1)', origin: 'https://xf.ayxds.com', type: 'ayxds' },
+  { key: 'xmgg', name: 'XMGG Shop (Link 3)', origin: 'https://xmgg.ayxds.com', type: 'ayxds' },
+  { key: 'xf_jc', name: 'Xiafei (JCDianwan)', origin: 'https://xiafei.jcdianwan.com', type: 'xiafei' }
 ];
 
 function extractCleanCode(rawBianhao, id) {
@@ -31,6 +32,44 @@ function extractCleanCode(rawBianhao, id) {
 
 async function fetchSourceItems(src, page = 1) {
   try {
+    if (src.type === 'xiafei') {
+      const res = await fetch('https://xiafei.jcdianwan.com/api/goods/front/goods/list', {
+        method: 'POST',
+        headers: {
+          'Accept': 'application/json, text/plain, */*',
+          'Content-Type': 'application/json;charset=UTF-8',
+          'Origin': 'https://xiafei.jcdianwan.com',
+          'Referer': 'https://xiafei.jcdianwan.com/goods/list?id=7',
+          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36',
+          'Cookie': '_c_WBKFRo=fbI8jDsspOcYT08wWiH4McdJnSv7TejaWZUCoNm0; cw_conversation=eyJhbGciOiJIUzI1NiJ9.eyJzb3VyY2VfaWQiOiI1N2UyNzI5YS0zOTRkLTRiZWMtYmVjNS0wZGE1YWY5MmMwZjIiLCJpbmJveF9pZCI6MiwiZXhwIjoxODExNDIwNjg1LCJpYXQiOjE3OTU4Njg2ODV9.J5yhTfpQwjayllFSEZRIdzQCDfsINFk6XzoEdkSqe98; acw_tc=2ff6089717958787908013582e04fdc2ea1735a7307cd61b0016f878a6; cdn_sec_tc=2ff6089717958787908013582e04fdc2ea1735a7307cd61b0016f878a6; acw_sc__v3=6b0af50132e7037c6f8786e218bc6dda70b550c0'
+        },
+        body: JSON.stringify({
+          sortField: 'goods_sort',
+          sortFlag: 'DESC',
+          pageNum: page,
+          pageSize: 20,
+          gameId: '7',
+          pages: 0,
+          keyword: '',
+          goodsStatus: '',
+          goodsType: '',
+          salePriceStart: '',
+          salePriceEnd: '',
+          subsiteCode: '',
+          tagIdList: []
+        })
+      });
+      if (!res.ok) return [];
+      const json = await res.json();
+      return (json.list || []).map(x => ({
+        id: x.id,
+        bianhao: x.goodsCode || String(x.id),
+        title: x.goodsName,
+        shoujia: x.salePrice,
+        img: x.fileIdList && x.fileIdList.length > 0 ? `https://static.jcdianwan.com/${x.fileIdList[0]}?x-oss-process=image/resize,w_800,m_lfit` : ''
+      }));
+    }
+
     const res = await fetch('https://fzht.xuxug.com/api/api/newShangpinList', {
       method: 'POST',
       headers: {
@@ -101,16 +140,16 @@ module.exports = async function handler(req, res) {
         if (rawThb < 500) {
           priceTHB = Math.round((rawThb + 50) / 10) * 10;
           activeMarkup = rawThb > 0 ? Math.round((50 / rawThb) * 100) : 0;
-        } else if (rawThb <= 1000) {
+        } else if (rawThb < 1000) {
           priceTHB = Math.round((rawThb + 100) / 10) * 10;
           activeMarkup = rawThb > 0 ? Math.round((100 / rawThb) * 100) : 0;
-        } else {
+        } else if (rawThb < 100000) {
           priceTHB = Math.round((rawThb * 1.10) / 10) * 10;
           activeMarkup = 10;
+        } else {
+          priceTHB = Math.round((rawThb * 1.13) / 10) * 10;
+          activeMarkup = 13;
         }
-
-        // Exclude Chinese accounts under 500 THB
-        if (priceTHB < 500) continue;
 
         // Cross-shop deduplication key to eliminate duplicate listings
         let dedupKey = '';

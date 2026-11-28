@@ -15,6 +15,11 @@ export const getSourceUrl = (acc) => {
     return 'https://xiafei.jcdianwan.com/goods/detail?id=53';
   }
 
+  // Xiafei Marketplace Goods (Link 5)
+  if (sourceKey === 'xf_jc' || sourceShop.includes('xiafei') || idStr.startsWith('cn-xfjc') || bianhao.startsWith('xfjc')) {
+    return rawId ? `https://xiafei.jcdianwan.com/goods/detail?id=${rawId}` : 'https://xiafei.jcdianwan.com/goods/list?id=7';
+  }
+
   // YYYXKCH (Link 2)
   if (sourceKey === 'yyy' || sourceShop.includes('yiyou') || idStr.startsWith('cn-yyy') || idStr.startsWith('yyy-')) {
     return rawId ? `https://www.yyyxkch.com/#/pages/detail/index?id=${rawId}` : 'https://www.yyyxkch.com/';
