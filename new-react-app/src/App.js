@@ -200,40 +200,52 @@ function App() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [storeSettings.useCloudDb, storeSettings.supabaseUrl, storeSettings.supabaseAnonKey]);
 
-  // Track sold IDs locally so China accounts persist sold state without saving 43MB JSON
+  // Purge any legacy falsely marked sold IDs from local storage
   const [soldAccountIds, setSoldAccountIds] = useState(() => {
     try {
-      const saved = localStorage.getItem('sima_sold_ids');
-      return saved ? JSON.parse(saved) : [];
+      localStorage.removeItem('sima_sold_ids');
+      return [];
     } catch (_) {
       return [];
     }
   });
 
-  useEffect(() => {
-    try {
-      localStorage.setItem('sima_sold_ids', JSON.stringify(soldAccountIds));
-    } catch (_) {}
-  }, [soldAccountIds]);
-
   // Live Real-Time Stock Refresh State & Controls
   const [isStockRefreshing, setIsStockRefreshing] = useState(false);
   const [lastStockUpdated, setLastStockUpdated] = useState(() => new Date());
 
-  // Dynamic Tiered Price Markup Calculator for CN accounts
+  // Dynamic Tiered Price Markup Calculator for CN accounts (Universal 4-Tier Rates)
   const calculateCnPricing = useCallback((acc) => {
     if (!acc.rmbPrice) return acc;
-    const rawThb = Number(acc.rmbPrice) * Number(storeSettings.chinaCnyRateThb || 5.2);
-    const rawVnd = Number(acc.rmbPrice) * Number(storeSettings.chinaCnyRateVnd || 3700);
-    let activeMarkup = Number(storeSettings.chinaMarkupPercent || 10);
-    if ((storeSettings.chinaMarkupMode || 'tiered') === 'tiered') {
-      const threshold = Number(storeSettings.chinaMarkupThreshold || 100000);
-      activeMarkup = rawThb < threshold
-        ? Number(storeSettings.chinaMarkupTier1Percent ?? 10)
-        : Number(storeSettings.chinaMarkupTier2Percent ?? 13);
+    const rawRmb = Number(acc.rmbPrice || 0);
+    const rawThb = rawRmb * Number(storeSettings.chinaCnyRateThb || 5.2);
+    const rawVnd = rawRmb * Number(storeSettings.chinaCnyRateVnd || 3700);
+
+    let priceTHB = 0;
+    let profitTHB = 0;
+    let activeMarkup = 0;
+
+    if (rawThb < 500) {
+      profitTHB = 50;
+      priceTHB = Math.round((rawThb + 50) / 10) * 10;
+      activeMarkup = rawThb > 0 ? Math.round((50 / rawThb) * 100) : 0;
+    } else if (rawThb < 1000) {
+      profitTHB = 100;
+      priceTHB = Math.round((rawThb + 100) / 10) * 10;
+      activeMarkup = rawThb > 0 ? Math.round((100 / rawThb) * 100) : 0;
+    } else if (rawThb < 100000) {
+      activeMarkup = 10;
+      profitTHB = Math.round(rawThb * 0.10);
+      priceTHB = Math.round((rawThb * 1.10) / 10) * 10;
+    } else {
+      activeMarkup = 13;
+      profitTHB = Math.round(rawThb * 0.13);
+      priceTHB = Math.round((rawThb * 1.13) / 10) * 10;
     }
-    const priceTHB = Math.round((rawThb * (1 + activeMarkup / 100)) / 10) * 10;
-    const priceVND = Math.round((rawVnd * (1 + activeMarkup / 100)) / 1000) * 1000;
+
+    const multiplier = rawThb > 0 ? priceTHB / rawThb : 1.10;
+    const priceVND = Math.round((rawVnd * multiplier) / 1000) * 1000;
+
     return {
       ...acc,
       priceTHB,
@@ -241,15 +253,10 @@ function App() {
       originalPriceTHB: Math.round(priceTHB * 1.15),
       originalPriceVND: Math.round(priceVND * 1.15),
       markupAppliedPercent: activeMarkup,
-      profitTHB: Math.round(rawThb * (activeMarkup / 100)),
-      isSold: soldAccountIds.includes(acc.id)
+      profitTHB,
+      isSold: Boolean(acc.isSold || soldAccountIds.includes(acc.id))
     };
   }, [
-    storeSettings.chinaMarkupMode,
-    storeSettings.chinaMarkupThreshold,
-    storeSettings.chinaMarkupTier1Percent,
-    storeSettings.chinaMarkupTier2Percent,
-    storeSettings.chinaMarkupPercent,
     storeSettings.chinaCnyRateThb,
     storeSettings.chinaCnyRateVnd,
     soldAccountIds

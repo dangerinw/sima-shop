@@ -129,7 +129,7 @@ export default function AccountModal({
   const [loadingDetailImg, setLoadingDetailImg] = useState(false);
   const [detailImages, setDetailImages] = useState([]);
   const [coverImg, setCoverImg] = useState('');
-  const [isSoldOut, setIsSoldOut] = useState(Boolean(account?.isSold));
+  const isSoldOut = Boolean(account?.isSold);
 
   // Determine if account is pulled from external API vs posted by our shop
   const isApiStock = Boolean(
@@ -168,8 +168,6 @@ export default function AccountModal({
     setCopiedText(false);
     setIsLightboxOpen(false);
     setLightboxZoom('fit');
-    setIsSoldOut(Boolean(account.isSold));
-
     const initialCover = account.coverImg || account.images?.[0] || '';
     setCoverImg(initialCover);
 
@@ -179,7 +177,7 @@ export default function AccountModal({
     // Default to detail screenshot if available, else cover
     setActiveTab(initialDetails.length > 0 ? 'detail' : 'cover');
 
-    // If Chinese account and missing detail screenshots, fetch live from serverless proxy
+    // If Chinese account and missing detail screenshots, attempt fetching live from serverless proxy
     // (Exclude Xiafei direct packages and smurf accounts which already have authentic images & stock)
     const isPackageOrSmurf = account.isSmurf || account.category === 'smurf' || account.isCustomLocal || String(account.id).startsWith('CN-XF53') || String(account.id).startsWith('CN-SMURF');
     if (account.region === 'cn' && !isPackageOrSmurf && initialDetails.length === 0) {
@@ -191,14 +189,7 @@ export default function AccountModal({
       const queryUrl = `/api/china-details?bianhao=${encodeURIComponent(targetCode)}&id=${encodeURIComponent(targetId)}&source=${encodeURIComponent(targetSource)}`;
 
       fetch(queryUrl)
-        .then((r) => {
-          if (r.status === 404) {
-            setIsSoldOut(true);
-            onMarkSold && onMarkSold(account.id);
-            return null;
-          }
-          return r.ok ? r.json() : null;
-        })
+        .then((r) => (r.ok ? r.json() : null))
         .then((data) => {
           setLoadingDetailImg(false);
           if (data && data.success) {
@@ -214,16 +205,17 @@ export default function AccountModal({
             } else {
               setActiveTab('cover');
             }
-          } else if (data && data.success === false) {
-            setIsSoldOut(true);
-            onMarkSold && onMarkSold(account.id);
+          } else {
+            // Keep existing cover image and available status! Never mark sold out on image fetch failure.
+            setActiveTab('cover');
           }
         })
         .catch(() => {
           setLoadingDetailImg(false);
+          setActiveTab('cover');
         });
     }
-  }, [account, onMarkSold]);
+  }, [account]);
 
   // Handle ESC key to close lightbox or modal
   useEffect(() => {
