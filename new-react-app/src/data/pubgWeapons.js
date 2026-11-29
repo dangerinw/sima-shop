@@ -1,5 +1,5 @@
 // PUBG Base Weapons Catalog & Matcher
-// Allows filtering accounts by base weapon model (e.g. AUG, ACE32, M24, Dragunov) regardless of specific skins.
+// Uses 100% authentic default stock PUBG weapon renders (without skins) from official PUBG assets.
 
 export const WEAPON_CATEGORIES = [
   { id: 'all', name_en: 'All Weapons', name_th: 'ทั้งหมด (ทุกปืน)', icon: '🔥' },
@@ -11,14 +11,14 @@ export const WEAPON_CATEGORIES = [
 ];
 
 export const PUBG_BASE_WEAPONS = [
-  // AR (Assault Rifles)
+  // ==================== AR (Assault Rifles) ====================
   {
     id: 'w-aug',
     name: 'AUG',
     thaiName: 'AUG (อ็อก)',
     category: 'ar',
     categoryLabel: 'AR',
-    localIcon: '/images/filter/items/b66a5570-ae59-4798-82d3-975de4b44bcb.png',
+    localIcon: '/images/weapons/aug.png',
     keywords: ['aug', 'อ็อก', 'อ๊อก', 'มิโนทอร์', 'นีออนดรีม', 'กระทิงทอง', 'ระเบิดศึก', 'minotaur', 'neon dream', 'bumper blaster', 'g-dragon', 'gd-aug'],
     matchRegex: /\baug\b|อ็อก|อ๊อก|มิโนทอร์|นีออน|กระทิงทอง|minotaur|neon dream/i
   },
@@ -28,7 +28,7 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'ACE32 (เอซีอี)',
     category: 'ar',
     categoryLabel: 'AR',
-    localIcon: '/images/filter/items/c2434a76-165a-46db-85b1-0df7e0bfc9a7.png',
+    localIcon: '/images/weapons/ace32.png',
     keywords: ['ace32', 'ace', 'เอซีอี', 'เอซ32', 'demon hunter', 'demon touch', "demon's touch", 'เดมอน', 'สัมผัสอสูร'],
     matchRegex: /\bace\b|\bace32\b|เอซีอี|demon hunter|demon touch|สัมผัสอสูร|เดมอนทัช/i
   },
@@ -38,7 +38,7 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'M416 (เอ็ม4)',
     category: 'ar',
     categoryLabel: 'AR',
-    localIcon: '/images/filter/items/5666ff3f-3b4a-4d4b-bf89-01798a58032b.png',
+    localIcon: '/images/weapons/m416.png',
     keywords: ['m416', 'm4', 'เอ็ม4', 'กลาเซีย', 'glacier', 'ฟักทอง', 'the fool', 'ตือโป๊ยก่าย', 'zhu bajie', 'phoenix', 'no signal', 'techno', 'time keeper'],
     matchRegex: /\bm416\b|\bm4\b|กลาเซีย|glacier|ฟักทอง|the fool|ตือโป๊ยก่าย|no signal/i
   },
@@ -48,7 +48,7 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'Beryl M762 (เบอริล 762)',
     category: 'ar',
     categoryLabel: 'AR',
-    localIcon: '/images/filter/items/d53562bb-2462-4f97-be3c-3b1622dcd3aa.png',
+    localIcon: '/images/weapons/beryl-m762.png',
     keywords: ['m762', 'beryl', '762', 'เบอริล', 'เกียร์เฮด', 'gear head', 'มังกรฟ้า', 'azure dragon', 'เมดูซ่า', 'medusa', 'สุคุนะ', 'sukuna', 'darkest depths'],
     matchRegex: /\bm762\b|beryl|\b762\b|เบอริล|เกียร์เฮด|มังกรฟ้า|azure dragon|เมดูซ่า/i
   },
@@ -58,7 +58,7 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'AKM (เอเค)',
     category: 'ar',
     categoryLabel: 'AR',
-    localIcon: '/images/filter/items/07c22b8e-b1f7-4f9f-b304-447a3cc0632e.png',
+    localIcon: '/images/weapons/akm.png',
     keywords: ['akm', 'ak', 'เอเค', 'santa', 'ซานต้า'],
     matchRegex: /\bakm\b|\bak\b|เอเค/i
   },
@@ -68,7 +68,7 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'Groza (โกซ่า)',
     category: 'ar',
     categoryLabel: 'AR',
-    localIcon: '/images/filter/items/c31c0ec0-c680-44d0-840c-669536cde437.png',
+    localIcon: '/images/weapons/groza.png',
     keywords: ['groza', 'โกซ่า', 'absolute zero', 'แอบโซลูท'],
     matchRegex: /\bgroza\b|โกซ่า|absolute zero/i
   },
@@ -78,7 +78,7 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'SCAR-L (สการ์)',
     category: 'ar',
     categoryLabel: 'AR',
-    localIcon: '/images/filter/items/5666ff3f-3b4a-4d4b-bf89-01798a58032b.png',
+    localIcon: '/images/weapons/scar-l.png',
     keywords: ['scar-l', 'scar', 'สการ์'],
     matchRegex: /scar-l|\bscar\b|สการ์/i
   },
@@ -88,19 +88,29 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'QBZ (คิวบีแซด)',
     category: 'ar',
     categoryLabel: 'AR',
-    localIcon: '/images/filter/items/5666ff3f-3b4a-4d4b-bf89-01798a58032b.png',
+    localIcon: '/images/weapons/qbz.png',
     keywords: ['qbz', 'คิวบีแซด'],
     matchRegex: /\bqbz\b|คิวบีแซด/i
   },
+  {
+    id: 'w-k2',
+    name: 'K2',
+    thaiName: 'K2 (เคทู)',
+    category: 'ar',
+    categoryLabel: 'AR',
+    localIcon: '/images/weapons/k2.png',
+    keywords: ['k2', 'เคทู'],
+    matchRegex: /\bk2\b|เคทู/i
+  },
 
-  // DMR (Designated Marksman Rifles)
+  // ==================== DMR (Designated Marksman Rifles) ====================
   {
     id: 'w-dragunov',
     name: 'Dragunov',
     thaiName: 'Dragunov (ดรากูนอฟ)',
     category: 'dmr',
     categoryLabel: 'DMR',
-    localIcon: '/images/filter/items/4da389c8-6870-40f8-869d-0b413dc97e97.png',
+    localIcon: '/images/weapons/dragunov.png',
     keywords: ['dragunov', 'ดรากูนอฟ', 'ดากูนอฟ', 'ดรากู', 'ดากู', 'svd', 'rest in pink', '德拉古诺夫'],
     matchRegex: /dragunov|ดรากู|ดากู|ดรากูนอฟ|ดากูนอฟ|德拉古诺夫|\bsvd\b|rest in pink/i
   },
@@ -110,7 +120,7 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'MK12 (เอ็มเค12)',
     category: 'dmr',
     categoryLabel: 'DMR',
-    localIcon: '/images/filter/items/15fc5f90-9952-437f-a95f-91aa60940019.png',
+    localIcon: '/images/weapons/mk12.png',
     keywords: ['mk12', 'mk', 'obscura', 'cyber threat', 'hocus focus', 'โฮคัส', 'bunny patrol', 'เงามืด', 'shadow lord'],
     matchRegex: /\bmk12\b|\bmk\b|เอ็มเค12|obscura|โฮคัส|เจ้าแห่งเงามืด/i
   },
@@ -120,7 +130,7 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'Mini14 (มินิ14)',
     category: 'dmr',
     categoryLabel: 'DMR',
-    localIcon: '/images/filter/items/736e7f5d-4514-4df1-acc1-a817563a043a.png',
+    localIcon: '/images/weapons/mini14.png',
     keywords: ['mini14', 'mini', 'มินิ', 'yule sleigh', 'cute aggression', 'คริสต์มาส', 'sha wujing', 'ซัวเจ๋ง'],
     matchRegex: /\bmini14\b|\bmini\b|มินิ14|มินิ|คริสต์มาส mini|yule sleigh/i
   },
@@ -130,7 +140,7 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'SLR (เอสแอลอาร์)',
     category: 'dmr',
     categoryLabel: 'DMR',
-    localIcon: '/images/filter/items/5c95b173-35dd-4292-91b3-552726032ca9.png',
+    localIcon: '/images/weapons/slr.png',
     keywords: ['slr', 'เอสแอลอาร์', 'buzzkill', 'deadly dollhouse', 'pretend prototype', 'บัสคิล'],
     matchRegex: /\bslr\b|เอสแอลอาร์|buzzkill|dollhouse|บัสคิล/i
   },
@@ -140,7 +150,7 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'SKS (เอสเคเอส)',
     category: 'dmr',
     categoryLabel: 'DMR',
-    localIcon: '/images/filter/items/3cbee334-6ab9-495b-9729-a825851beeb8.png',
+    localIcon: '/images/weapons/sks.png',
     keywords: ['sks', 'black tortoise', 'เต่าดำ'],
     matchRegex: /\bsks\b|เอสเคเอส|เต่าดำ/i
   },
@@ -150,19 +160,19 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'Mk14 (เอ็มเค14)',
     category: 'dmr',
     categoryLabel: 'DMR',
-    localIcon: '/images/filter/items/15fc5f90-9952-437f-a95f-91aa60940019.png',
+    localIcon: '/images/weapons/mk14.png',
     keywords: ['mk14', 'mk14 ebr'],
     matchRegex: /\bmk14\b/i
   },
 
-  // SR (Sniper Rifles)
+  // ==================== SR (Sniper Rifles) ====================
   {
     id: 'w-m24',
     name: 'M24',
     thaiName: 'M24 (เอ็ม24)',
     category: 'sr',
     categoryLabel: 'SR',
-    localIcon: '/images/filter/items/8fe9d6af-421c-4a63-9b02-4618c944df7b.png',
+    localIcon: '/images/weapons/m24.png',
     keywords: ['m24', 'sun wukong', 'ซุนหงอคง', 'over the rainbow', 'doll cannon', 'หงอคง', 'สายรุ้ง'],
     matchRegex: /\bm24\b|หงอคง|ซุนหงอคง|doll cannon|wukong|over the rainbow/i
   },
@@ -172,7 +182,7 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'Kar98k (คาร์98 / 98k)',
     category: 'sr',
     categoryLabel: 'SR',
-    localIcon: '/images/filter/items/5a5cbf8c-6465-4b6b-ab94-d50799fe7663.png',
+    localIcon: '/images/weapons/kar98k.png',
     keywords: ['kar98k', 'kar98', '98k', 'cosmic caliber', 'tiger hunter', 'midnight menace', 'พลังจักรวาล', 'เสือดำ'],
     matchRegex: /\bkar98k\b|\bkar98\b|\b98k\b|คาร์98|พลังจักรวาล|เสือดำ|cosmic caliber/i
   },
@@ -182,19 +192,19 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'AWM (เอดับ)',
     category: 'sr',
     categoryLabel: 'SR',
-    localIcon: '/images/filter/items/e4dbd786-fe7d-4e58-ae8b-bf9b1a0a0d7a.png',
+    localIcon: '/images/weapons/awm.png',
     keywords: ['awm', 'faded ghost', 'ผี', 'เมดูซ่า awm', 'gear head awm'],
     matchRegex: /\bawm\b|เอดับ|faded ghost/i
   },
 
-  // SMG & LMG
+  // ==================== SMG & LMG ====================
   {
     id: 'w-mp5k',
     name: 'MP5K',
     thaiName: 'MP5K (เอ็มพี5)',
     category: 'smg',
     categoryLabel: 'SMG',
-    localIcon: '/images/filter/items/c3b5a6a4-b4dd-42c6-b4aa-09b708d410cd.png',
+    localIcon: '/images/weapons/mp5k.png',
     keywords: ['mp5k', 'mp5', 'zero-g', 'ซีโร่จี'],
     matchRegex: /\bmp5k\b|\bmp5\b|zero-g/i
   },
@@ -204,7 +214,7 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'Vector (เวกเตอร์)',
     category: 'smg',
     categoryLabel: 'SMG',
-    localIcon: '/images/filter/items/c3b5a6a4-b4dd-42c6-b4aa-09b708d410cd.png',
+    localIcon: '/images/weapons/vector.png',
     keywords: ['vector', 'เวกเตอร์'],
     matchRegex: /\bvector\b|เวกเตอร์/i
   },
@@ -214,7 +224,7 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'P90 (พี90)',
     category: 'smg',
     categoryLabel: 'SMG',
-    localIcon: '/images/filter/items/c3b5a6a4-b4dd-42c6-b4aa-09b708d410cd.png',
+    localIcon: '/images/weapons/p90.png',
     keywords: ['p90', 'พี90'],
     matchRegex: /\bp90\b|พี90/i
   },
@@ -224,7 +234,7 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'UMP (ยูเอ็มพี)',
     category: 'smg',
     categoryLabel: 'SMG',
-    localIcon: '/images/filter/items/c3b5a6a4-b4dd-42c6-b4aa-09b708d410cd.png',
+    localIcon: '/images/weapons/ump45.png',
     keywords: ['ump45', 'ump', 'js9'],
     matchRegex: /\bump45\b|\bump\b|\bjs9\b/i
   },
@@ -234,19 +244,19 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'M249 (ปืนร้อย)',
     category: 'smg',
     categoryLabel: 'LMG',
-    localIcon: '/images/filter/items/0d02feba-92fe-4efc-833f-0006c322aad5.png',
+    localIcon: '/images/weapons/m249.png',
     keywords: ['m249', 'cerberus', 'ปืนร้อย'],
     matchRegex: /\bm249\b|ปืนร้อย|cerberus/i
   },
 
-  // Shotguns & Melee
+  // ==================== Shotguns & Melee ====================
   {
     id: 'w-dbs',
     name: 'DBS',
     thaiName: 'DBS (ดีบีเอส)',
     category: 'other',
     categoryLabel: 'SG',
-    localIcon: '/images/filter/items/01b285e1-420b-4164-af8c-27b11fb884c8.png',
+    localIcon: '/images/weapons/dbs.png',
     keywords: ['dbs', 'atlantis'],
     matchRegex: /\bdbs\b|atlantis/i
   },
@@ -256,7 +266,7 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'S1897 (ลูกซองยาว)',
     category: 'other',
     categoryLabel: 'SG',
-    localIcon: '/images/filter/items/2c1162c8-967b-47f4-b8d8-ff879e8a9847.png',
+    localIcon: '/images/weapons/s1897.png',
     keywords: ['s1897', 'sun scorched'],
     matchRegex: /\bs1897\b/i
   },
@@ -266,7 +276,7 @@ export const PUBG_BASE_WEAPONS = [
     thaiName: 'Pan (กระทะ)',
     category: 'other',
     categoryLabel: 'Melee',
-    localIcon: '/images/filter/items/bf5a7b8f-b75a-4bd8-bfac-270786418259.png',
+    localIcon: '/images/weapons/pan.png',
     keywords: ['pan', 'กระทะ', 'siren', 'void pan', 'tang sanzang'],
     matchRegex: /\bpan\b|กระทะ|siren pan|tang sanzang/i
   }
