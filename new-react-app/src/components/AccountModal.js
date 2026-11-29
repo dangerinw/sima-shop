@@ -314,7 +314,7 @@ export default function AccountModal({
     .trim();
   const gunLevel = (isPackageOrSmurf || lang !== 'th') ? gunLevelCleaned : translateChinesePubgTitle(gunLevelCleaned);
 
-  const rank = lang === 'th' ? translateChinesePubgTitle(account.rank || 'แรงค์ Tier 4 (Rank Ready Plus)') : (account.rank || 'Tier 4 (Rank Ready)');
+  const rank = lang === 'th' ? translateChinesePubgTitle(account.rank || 'ระดับทั่วไป') : (account.rank || 'Standard');
   const warranty = lang === 'th' 
     ? translateChinesePubgTitle(account.warranty_th || 'มีประกันมือ 1 แท้ (ปลอดภัย 100% ไม่ดึงคืน)') 
     : (account.warranty_en || '1st Hand Owner Warranty (100% Anti-pullback)');
@@ -877,24 +877,46 @@ export default function AccountModal({
                   <span className="text-[10px] text-slate-400 block font-semibold">การโอนย้าย & ผูกมัด</span>
                   <span className="text-emerald-400 font-bold text-xs">{binding}</span>
                 </div>
-                <div className={`p-3 rounded-xl border ${
-                  (String(account.rank || '').includes('Rank Ready') || String(account.rank || '').includes('Tier'))
-                    ? 'bg-amber-950/20 border-amber-500/40'
-                    : 'bg-slate-950 border-slate-800/80'
-                }`}>
-                  <span className="text-[10px] text-slate-400 block font-semibold flex items-center justify-between">
-                    <span>ระดับ & เวลาเล่น</span>
-                    {(String(account.rank || '').includes('Rank Ready') || String(account.rank || '').includes('Tier')) && (
-                      <span className="text-[9px] px-1.5 py-0.2 rounded bg-emerald-500/20 text-emerald-300 font-bold border border-emerald-500/30">
-                        พร้อมเล่นแรงค์ 80+
+                {(() => {
+                  const rankStr = String(account.rank || '');
+                  const isStarter = rankStr.includes('ไม่ถึงเวล 80') || rankStr.includes('ยังลงแรงค์ไม่ได้') || rankStr.includes('ไอดีเริ่มต้น') || rankStr.includes('ยังไม่ปลด Plus') || rankStr.includes('F2P');
+                  if (isStarter) {
+                    return (
+                      <div className="p-3 rounded-xl border bg-sky-950/30 border-sky-500/40">
+                        <span className="text-[10px] text-slate-400 block font-semibold flex items-center justify-between">
+                          <span>ระดับ & โหมดแรงค์</span>
+                          <span className="text-[9px] px-1.5 py-0.2 rounded bg-amber-500/20 text-amber-300 font-bold border border-amber-500/30">
+                            ยังลงแรงค์ไม่ได้
+                          </span>
+                        </span>
+                        <span className="text-sky-300 font-bold text-xs flex items-center gap-1 mt-0.5">
+                          <span>🌱</span>
+                          <span>{rank}</span>
+                          <span className="text-slate-400 text-[11px] font-normal">({playtime})</span>
+                        </span>
+                      </div>
+                    );
+                  }
+                  const isRankReady = rankStr.includes('Rank Ready') || rankStr.includes('Tier');
+                  return (
+                    <div className={`p-3 rounded-xl border ${
+                      isRankReady ? 'bg-amber-950/20 border-amber-500/40' : 'bg-slate-950 border-slate-800/80'
+                    }`}>
+                      <span className="text-[10px] text-slate-400 block font-semibold flex items-center justify-between">
+                        <span>ระดับ & เวลาเล่น</span>
+                        {isRankReady && (
+                          <span className="text-[9px] px-1.5 py-0.2 rounded bg-emerald-500/20 text-emerald-300 font-bold border border-emerald-500/30">
+                            พร้อมเล่นแรงค์ 80+
+                          </span>
+                        )}
                       </span>
-                    )}
-                  </span>
-                  <span className="text-white font-bold text-xs flex items-center gap-1 mt-0.5">
-                    <span>🎖️</span>
-                    <span>{rank} ({playtime})</span>
-                  </span>
-                </div>
+                      <span className="text-white font-bold text-xs flex items-center gap-1 mt-0.5">
+                        <span>🎖️</span>
+                        <span>{rank} ({playtime})</span>
+                      </span>
+                    </div>
+                  );
+                })()}
                 <div className="p-3 rounded-xl bg-slate-950 border border-slate-800/80">
                   <span className="text-[10px] text-slate-400 block font-semibold">{t.modalWarranty}</span>
                   <span className="text-amber-400 font-bold text-xs">{warranty}</span>

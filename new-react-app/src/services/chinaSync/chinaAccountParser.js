@@ -275,7 +275,23 @@ export const CHINESE_SKIN_DICTIONARY = [
   { cn: '竞争者', th: 'Battlestat', en: 'Battlestat' },
   { cn: '作战燃料', th: 'ไอเทม Combat Fuel', en: 'Combat Fuel' },
   { cn: '电磁背包', th: 'กระเป๋าเป้แม่เหล็กไฟฟ้า', en: 'Electromagnetic Backpack' },
-  { cn: '免费版', th: 'เวอร์ชัน F2P (ปลด Plus แล้ว)', en: 'F2P Version (Plus Unlocked)' },
+  { cn: '免费版', th: 'เวอร์ชันเล่นฟรี F2P (ยังไม่ปลด Plus / ต้องเก็บเวล 80)', en: 'F2P Version (No Plus / Below Lv.80)' },
+  { cn: '带初始', th: 'ไอดีเริ่มต้น Lv.1', en: 'Starter Lv.1' },
+  { cn: '带纯初始', th: 'ไอดีเริ่มต้น Lv.1', en: 'Starter Lv.1' },
+  { cn: '初始号', th: 'ไอดีเริ่มต้น Lv.1', en: 'Starter Lv.1' },
+  { cn: '纯初始', th: 'ไอดีเริ่มต้น Lv.1', en: 'Starter Lv.1' },
+  { cn: '初始', th: 'ไอดีเริ่มต้น Lv.1', en: 'Starter Lv.1' },
+  { cn: '白号', th: 'ไอดีเปล่า Lv.1', en: 'Blank Lv.1' },
+  { cn: '自抽号', th: 'ไอดีเปิดกล่อง Lv.1', en: 'Crate Starter Lv.1' },
+  { cn: '自抽', th: 'ไอดีเปิดกล่อง Lv.1', en: 'Crate Starter Lv.1' },
+  { cn: '不可排位', th: 'ยังลงแรงค์ไม่ได้', en: 'Not Rank Ready' },
+  { cn: '不能排位', th: 'ยังลงแรงค์ไม่ได้', en: 'Not Rank Ready' },
+  { cn: '未排位', th: 'ยังไม่ได้จัดอันดับ', en: 'Unranked' },
+  { cn: '可排位', th: 'พร้อมเล่นแรงค์ (Rank Ready)', en: 'Rank Ready' },
+  { cn: '能排位', th: 'พร้อมเล่นแรงค์ (Rank Ready)', en: 'Rank Ready' },
+  { cn: '可竞技', th: 'พร้อมลงแข่ง/แรงค์ (Rank Ready)', en: 'Rank Ready' },
+  { cn: '满80级', th: 'เลเวล 80+ พร้อมลงแรงค์', en: 'Level 80+ Rank Ready' },
+  { cn: '80级', th: 'เลเวล 80+ พร้อมลงแรงค์', en: 'Level 80+ Rank Ready' },
   { cn: '极品', th: 'เกรดเทพท็อปเซิร์ฟ', en: 'God Tier Top Account' },
   { cn: '找回包赔', th: 'รับประกันไม่ดึงคืน 100%', en: '100% Anti-pullback Warranty' },
   { cn: '信誉等级三', th: 'เกียรติยศระดับ 3 (ขาวสะอาด)', en: 'Reputation Level 3 (Clean)' },
@@ -491,10 +507,28 @@ export function normalizeChinaAccount(rawItem, rawDetail = {}, config = {}) {
   const category = detectCategory(title);
   const tags = extractTags(title);
 
-  const survivalTier = rawDetail.shengcundengji || (title.includes('5阶段') ? '5阶段' : (title.includes('4阶段') ? '4阶段' : '3阶段'));
-  const rankTh = survivalTier.includes('5') ? 'แรงค์ Tier 5 (Rank Ready Plus)' : (survivalTier.includes('4') ? 'แรงค์ Tier 4 (Rank Ready Plus)' : 'แรงค์ Tier 3 (Rank Ready Plus)');
-  const playtime = survivalTier.includes('5') ? '1,500+ ชม.' : (survivalTier.includes('4') ? '1,000+ ชม.' : '800+ ชม.');
-  const playtimeEn = survivalTier.includes('5') ? '1,500+ hrs' : (survivalTier.includes('4') ? '1,000+ hrs' : '800+ hrs');
+  const fullCheck = (title + ' ' + (rawDetail.bianhao || '') + ' ' + (rawItem.bianhao || '')).toLowerCase();
+  const isStarter = fullCheck.includes('带初始') || fullCheck.includes('初始') || fullCheck.includes('withinit') || fullCheck.includes('chushi') || fullCheck.includes('白号') || fullCheck.includes('自抽') || fullCheck.includes('0级') || fullCheck.includes('1级');
+  const isF2p = fullCheck.includes('免费版') || fullCheck.includes('f2p') || fullCheck.includes('不可排') || fullCheck.includes('不能排') || fullCheck.includes('未排位') || rawDetail.shifoupaiwei === '否' || rawDetail.shifoupaiwei === '0';
+
+  let rankTh = 'แรงค์ Tier 3 (Rank Ready Plus)';
+  let playtime = '800+ ชม.';
+  let playtimeEn = '800+ hrs';
+
+  if (isStarter) {
+    rankTh = 'ไอดีเริ่มต้น Lv.1 (ยังไม่ถึงเวล 80 / ยังลงแรงค์ไม่ได้)';
+    playtime = '1-10 ชม. (ไอดีเริ่มต้น)';
+    playtimeEn = '1-10 hrs (Starter)';
+  } else if (isF2p) {
+    rankTh = 'ไอดี F2P (ยังไม่ปลด Plus / ต้องเก็บเวล 80)';
+    playtime = '10-50 ชม.';
+    playtimeEn = '10-50 hrs';
+  } else {
+    const survivalTier = rawDetail.shengcundengji || (title.includes('5阶段') ? '5阶段' : (title.includes('4阶段') ? '4阶段' : (title.includes('2阶段') ? '2阶段' : (title.includes('1阶段') ? '1阶段' : '3阶段'))));
+    rankTh = survivalTier.includes('5') ? 'แรงค์ Tier 5 (Rank Ready Plus)' : (survivalTier.includes('4') ? 'แรงค์ Tier 4 (Rank Ready Plus)' : (survivalTier.includes('2') ? 'แรงค์ Tier 2 (Rank Ready Plus)' : (survivalTier.includes('1') ? 'แรงค์ Tier 1 (Rank Ready Plus)' : 'แรงค์ Tier 3 (Rank Ready Plus)')));
+    playtime = survivalTier.includes('5') ? '1,500+ ชม.' : (survivalTier.includes('4') ? '1,000+ ชม.' : '800+ ชม.');
+    playtimeEn = survivalTier.includes('5') ? '1,500+ hrs' : (survivalTier.includes('4') ? '1,000+ hrs' : '800+ hrs');
+  }
 
   const translatedTitle = translateChinesePubgTitle(title);
   const gunLevelTh = extractGunLevels(title);

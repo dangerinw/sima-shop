@@ -369,6 +369,11 @@ module.exports = async function handler(req, res) {
 
         const priceInfo = calculateTieredPrice(data.shoujia || rmbPrice || 0);
 
+        const rawTitleStr = ((data.title || '') + ' ' + (data.bianhao || code || '')).toLowerCase();
+        const isStarterCheck = rawTitleStr.includes('带初始') || rawTitleStr.includes('初始') || rawTitleStr.includes('白号') || rawTitleStr.includes('0级') || rawTitleStr.includes('1级') || rawTitleStr.includes('自抽') || rawTitleStr.includes('免费版') || rawTitleStr.includes('f2p') || rawTitleStr.includes('不可排') || rawTitleStr.includes('不能排');
+        const defaultCanRank = isStarterCheck ? '否' : '是';
+        const defaultTierStr = isStarterCheck ? '一阶段 (Tier 1 Lv.1)' : '三阶段 (Tier 3)';
+
         return {
           success: true,
           source: item.code,
@@ -380,9 +385,9 @@ module.exports = async function handler(req, res) {
           coverImg,
           detailImages,
           specs: {
-            shengcundengji: data.shengcundengji || '五阶段 (Tier 5)',
+            shengcundengji: data.shengcundengji || defaultTierStr,
             xinyongdengji: data.xinyongdengji || 'ระดับ 3 (สมบูรณ์)',
-            shifoupaiwei: data.shifoupaiwei || '是',
+            shifoupaiwei: data.shifoupaiwei || defaultCanRank,
             shoujiaRmb: data.shoujia || rmbPrice || 0
           },
           priceTHB: priceInfo.priceTHB,

@@ -185,13 +185,26 @@ export default function AccountCard({ account, currency, lang, t, onSelect }) {
           <span className="px-2 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700/60 font-medium">
             ⏱️ {playtime}
           </span>
-          <span className={`px-2 py-0.5 rounded border font-medium ${
-            (String(account.rank || '').includes('Rank Ready') || String(account.rank || '').includes('Tier') || String(account.rank || '').includes('แรงค์'))
-              ? 'bg-amber-950/40 text-amber-300 border-amber-500/40'
-              : 'bg-slate-800 text-slate-300 border-slate-700/60'
-          }`}>
-            🎖️ {translateChinesePubgTitle(account.rank || 'แรงค์ Tier 4 (Rank Ready)')}
-          </span>
+          {(() => {
+            const rankStr = String(account.rank || '');
+            const isStarter = rankStr.includes('ไม่ถึงเวล 80') || rankStr.includes('ยังลงแรงค์ไม่ได้') || rankStr.includes('ไอดีเริ่มต้น') || rankStr.includes('ยังไม่ปลด Plus') || rankStr.includes('F2P');
+            if (isStarter) {
+              return (
+                <span className="px-2 py-0.5 rounded border font-medium bg-sky-950/40 text-sky-300 border-sky-600/40">
+                  🌱 {translateChinesePubgTitle(account.rank)}
+                </span>
+              );
+            }
+            return (
+              <span className={`px-2 py-0.5 rounded border font-medium ${
+                (rankStr.includes('Rank Ready') || rankStr.includes('Tier'))
+                  ? 'bg-amber-950/40 text-amber-300 border-amber-500/40'
+                  : 'bg-slate-800 text-slate-300 border-slate-700/60'
+              }`}>
+                🎖️ {translateChinesePubgTitle(account.rank || 'แรงค์ Tier 4 (Rank Ready)')}
+              </span>
+            );
+          })()}
           <span className="px-2 py-0.5 rounded bg-emerald-950/60 text-emerald-400 border border-emerald-800/40 font-medium">
             🛡️ {warranty}
           </span>
