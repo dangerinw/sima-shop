@@ -29,18 +29,18 @@ export default function Navbar({
         <div className="max-w-[1600px] w-full mx-auto px-3 sm:px-4 xl:px-5 2xl:px-8 h-16 sm:h-20 flex items-center justify-between gap-2 xl:gap-2.5 2xl:gap-5">
           
           {/* LOGO: PUBG SIAM Official Brand Emblem */}
-          <a href="#hero" className="flex items-center gap-2 sm:gap-2.5 cursor-pointer shrink-0 group">
-            <div className="relative h-11 sm:h-12 w-auto flex items-center justify-center shrink-0 transition-transform group-hover:scale-105">
+          <a href="#hero" className="flex items-center gap-1.5 sm:gap-2.5 cursor-pointer shrink-0 group">
+            <div className="relative h-9 sm:h-12 w-auto flex items-center justify-center shrink-0 transition-transform group-hover:scale-105">
               <img 
                 src="/images/pubg-siam-logo.png" 
                 alt="PUBG SIAM Logo" 
-                className="h-11 sm:h-12 w-auto object-contain drop-shadow-[0_2px_12px_rgba(168,85,247,0.55)]" 
+                className="h-9 sm:h-12 w-auto object-contain drop-shadow-[0_2px_12px_rgba(168,85,247,0.55)]" 
               />
             </div>
             <div className="shrink-0">
-              <div className="text-base sm:text-lg font-black tracking-wider text-white flex items-center gap-1.5 whitespace-nowrap">
+              <div className="text-sm sm:text-lg font-black tracking-wider text-white flex items-center gap-1.5 whitespace-nowrap">
                 PUBG<span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-fuchsia-400 to-amber-400"> SIAM</span>
-                <span className="text-[9px] sm:text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-gradient-to-r from-purple-500/20 to-amber-500/20 text-amber-300 border border-purple-500/30 shadow-sm">PUBG PC</span>
+                <span className="hidden sm:inline-block text-[9px] sm:text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-gradient-to-r from-purple-500/20 to-amber-500/20 text-amber-300 border border-purple-500/30 shadow-sm">PUBG PC</span>
               </div>
               <p className="hidden 2xl:block text-[10px] text-purple-300/80 -mt-0.5 font-semibold tracking-wide whitespace-nowrap">
                 {t.brandSub}
@@ -135,7 +135,7 @@ export default function Navbar({
                 title="ภาษาไทย"
               >
                 <span>🇹🇭</span>
-                <span className="hidden xs:inline">TH</span>
+                <span className="hidden sm:inline">TH</span>
               </button>
               <button 
                 onClick={() => setLang('en')} 
@@ -143,7 +143,7 @@ export default function Navbar({
                 title="English"
               >
                 <span>🇬🇧</span>
-                <span className="hidden xs:inline">EN</span>
+                <span className="hidden sm:inline">EN</span>
               </button>
             </div>
 
@@ -175,30 +175,31 @@ export default function Navbar({
               </svg>
             </button>
 
-            {/* ADMIN BUTTON */}
+            {/* ADMIN BUTTON (Desktop/Tablet only; mobile users access Admin via Drawer) */}
             <button
               onClick={onOpenAdmin}
-              className="px-2.5 sm:px-3 py-1.5 rounded-lg bg-amber-500/10 text-amber-400 hover:bg-amber-500 hover:text-black border border-amber-500/40 text-xs font-bold transition-all flex items-center gap-1 shadow-sm whitespace-nowrap shrink-0"
+              className="hidden md:inline-flex px-2.5 sm:px-3 py-1.5 rounded-lg bg-amber-500/10 text-amber-400 hover:bg-amber-500 hover:text-black border border-amber-500/40 text-xs font-bold transition-all items-center gap-1 shadow-sm whitespace-nowrap shrink-0 cursor-pointer"
               title="เข้าสู่หน้าผู้ดูแลระบบ"
             >
               <span>⚙️</span>
-              <span className="hidden xs:inline">Admin</span>
+              <span>Admin</span>
             </button>
 
-            {/* MOBILE / TABLET MENU TOGGLE BUTTON */}
+            {/* MOBILE / TABLET MENU TOGGLE BUTTON (Prominent, eye-catching & always guaranteed visible on < xl) */}
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="lg:hidden p-1.5 sm:p-2 rounded-xl bg-slate-800/80 border border-slate-700/60 text-slate-300 hover:text-amber-400 transition-colors shrink-0"
+              className="xl:hidden p-1.5 sm:p-2 rounded-xl bg-purple-600/25 hover:bg-purple-600/45 text-amber-400 hover:text-amber-300 border border-purple-500/50 shadow-md shadow-purple-950/40 flex items-center justify-center transition-all shrink-0 active:scale-95 cursor-pointer ml-0.5"
               aria-label="Toggle navigation menu"
+              title={mobileMenuOpen ? 'ปิดเมนู' : 'เปิดเมนูหลัก'}
             >
               {mobileMenuOpen ? (
                 <svg className="w-5 h-5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M6 18L18 6M6 6l12 12" />
                 </svg>
               ) : (
                 <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16" />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M4 6h16M4 12h16M4 18h16" />
                 </svg>
               )}
             </button>
@@ -209,7 +210,7 @@ export default function Navbar({
 
         {/* MOBILE / TABLET EXPANDABLE DRAWER */}
         {mobileMenuOpen && (
-          <div className="lg:hidden bg-[#0a0d16]/98 border-t border-purple-900/40 px-4 pt-3 pb-5 space-y-3 shadow-2xl backdrop-blur-lg">
+          <div className="xl:hidden bg-[#0a0d16]/98 border-t border-purple-900/40 px-4 pt-3 pb-24 space-y-3 shadow-2xl backdrop-blur-lg max-h-[calc(100vh-4rem)] overflow-y-auto">
             
             {/* Brand Header inside Mobile Drawer */}
             <div className="flex items-center gap-3 p-3 rounded-2xl bg-gradient-to-r from-purple-950/70 via-[#141229] to-slate-900 border border-purple-500/30 shadow-lg">
@@ -392,6 +393,88 @@ export default function Navbar({
         )}
 
       </header>
+
+      {/* MOBILE STICKY BOTTOM NAVIGATION BAR ⭐ (Thumb-friendly 1-click navigation for mobile) */}
+      <nav 
+        className="fixed bottom-0 left-0 right-0 z-40 bg-[#080c14]/95 backdrop-blur-lg border-t border-purple-900/50 sm:hidden shadow-[0_-4px_25px_rgba(0,0,0,0.8)]"
+        aria-label="Mobile Bottom Navigation"
+      >
+        <div className="grid grid-cols-5 h-14 max-w-md mx-auto items-center px-1">
+          {/* 1. Home */}
+          <a
+            href="#hero"
+            onClick={() => {
+              setMobileMenuOpen(false);
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            className="flex flex-col items-center justify-center py-1 text-slate-400 hover:text-amber-400 active:scale-95 transition-all"
+          >
+            <span className="text-base">🏠</span>
+            <span className="text-[10px] font-bold mt-0.5 tracking-tight">{t.navHome || 'หน้าแรก'}</span>
+          </a>
+
+          {/* 2. Catalog */}
+          <a
+            href="#catalog"
+            onClick={() => setMobileMenuOpen(false)}
+            className="flex flex-col items-center justify-center py-1 text-slate-400 hover:text-amber-400 active:scale-95 transition-all"
+          >
+            <span className="text-base">🎮</span>
+            <span className="text-[10px] font-bold mt-0.5 tracking-tight">{t.navCatalog || 'คลังไอดี'}</span>
+          </a>
+
+          {/* 3. A4 Warranty / Contract */}
+          <button
+            type="button"
+            onClick={() => {
+              setMobileMenuOpen(false);
+              if (onOpenWarranty) onOpenWarranty();
+            }}
+            className="flex flex-col items-center justify-center py-1 text-amber-400 hover:text-amber-300 active:scale-95 transition-all cursor-pointer"
+          >
+            <span className="text-base">🛡️</span>
+            <span className="text-[10px] font-black mt-0.5 tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-amber-300 to-yellow-400">
+              ใบสัญญา
+            </span>
+          </button>
+
+          {/* 4. G-Coin Codes */}
+          <a
+            href="#gcoin-codes"
+            onClick={() => setMobileMenuOpen(false)}
+            className="flex flex-col items-center justify-center py-1 text-slate-400 hover:text-amber-400 active:scale-95 transition-all"
+          >
+            <span className="text-base">🪙</span>
+            <span className="text-[10px] font-bold mt-0.5 tracking-tight">G-Coin</span>
+          </a>
+
+          {/* 5. Menu Drawer Toggle */}
+          <button
+            type="button"
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            className={`flex flex-col items-center justify-center py-1 active:scale-95 transition-all cursor-pointer ${
+              mobileMenuOpen ? 'text-amber-400 font-bold' : 'text-slate-400 hover:text-white'
+            }`}
+          >
+            <div className={`w-7 h-6 rounded-md flex items-center justify-center transition-colors ${
+              mobileMenuOpen ? 'bg-amber-500 text-black shadow-md' : 'bg-purple-900/40 border border-purple-500/50 text-amber-300'
+            }`}>
+              {mobileMenuOpen ? (
+                <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+              ) : (
+                <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+              )}
+            </div>
+            <span className="text-[10px] font-bold mt-0.5 tracking-tight">
+              {mobileMenuOpen ? 'ปิดเมนู' : 'เมนู'}
+            </span>
+          </button>
+        </div>
+      </nav>
     </>
   );
 }

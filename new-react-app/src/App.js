@@ -1098,7 +1098,7 @@ function App() {
 
   // STOREFRONT VIEW MODE
   return (
-    <div className="min-h-screen flex flex-col bg-[#0b0f17] text-slate-100 font-sans">
+    <div className="min-h-screen flex flex-col bg-[#0b0f17] text-slate-100 font-sans pb-16 sm:pb-0">
       {/* Navbar with Contact Admin buttons, Language/Currency Switchers, and Admin Login */}
       <Navbar 
         currency={currency} 
