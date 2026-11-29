@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import filterCategoriesData from '../data/filterCategories.json';
 import { WEAPON_MAP } from '../data/pubgWeapons';
 
@@ -61,8 +61,108 @@ export default function FilterToolbar({
   onToggleWeapon,
   onClearWeapons,
   weaponMatchMode = 'and',
-  onSetWeaponMatchMode
+  onSetWeaponMatchMode,
+  currency = 'THB',
+  priceRange = { min: '', max: '' },
+  setPriceRange
 }) {
+  const currencySymbol = currency === 'THB' ? '฿' : '₫';
+
+  const [localMin, setLocalMin] = useState(
+    priceRange?.min !== undefined && priceRange?.min !== null ? String(priceRange.min) : ''
+  );
+  const [localMax, setLocalMax] = useState(
+    priceRange?.max !== undefined && priceRange?.max !== null ? String(priceRange.max) : ''
+  );
+
+  useEffect(() => {
+    setLocalMin(priceRange?.min !== undefined && priceRange?.min !== null ? String(priceRange.min) : '');
+    setLocalMax(priceRange?.max !== undefined && priceRange?.max !== null ? String(priceRange.max) : '');
+  }, [priceRange?.min, priceRange?.max]);
+
+  const handleApplyPrice = (minVal = localMin, maxVal = localMax) => {
+    let finalMin = minVal !== '' && minVal !== null && !isNaN(Number(minVal)) ? Number(minVal) : '';
+    let finalMax = maxVal !== '' && maxVal !== null && !isNaN(Number(maxVal)) ? Number(maxVal) : '';
+
+    if (finalMin !== '' && finalMax !== '' && finalMin > finalMax) {
+      const temp = finalMin;
+      finalMin = finalMax;
+      finalMax = temp;
+      setLocalMin(String(finalMin));
+      setLocalMax(String(finalMax));
+    }
+
+    if (setPriceRange) {
+      setPriceRange({ min: finalMin, max: finalMax });
+    }
+  };
+
+  const handleClearPrice = () => {
+    setLocalMin('');
+    setLocalMax('');
+    if (setPriceRange) {
+      setPriceRange({ min: '', max: '' });
+    }
+  };
+
+  const isPriceActive = (priceRange?.min !== '' && priceRange?.min !== null && priceRange?.min !== undefined) ||
+                        (priceRange?.max !== '' && priceRange?.max !== null && priceRange?.max !== undefined);
+
+  const getActivePriceLabel = () => {
+    const hasMin = priceRange?.min !== '' && priceRange?.min !== null && priceRange?.min !== undefined;
+    const hasMax = priceRange?.max !== '' && priceRange?.max !== null && priceRange?.max !== undefined;
+    if (hasMin && hasMax) {
+      return `${Number(priceRange.min).toLocaleString()} - ${Number(priceRange.max).toLocaleString()} ${currencySymbol}`;
+    }
+    if (hasMin) {
+      return `≥ ${Number(priceRange.min).toLocaleString()} ${currencySymbol}`;
+    }
+    if (hasMax) {
+      return `≤ ${Number(priceRange.max).toLocaleString()} ${currencySymbol}`;
+    }
+    return '';
+  };
+
+  const thbPresets = [
+    { label: t.priceAllPreset || 'ทุกราคา', min: '', max: '' },
+    { label: '< 1,000฿', min: '', max: 1000 },
+    { label: '1,000 - 5,000฿', min: 1000, max: 5000 },
+    { label: '5,000 - 10,000฿', min: 5000, max: 10000 },
+    { label: '10,000 - 30,000฿', min: 10000, max: 30000 },
+    { label: '10,000 - 50,000฿', min: 10000, max: 50000 },
+    { label: '30,000 - 50,000฿', min: 30000, max: 50000 },
+    { label: '> 50,000฿', min: 50000, max: '' },
+  ];
+
+  const vndPresets = [
+    { label: t.priceAllPreset || 'Tất cả', min: '', max: '' },
+    { label: '< 700k₫', min: '', max: 700000 },
+    { label: '700k - 3.5M₫', min: 700000, max: 3500000 },
+    { label: '3.5M - 7M₫', min: 3500000, max: 7000000 },
+    { label: '7M - 20M₫', min: 7000000, max: 20000000 },
+    { label: '7M - 35M₫', min: 7000000, max: 35000000 },
+    { label: '35M - 50M₫', min: 35000000, max: 50000000 },
+    { label: '> 50M₫', min: 50000000, max: '' },
+  ];
+
+  const pricePresets = currency === 'THB' ? thbPresets : vndPresets;
+
+  const handleSelectPreset = (p) => {
+    setLocalMin(p.min !== '' ? String(p.min) : '');
+    setLocalMax(p.max !== '' ? String(p.max) : '');
+    if (setPriceRange) {
+      setPriceRange({ min: p.min, max: p.max });
+    }
+  };
+
+  const isPresetActive = (p) => {
+    const curMin = priceRange?.min !== '' && priceRange?.min !== null && priceRange?.min !== undefined ? Number(priceRange.min) : '';
+    const curMax = priceRange?.max !== '' && priceRange?.max !== null && priceRange?.max !== undefined ? Number(priceRange.max) : '';
+    const pMin = p.min !== '' ? Number(p.min) : '';
+    const pMax = p.max !== '' ? Number(p.max) : '';
+    if (pMin === '' && pMax === '' && curMin === '' && curMax === '') return true;
+    return pMin === curMin && pMax === curMax;
+  };
   const quickTags = [
     { id: 'Progressive', label: t.tagProgressive },
     { id: 'RankReady', label: t.tagRankReady },
@@ -98,7 +198,10 @@ export default function FilterToolbar({
     if (setSelectedTag) {
       setSelectedTag([]);
     }
-    setActiveRegion('all');
+    if (setActiveRegion) {
+      setActiveRegion('all');
+    }
+    handleClearPrice();
   };
 
   const selectedItems = (selectedItemIds || [])
@@ -467,6 +570,103 @@ export default function FilterToolbar({
           </div>
         )}
 
+        {/* Price Range Filter Row ⭐ (Custom Min-Max inputs + Presets) */}
+        <div className="p-2.5 sm:p-3 rounded-2xl bg-slate-950/80 border border-slate-800/80 flex flex-col gap-2.5 shadow-sm">
+          <div className="flex flex-wrap items-center justify-between gap-3 text-xs">
+            {/* Left: Custom Inputs */}
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="text-amber-400 font-bold flex items-center gap-1.5 shrink-0">
+                <span>💰</span>
+                <span>{t.priceRangeTitle || 'ช่วงราคา:'}</span>
+              </span>
+
+              <div className="inline-flex items-center gap-1.5 bg-slate-900/90 px-2.5 py-1 rounded-xl border border-slate-800 focus-within:border-amber-500/70 shadow-sm transition-all">
+                <span className="text-amber-400/90 font-bold font-mono text-xs">{currencySymbol}</span>
+                <input
+                  type="number"
+                  min="0"
+                  step="500"
+                  placeholder={t.priceMinPlaceholder || 'ต่ำสุด'}
+                  value={localMin}
+                  onChange={(e) => setLocalMin(e.target.value)}
+                  onKeyDown={(e) => e.key === 'Enter' && handleApplyPrice()}
+                  className="w-18 sm:w-24 bg-transparent text-white placeholder-slate-600 text-xs focus:outline-none font-mono"
+                  title="ใส่ราคาต่ำสุด เช่น 10000"
+                />
+                <span className="text-slate-600 font-bold">-</span>
+                <input
+                  type="number"
+                  min="0"
+                  step="500"
+                  placeholder={t.priceMaxPlaceholder || 'สูงสุด'}
+                  value={localMax}
+                  onChange={(e) => setLocalMax(e.target.value)}
+                  onKeyDown={(e) => e.key === 'Enter' && handleApplyPrice()}
+                  className="w-18 sm:w-24 bg-transparent text-white placeholder-slate-600 text-xs focus:outline-none font-mono"
+                  title="ใส่ราคาสูงสุด เช่น 50000"
+                />
+                <button
+                  type="button"
+                  onClick={() => handleApplyPrice()}
+                  className="ml-1 px-2.5 py-1 rounded-lg bg-amber-500 hover:bg-amber-400 text-black font-bold text-[11px] transition-all cursor-pointer shadow-sm active:scale-95"
+                  title="คลิกเพื่อกรองช่วงราคานี้"
+                >
+                  {t.priceFilterBtn || 'กรองราคา'}
+                </button>
+                {isPriceActive && (
+                  <button
+                    type="button"
+                    onClick={handleClearPrice}
+                    className="w-5 h-5 rounded-full bg-slate-800 hover:bg-rose-600 text-slate-400 hover:text-white flex items-center justify-center text-[10px] transition-colors cursor-pointer"
+                    title="ล้างตัวกรองราคา"
+                  >
+                    ✕
+                  </button>
+                )}
+              </div>
+
+              {/* Active Price Badge */}
+              {isPriceActive && (
+                <span className="inline-flex items-center gap-1.5 pl-2.5 pr-2 py-1 rounded-xl bg-amber-500/20 border border-amber-500/60 text-amber-300 text-xs font-bold animate-in fade-in shadow-sm">
+                  <span>{getActivePriceLabel()}</span>
+                  <button
+                    type="button"
+                    onClick={handleClearPrice}
+                    className="w-4 h-4 rounded-full bg-slate-800 hover:bg-rose-600 text-slate-300 hover:text-white flex items-center justify-center text-[10px] transition-colors cursor-pointer"
+                    title="ล้างตัวกรองช่วงราคานี้"
+                  >
+                    ✕
+                  </button>
+                </span>
+              )}
+            </div>
+
+            {/* Right: Presets */}
+            <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5 flex-wrap">
+              <span className="text-[11px] text-slate-500 font-medium shrink-0">
+                {t.pricePopularBudgets || 'งบยอดนิยม:'}
+              </span>
+              {pricePresets.map((p) => {
+                const isActive = isPresetActive(p);
+                return (
+                  <button
+                    key={p.label}
+                    type="button"
+                    onClick={() => handleSelectPreset(p)}
+                    className={`px-2.5 py-1 rounded-lg text-xs font-medium whitespace-nowrap transition-all cursor-pointer shrink-0 border ${
+                      isActive
+                        ? 'bg-amber-500 text-black border-amber-500 font-bold shadow-md shadow-amber-500/20 scale-[1.02]'
+                        : 'bg-slate-900/90 text-slate-300 border-slate-800 hover:bg-slate-800 hover:border-slate-700 hover:text-white'
+                    }`}
+                  >
+                    {p.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+
         {/* Region Country Filter Pills ⭐ with Live Real-time Stock Sync */}
         <div className="flex flex-wrap items-center justify-between gap-3 pt-1 border-t border-slate-800/60 text-xs">
           <div className="flex flex-wrap items-center gap-2">
@@ -574,7 +774,7 @@ export default function FilterToolbar({
               </button>
             );
           })}
-          {(currentSelectedTags.length > 0 || activeRegion !== 'all') && (
+          {(currentSelectedTags.length > 0 || activeRegion !== 'all' || isPriceActive) && (
             <button 
               type="button"
               onClick={handleClearTags}

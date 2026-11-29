@@ -124,6 +124,14 @@ function App() {
     setCurrentPage(1);
   }, []);
 
+  // Price Range Filter States ⭐ (Min - Max e.g. 10000 - 50000)
+  const [priceRange, setPriceRange] = useState({ min: '', max: '' });
+
+  // Reset price range when switching currency to prevent currency mismatch
+  useEffect(() => {
+    setPriceRange({ min: '', max: '' });
+  }, [currency]);
+
   // Country Trading Rules Modal States ⭐ (China, Thailand, Vietnam)
   const [isRulesModalOpen, setIsRulesModalOpen] = useState(false);
   const [rulesCountry, setRulesCountry] = useState('th');
@@ -504,10 +512,10 @@ function App() {
   const [currentPage, setCurrentPage] = useState(1);
   const [pageSize, setPageSize] = useState(24);
 
-  // Reset pagination to page 1 whenever any filter or search query changes
+  // Reset pagination to page 1 whenever any filter, search query, or price range changes
   useEffect(() => {
     setCurrentPage(1);
-  }, [activeCategory, packageSubFilter, activeRegion, selectedTags, searchQuery, sortBy, selectedItemIds, selectedWeaponIds, weaponMatchMode]);
+  }, [activeCategory, packageSubFilter, activeRegion, selectedTags, searchQuery, sortBy, selectedItemIds, selectedWeaponIds, weaponMatchMode, priceRange.min, priceRange.max]);
 
   // Current translation dictionary
   const t = useMemo(() => {
@@ -778,6 +786,15 @@ function App() {
         if (!matchEveryItem) return false;
       }
 
+      // 5.5. Price Range Filter ⭐ (Min - Max e.g. 10000 - 50000)
+      const activePrice = currency === 'THB' ? Number(item.priceTHB || 0) : Number(item.priceVND || 0);
+      if (priceRange.min !== '' && priceRange.min !== null && !isNaN(Number(priceRange.min))) {
+        if (activePrice < Number(priceRange.min)) return false;
+      }
+      if (priceRange.max !== '' && priceRange.max !== null && !isNaN(Number(priceRange.max))) {
+        if (activePrice > Number(priceRange.max)) return false;
+      }
+
       // 6. Multi-term Search match (supports multiple guns/skins: "AUG M416", "AUG, Beryl", "หมูชมพู กระทิงทอง", "AWM Kar98")
       if (searchQuery.trim()) {
         const terms = searchQuery.toLowerCase().split(/[\s,+/|]+/).map((t) => t.trim()).filter(Boolean);
@@ -831,7 +848,7 @@ function App() {
       }
       return a.id === b.id ? 0 : (b.id > a.id ? 1 : -1);
     });
-  }, [accounts, activeCategory, packageSubFilter, activeRegion, selectedTags, searchQuery, sortBy, currency, selectedFilterItems, selectedWeaponIds, weaponMatchMode]);
+  }, [accounts, activeCategory, packageSubFilter, activeRegion, selectedTags, searchQuery, sortBy, currency, selectedFilterItems, selectedWeaponIds, weaponMatchMode, priceRange]);
 
   // Storefront Pagination Calculations
   const totalPages = Math.max(1, Math.ceil(filteredAccounts.length / pageSize));
@@ -1141,6 +1158,9 @@ function App() {
         onClearWeapons={handleClearWeapons}
         weaponMatchMode={weaponMatchMode}
         onSetWeaponMatchMode={setWeaponMatchMode}
+        currency={currency}
+        priceRange={priceRange}
+        setPriceRange={setPriceRange}
       />
 
       {/* Main Account Catalog */}

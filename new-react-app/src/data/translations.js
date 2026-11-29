@@ -53,6 +53,13 @@ export const translations = {
     sortPriceAsc: 'ราคา: ต่ำไปสูง',
     sortPriceDesc: 'ราคา: สูงไปต่ำ',
 
+    priceRangeTitle: 'ช่วงราคา:',
+    priceMinPlaceholder: 'ต่ำสุด',
+    priceMaxPlaceholder: 'สูงสุด',
+    priceFilterBtn: 'กรองราคา',
+    priceAllPreset: 'ทุกราคา',
+    pricePopularBudgets: 'งบยอดนิยม:',
+
     popularTags: 'แท็กยอดฮิต:',
     tagProgressive: '🔫 ปืนเติบโต Progressive',
     tagOriginalMail: '🛡️ ไอดีแท้มีประกันมือ 1',
@@ -158,6 +165,13 @@ export const translations = {
     sortNewest: 'Newest Arrivals',
     sortPriceAsc: 'Price: Low to High',
     sortPriceDesc: 'Price: High to Low',
+
+    priceRangeTitle: 'Price Range:',
+    priceMinPlaceholder: 'Min',
+    priceMaxPlaceholder: 'Max',
+    priceFilterBtn: 'Apply',
+    priceAllPreset: 'All Prices',
+    pricePopularBudgets: 'Popular Budgets:',
 
     popularTags: 'Popular Tags:',
     tagProgressive: '🔫 Progressive Max',
