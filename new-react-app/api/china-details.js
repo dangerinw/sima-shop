@@ -5,6 +5,23 @@
 // Link 3: https://xmgg.ayxds.com/pc/ (Origin: https://xmgg.ayxds.com)
 // Link 4: https://xuegaokk.ayxds.com/pc/ (Origin: https://xuegaokk.ayxds.com)
 
+// In-Memory LRU Cache with 1-hour TTL for ultra-fast instant responses
+const detailsCache = new Map();
+const CACHE_TTL_MS = 60 * 60 * 1000;
+
+async function fetchWithTimeout(url, options, timeoutMs = 4000) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    const res = await fetch(url, { ...options, signal: controller.signal });
+    clearTimeout(timer);
+    return res;
+  } catch (err) {
+    clearTimeout(timer);
+    throw err;
+  }
+}
+
 function calculateTieredPrice(rmbPrice, cnyRateThb = 5.2, cnyRateVnd = 3700) {
   const rawRmb = Number(rmbPrice || 0);
   const rawThb = rawRmb * Number(cnyRateThb || 5.2);
@@ -62,7 +79,8 @@ module.exports = async function handler(req, res) {
   }
 
   try {
-    const { id, bianhao, url, source } = req.query;
+    const { id, bianhao, url, source, rmb, rmbPrice } = req.query;
+    const targetRmbPrice = Number(rmb || rmbPrice || 0);
 
     // 1. Direct Numeric ID (Top Priority from account.rawId or URL query)
     let directNumericId = null;
@@ -129,6 +147,15 @@ module.exports = async function handler(req, res) {
         detectedSource = 'xmgg';
       } else if (/xuegaokk\.ayxds\.com/i.test(rawInput)) {
         detectedSource = 'xgkk';
+      }
+    }
+
+    // Check In-Memory Cache first for 1ms response
+    const cacheKey = `${cleanCode || ''}_${directNumericId || ''}_${detectedSource || ''}_${targetRmbPrice || ''}`;
+    if (detailsCache.has(cacheKey)) {
+      const cached = detailsCache.get(cacheKey);
+      if (Date.now() - cached.timestamp < CACHE_TTL_MS) {
+        return res.status(200).json(cached.data);
       }
     }
 
@@ -236,6 +263,138 @@ module.exports = async function handler(req, res) {
       xf: { origin: 'https://xf.ayxds.com', code: 'XF', name: 'XF Shop (Link 1)', url: 'https://xf.ayxds.com/pc/' }
     };
 
+    async function tryAyxdsOrigin(item, rawId, code, rmbPrice) {
+      let data = null;
+      // 1. Try direct numeric ID first if available
+      if (rawId) {
+        try {
+          const detailRes = await fetchWithTimeout('https://fzht.xuxug.com/api/api/newGoodsDetails', {
+            method: 'POST',
+            headers: {
+              'Accept': 'application/json, text/plain, */*',
+              'Content-Type': 'application/json',
+              'Origin': item.origin,
+              'Referer': `${item.origin}/`,
+              'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
+            },
+            body: JSON.stringify({ id: Number(rawId) })
+          }, 3500);
+
+          if (detailRes.ok) {
+            const detailData = await detailRes.json();
+            if (detailData.code === 'true' && detailData.data && detailData.data.title) {
+              data = detailData.data;
+            }
+          }
+        } catch (e) {}
+      }
+
+      // 2. If direct ID failed or not provided, search by code on this origin with smart price matching
+      if (!data && code) {
+        try {
+          const listRes = await fetchWithTimeout('https://fzht.xuxug.com/api/api/newShangpinList', {
+            method: 'POST',
+            headers: {
+              'Accept': 'application/json, text/plain, */*',
+              'Content-Type': 'application/json',
+              'Origin': item.origin,
+              'Referer': `${item.origin}/`,
+              'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
+            },
+            body: JSON.stringify({
+              page: 1,
+              datainfo: { zuidijia: '', zuigaojia: '', guanjianci: code, biaoqian: [], paixu: '' }
+            })
+          }, 3800);
+
+          if (listRes.ok) {
+            const listData = await listRes.json();
+            const list = listData?.data?.data || [];
+            
+            // Filter items matching the bianhao
+            const target = String(code).trim().toLowerCase();
+            const exactMatches = list.filter(it => {
+              if (!it) return false;
+              const itBianhao = String(it.bianhao || '').trim().toLowerCase();
+              return itBianhao === target || itBianhao.includes(target) || target.includes(itBianhao);
+            });
+
+            // If multiple items have the same bianhao, match the closest price!
+            let bestMatch = exactMatches[0];
+            if (exactMatches.length > 1 && rmbPrice > 0) {
+              let minDiff = Infinity;
+              for (const it of exactMatches) {
+                const diff = Math.abs(Number(it.shoujia) - rmbPrice);
+                if (diff < minDiff) {
+                  minDiff = diff;
+                  bestMatch = it;
+                }
+              }
+            }
+
+            if (bestMatch && bestMatch.id) {
+              const detailRes = await fetchWithTimeout('https://fzht.xuxug.com/api/api/newGoodsDetails', {
+                method: 'POST',
+                headers: {
+                  'Accept': 'application/json, text/plain, */*',
+                  'Content-Type': 'application/json',
+                  'Origin': item.origin,
+                  'Referer': `${item.origin}/`,
+                  'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
+                },
+                body: JSON.stringify({ id: Number(bestMatch.id) })
+              }, 3500);
+
+              if (detailRes.ok) {
+                const detailData = await detailRes.json();
+                if (detailData.code === 'true' && detailData.data && detailData.data.title) {
+                  data = detailData.data;
+                }
+              }
+            }
+          }
+        } catch (e) {}
+      }
+
+      if (data) {
+        const coverImg = data.img || '';
+        const detailImages = [];
+        const imgRegex = /src=["']([^"']+)["']/g;
+        let match;
+        while ((match = imgRegex.exec(data.xiangqing || '')) !== null) {
+          if (match[1] && !detailImages.includes(match[1]) && match[1] !== coverImg) {
+            detailImages.push(match[1]);
+          }
+        }
+
+        const priceInfo = calculateTieredPrice(data.shoujia || rmbPrice || 0);
+
+        return {
+          success: true,
+          source: item.code,
+          sourceName: `${item.name}`,
+          sourceUrl: item.url,
+          rawId: data.id,
+          bianhao: data.bianhao || code,
+          title: data.title,
+          coverImg,
+          detailImages,
+          specs: {
+            shengcundengji: data.shengcundengji || '五阶段 (Tier 5)',
+            xinyongdengji: data.xinyongdengji || 'ระดับ 3 (สมบูรณ์)',
+            shifoupaiwei: data.shifoupaiwei || '是',
+            shoujiaRmb: data.shoujia || rmbPrice || 0
+          },
+          priceTHB: priceInfo.priceTHB,
+          priceVND: priceInfo.priceVND,
+          originalPriceTHB: priceInfo.originalPriceTHB,
+          originalPriceVND: priceInfo.originalPriceVND,
+          shoujiaRmb: data.shoujia || rmbPrice || 0
+        };
+      }
+      return null;
+    }
+
     const candidateOrigins = [];
     if (detectedSource === 'xmgg') {
       candidateOrigins.push(ayxdsOrigins.xmgg, ayxdsOrigins.xgkk, ayxdsOrigins.xf);
@@ -247,158 +406,21 @@ module.exports = async function handler(req, res) {
       candidateOrigins.push(ayxdsOrigins.xmgg, ayxdsOrigins.xgkk, ayxdsOrigins.xf);
     }
 
-    for (const item of candidateOrigins) {
-      try {
-        let targetId = directNumericId ? Number(directNumericId) : null;
+    // 1. Try the primary detected origin first for maximum speed (~2s)
+    let result = await tryAyxdsOrigin(candidateOrigins[0], directNumericId, cleanCode, targetRmbPrice);
 
-        // Try direct lookup with targetId first if available
-        if (targetId) {
-          const detailRes = await fetch('https://fzht.xuxug.com/api/api/newGoodsDetails', {
-            method: 'POST',
-            headers: {
-              'Accept': 'application/json, text/plain, */*',
-              'Content-Type': 'application/json',
-              'Origin': item.origin,
-              'Referer': `${item.origin}/`,
-              'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
-            },
-            body: JSON.stringify({ id: targetId })
-          });
+    // 2. If primary failed, try the other candidates concurrently in parallel
+    if (!result && candidateOrigins.length > 1) {
+      const otherPromises = candidateOrigins.slice(1).map(originItem => 
+        tryAyxdsOrigin(originItem, directNumericId, cleanCode, targetRmbPrice)
+      );
+      const otherResults = await Promise.all(otherPromises);
+      result = otherResults.find(Boolean);
+    }
 
-          if (detailRes.ok) {
-            const detailData = await detailRes.json();
-            if (detailData.code === 'true' && detailData.data && detailData.data.title) {
-              const data = detailData.data;
-              const coverImg = data.img || '';
-              const detailImages = [];
-              const imgRegex = /src=["']([^"']+)["']/g;
-              let match;
-              while ((match = imgRegex.exec(data.xiangqing || '')) !== null) {
-                if (match[1] && !detailImages.includes(match[1]) && match[1] !== coverImg) {
-                  detailImages.push(match[1]);
-                }
-              }
-
-              const priceInfo = calculateTieredPrice(data.shoujia || 0);
-
-              return res.status(200).json({
-                success: true,
-                source: item.code,
-                sourceName: `${item.name}`,
-                sourceUrl: item.url,
-                rawId: data.id,
-                bianhao: data.bianhao || cleanCode,
-                title: data.title,
-                coverImg,
-                detailImages,
-                specs: {
-                  shengcundengji: data.shengcundengji || 'สี่ขั้นตอน (Tier 4)',
-                  xinyongdengji: data.xinyongdengji || 'ระดับ 3 (สมบูรณ์)',
-                  shifoupaiwei: data.shifoupaiwei || '1',
-                  shoujiaRmb: data.shoujia || 0
-                },
-                priceTHB: priceInfo.priceTHB,
-                priceVND: priceInfo.priceVND,
-                originalPriceTHB: priceInfo.originalPriceTHB,
-                originalPriceVND: priceInfo.originalPriceVND,
-                shoujiaRmb: data.shoujia || 0
-              });
-            }
-          }
-        }
-
-        // If no direct ID or direct ID not found on this origin, search newShangpinList with cleanCode
-        if (cleanCode) {
-          const listRes = await fetch('https://fzht.xuxug.com/api/api/newShangpinList', {
-            method: 'POST',
-            headers: {
-              'Accept': 'application/json, text/plain, */*',
-              'Content-Type': 'application/json',
-              'Origin': item.origin,
-              'Referer': `${item.origin}/`,
-              'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
-            },
-            body: JSON.stringify({
-              page: 1,
-              datainfo: { zuidijia: '', zuigaojia: '', guanjianci: cleanCode, biaoqian: [], paixu: '' }
-            })
-          });
-
-          if (listRes.ok) {
-            const listData = await listRes.json();
-            const list = listData?.data?.data || [];
-            
-            // STRICT MATCHING: Only accept item if its bianhao, id, or clean code matches!
-            // Never blindly pick list[0] to prevent mismatching accounts!
-            const matched = list.find(it => {
-              if (!it) return false;
-              if (String(it.id) === String(cleanCode)) return true;
-              const itBianhao = String(it.bianhao || '').trim().toLowerCase();
-              const target = String(cleanCode).trim().toLowerCase();
-              if (itBianhao === target) return true;
-              if (itBianhao.includes(target) || target.includes(itBianhao)) return true;
-              return false;
-            });
-
-            if (matched && matched.id) {
-              const detailRes = await fetch('https://fzht.xuxug.com/api/api/newGoodsDetails', {
-                method: 'POST',
-                headers: {
-                  'Accept': 'application/json, text/plain, */*',
-                  'Content-Type': 'application/json',
-                  'Origin': item.origin,
-                  'Referer': `${item.origin}/`,
-                  'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
-                },
-                body: JSON.stringify({ id: Number(matched.id) })
-              });
-
-              if (detailRes.ok) {
-                const detailData = await detailRes.json();
-                if (detailData.code === 'true' && detailData.data && detailData.data.title) {
-                  const data = detailData.data;
-                  const coverImg = data.img || '';
-                  const detailImages = [];
-                  const imgRegex = /src=["']([^"']+)["']/g;
-                  let match;
-                  while ((match = imgRegex.exec(data.xiangqing || '')) !== null) {
-                    if (match[1] && !detailImages.includes(match[1]) && match[1] !== coverImg) {
-                      detailImages.push(match[1]);
-                    }
-                  }
-
-                  const priceInfo = calculateTieredPrice(data.shoujia || 0);
-
-                  return res.status(200).json({
-                    success: true,
-                    source: item.code,
-                    sourceName: `${item.name}`,
-                    sourceUrl: item.url,
-                    rawId: data.id,
-                    bianhao: data.bianhao || cleanCode,
-                    title: data.title,
-                    coverImg,
-                    detailImages,
-                    specs: {
-                      shengcundengji: data.shengcundengji || 'สี่ขั้นตอน (Tier 4)',
-                      xinyongdengji: data.xinyongdengji || 'ระดับ 3 (สมบูรณ์)',
-                      shifoupaiwei: data.shifoupaiwei || '1',
-                      shoujiaRmb: data.shoujia || 0
-                    },
-                    priceTHB: priceInfo.priceTHB,
-                    priceVND: priceInfo.priceVND,
-                    originalPriceTHB: priceInfo.originalPriceTHB,
-                    originalPriceVND: priceInfo.originalPriceVND,
-                    shoujiaRmb: data.shoujia || 0
-                  });
-                }
-              }
-            }
-          }
-        }
-      } catch (err) {
-        console.error(`AYXDS [${item.code}] lookup error:`, err);
-      }
+    if (result) {
+      detailsCache.set(cacheKey, { timestamp: Date.now(), data: result });
+      return res.status(200).json(result);
     }
 
     return res.status(404).json({

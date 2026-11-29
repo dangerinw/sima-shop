@@ -1,6 +1,14 @@
 import React, { useState, useEffect } from 'react';
 import { translateChinesePubgTitle } from '../services/chinaSync/chinaAccountParser';
 
+// In-memory cache for ultra-fast instant opening of account detail images (0ms on revisit)
+const clientDetailCache = new Map();
+
+const getCacheKey = (acc) => {
+  if (!acc) return '';
+  return `${acc.sourceKey || ''}_${acc.rawBianhao || acc.bianhao || acc.id || ''}_${acc.rmbPrice || ''}`;
+};
+
 // Resolve direct Chinese platform URL for quick admin ordering
 export const getSourceUrl = (acc) => {
   if (!acc) return '';
@@ -168,25 +176,37 @@ export default function AccountModal({
     setCopiedText(false);
     setIsLightboxOpen(false);
     setLightboxZoom('fit');
-    const initialCover = account.coverImg || account.images?.[0] || '';
+
+    const cacheKey = getCacheKey(account);
+    const cached = clientDetailCache.get(cacheKey);
+
+    const initialCover = cached?.coverImg || account.coverImg || account.images?.[0] || '';
     setCoverImg(initialCover);
 
-    const initialDetails = account.detailImages || (account.images && account.images.length > 1 ? account.images.slice(1) : []);
+    const initialDetails = (cached?.detailImages && cached.detailImages.length > 0)
+      ? cached.detailImages
+      : (account.detailImages || (account.images && account.images.length > 1 ? account.images.slice(1) : []));
     setDetailImages(initialDetails);
     
-    // Default to detail screenshot if available, else cover
-    setActiveTab(initialDetails.length > 0 ? 'detail' : 'cover');
-
-    // If Chinese account and missing detail screenshots, attempt fetching live from serverless proxy
-    // (Exclude Xiafei direct packages and smurf accounts which already have authentic images & stock)
+    // Check if package/smurf
     const isPackageOrSmurf = account.isSmurf || account.category === 'smurf' || account.isCustomLocal || String(account.id).startsWith('CN-XF53') || String(account.id).startsWith('CN-SMURF');
-    if (account.region === 'cn' && !isPackageOrSmurf && initialDetails.length === 0) {
+    const isCnAccount = account.region === 'cn' && !isPackageOrSmurf;
+
+    if (initialDetails.length > 0) {
+      // If we already have high-res detail images (or cached in memory), show detail tab immediately!
+      setActiveTab('detail');
+      setLoadingDetailImg(false);
+    } else if (isCnAccount) {
+      // If Chinese account and missing detail screenshots, show loading state on detail tab immediately
+      setActiveTab('detail');
       setLoadingDetailImg(true);
+
       const targetCode = account.rawBianhao || account.bianhao || account.id?.replace(/^CN-/, '');
       const targetId = account.rawId || '';
       const targetSource = account.sourceKey || '';
+      const targetRmb = account.rmbPrice || '';
 
-      const queryUrl = `/api/china-details?bianhao=${encodeURIComponent(targetCode)}&id=${encodeURIComponent(targetId)}&source=${encodeURIComponent(targetSource)}`;
+      const queryUrl = `/api/china-details?bianhao=${encodeURIComponent(targetCode)}&id=${encodeURIComponent(targetId)}&source=${encodeURIComponent(targetSource)}&rmb=${encodeURIComponent(targetRmb)}`;
 
       fetch(queryUrl)
         .then((r) => (r.ok ? r.json() : null))
@@ -200,13 +220,13 @@ export default function AccountModal({
             if (data.detailImages && data.detailImages.length > 0) {
               setDetailImages(data.detailImages);
               account.detailImages = data.detailImages;
-              // Automatically switch to detail image once loaded
+              clientDetailCache.set(cacheKey, { coverImg: data.coverImg || initialCover, detailImages: data.detailImages });
               setActiveTab('detail');
             } else {
+              clientDetailCache.set(cacheKey, { coverImg: initialCover, detailImages: [] });
               setActiveTab('cover');
             }
           } else {
-            // Keep existing cover image and available status! Never mark sold out on image fetch failure.
             setActiveTab('cover');
           }
         })
@@ -214,8 +234,43 @@ export default function AccountModal({
           setLoadingDetailImg(false);
           setActiveTab('cover');
         });
+    } else {
+      setActiveTab('cover');
+      setLoadingDetailImg(false);
     }
   }, [account]);
+
+  // Handle manual retry fetch if detail image failed or was skipped
+  const handleRetryFetchDetail = () => {
+    if (!account) return;
+    setLoadingDetailImg(true);
+    setActiveTab('detail');
+    const targetCode = account.rawBianhao || account.bianhao || account.id?.replace(/^CN-/, '');
+    const targetId = account.rawId || '';
+    const targetSource = account.sourceKey || '';
+    const targetRmb = account.rmbPrice || '';
+    const cacheKey = getCacheKey(account);
+
+    const queryUrl = `/api/china-details?bianhao=${encodeURIComponent(targetCode)}&id=${encodeURIComponent(targetId)}&source=${encodeURIComponent(targetSource)}&rmb=${encodeURIComponent(targetRmb)}`;
+
+    fetch(queryUrl)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        setLoadingDetailImg(false);
+        if (data && data.success && data.detailImages && data.detailImages.length > 0) {
+          setDetailImages(data.detailImages);
+          account.detailImages = data.detailImages;
+          clientDetailCache.set(cacheKey, { coverImg: data.coverImg || coverImg, detailImages: data.detailImages });
+          setActiveTab('detail');
+        } else {
+          setActiveTab('cover');
+        }
+      })
+      .catch(() => {
+        setLoadingDetailImg(false);
+        setActiveTab('cover');
+      });
+  };
 
   // Handle ESC key to close lightbox or modal
   useEffect(() => {
@@ -672,15 +727,25 @@ export default function AccountModal({
                           ไอดีนี้แสดงภาพหน้าคลังสกิน 20 ช่อง
                         </h4>
                         <p className="text-xs text-slate-400 mb-6 leading-relaxed">
-                          ทางผู้ขายในระบบจีนได้แนบภาพสรุปคลัง 20 ช่องไว้เป็นภาพหลัก หากต้องการดูสกินหรือสถิติในเกมเพิ่มเติม สามารถทักแชทให้แอดมินเปิดสเปกให้ดูได้ทันทีครับ
+                          ทางผู้ขายในระบบจีนได้แนบภาพสรุปคลัง 20 ช่องไว้เป็นภาพหลัก หากต้องการดูสกินหรือสถิติในเกมเพิ่มเติม สามารถคลิกลองดึงภาพอีกครั้ง หรือทักแชทให้แอดมินเปิดสเปกให้ดูได้ทันทีครับ
                         </p>
-                        <button
-                          type="button"
-                          onClick={() => setActiveTab('cover')}
-                          className="py-2.5 px-5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-xs transition-all shadow-lg shadow-amber-900/20"
-                        >
-                          🖼️ สลับไปดูรูปหน้าคลังหลัก (สกิน 20 ช่อง)
-                        </button>
+                        <div className="flex items-center gap-3 flex-wrap justify-center">
+                          <button
+                            type="button"
+                            onClick={() => setActiveTab('cover')}
+                            className="py-2.5 px-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-black text-xs transition-all shadow-lg shadow-amber-900/20"
+                          >
+                            🖼️ สลับไปดูรูปหน้าคลังหลัก (สกิน 20 ช่อง)
+                          </button>
+                          <button
+                            type="button"
+                            onClick={handleRetryFetchDetail}
+                            className="py-2.5 px-4 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-600 font-bold text-xs transition-all flex items-center gap-1.5"
+                          >
+                            <span>🔄</span>
+                            <span>ลองดึงภาพอีกครั้ง</span>
+                          </button>
+                        </div>
                       </div>
                     )}
 
@@ -812,9 +877,23 @@ export default function AccountModal({
                   <span className="text-[10px] text-slate-400 block font-semibold">การโอนย้าย & ผูกมัด</span>
                   <span className="text-emerald-400 font-bold text-xs">{binding}</span>
                 </div>
-                <div className="p-3 rounded-xl bg-slate-950 border border-slate-800/80">
-                  <span className="text-[10px] text-slate-400 block font-semibold">ระดับ & เวลาเล่น</span>
-                  <span className="text-white font-bold text-xs">{rank} ({playtime})</span>
+                <div className={`p-3 rounded-xl border ${
+                  (String(account.rank || '').includes('Rank Ready') || String(account.rank || '').includes('Tier'))
+                    ? 'bg-amber-950/20 border-amber-500/40'
+                    : 'bg-slate-950 border-slate-800/80'
+                }`}>
+                  <span className="text-[10px] text-slate-400 block font-semibold flex items-center justify-between">
+                    <span>ระดับ & เวลาเล่น</span>
+                    {(String(account.rank || '').includes('Rank Ready') || String(account.rank || '').includes('Tier')) && (
+                      <span className="text-[9px] px-1.5 py-0.2 rounded bg-emerald-500/20 text-emerald-300 font-bold border border-emerald-500/30">
+                        พร้อมเล่นแรงค์ 80+
+                      </span>
+                    )}
+                  </span>
+                  <span className="text-white font-bold text-xs flex items-center gap-1 mt-0.5">
+                    <span>🎖️</span>
+                    <span>{rank} ({playtime})</span>
+                  </span>
                 </div>
                 <div className="p-3 rounded-xl bg-slate-950 border border-slate-800/80">
                   <span className="text-[10px] text-slate-400 block font-semibold">{t.modalWarranty}</span>

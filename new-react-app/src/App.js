@@ -568,6 +568,9 @@ function App() {
         a.gunLevel,
         a.gunLevel_th,
         a.gunLevel_en,
+        a.rank,
+        a.rank_th,
+        a.rank_en,
         a.details,
         a.details_th,
         (a.tags || []).join(' ')
@@ -580,8 +583,8 @@ function App() {
       } else {
         all++;
         if (a.category === 'progressive' || fullText.includes('progressive') || fullText.includes('lv.') || fullText.includes('max') || fullText.includes('ปืนอัปเกรด')) progressive++;
-        else if (a.category === 'rank-ready' || fullText.includes('rank') || fullText.includes('แรงค์') || fullText.includes('plus')) rankReady++;
-        else if (a.category === 'rare-skins' || fullText.includes('แรร์') || fullText.includes('bape') || fullText.includes('shroud') || fullText.includes('ทรงจีน') || fullText.includes('urus')) rareSkins++;
+        if (a.category === 'rank-ready' || (a.rank && (a.rank.toLowerCase().includes('rank ready') || a.rank.toLowerCase().includes('tier') || a.rank.includes('แรงค์'))) || fullText.includes('rank ready') || fullText.includes('พร้อมแรงค์') || fullText.includes('plus')) rankReady++;
+        if (a.category === 'rare-skins' || fullText.includes('แรร์') || fullText.includes('bape') || fullText.includes('shroud') || fullText.includes('ทรงจีน') || fullText.includes('urus') || fullText.includes('aston') || fullText.includes('cayenne') || fullText.includes('lambo')) rareSkins++;
       }
     }
     return { all, progressive, rankReady, rareSkins, smurf };
@@ -644,6 +647,9 @@ function App() {
           item.gunLevel,
           item.gunLevel_th,
           item.gunLevel_en,
+          item.rank,
+          item.rank_th,
+          item.rank_en,
           item.details,
           item.details_th,
           item.details_en,
@@ -655,8 +661,12 @@ function App() {
 
         const matchesKeywords = 
           (activeCategory === 'progressive' && (fullText.includes('progressive') || fullText.includes('lv.') || fullText.includes('max') || fullText.includes('ปืนอัปเกรด') || fullText.includes('เติบโต') || fullText.includes('ปืนโต') || fullText.includes('chroma'))) ||
-          (activeCategory === 'rank-ready' && (fullText.includes('rank') || fullText.includes('แรงค์') || fullText.includes('plus') || fullText.includes('พร้อมแรงค์') || fullText.includes('diamond') || fullText.includes('master'))) ||
-          (activeCategory === 'rare-skins' && (fullText.includes('แรร์') || fullText.includes('bape') || fullText.includes('shroud') || fullText.includes('ชุดแรร์') || fullText.includes('ทรงจีน') || fullText.includes('มัมมี่') || fullText.includes('urus') || fullText.includes('aston') || fullText.includes('cayenne')));
+          (activeCategory === 'rank-ready' && (
+            item.category === 'rank-ready' ||
+            (item.rank && (item.rank.toLowerCase().includes('rank ready') || item.rank.toLowerCase().includes('tier') || item.rank.includes('แรงค์'))) ||
+            fullText.includes('rank') || fullText.includes('แรงค์') || fullText.includes('plus') || fullText.includes('พร้อมแรงค์') || fullText.includes('diamond') || fullText.includes('master')
+          )) ||
+          (activeCategory === 'rare-skins' && (fullText.includes('แรร์') || fullText.includes('bape') || fullText.includes('shroud') || fullText.includes('ชุดแรร์') || fullText.includes('ทรงจีน') || fullText.includes('มัมมี่') || fullText.includes('urus') || fullText.includes('aston') || fullText.includes('cayenne') || fullText.includes('lambo')));
 
         if (!matchesDirect && !matchesTag && !matchesKeywords) return false;
       }
@@ -676,6 +686,9 @@ function App() {
           item.gunLevel,
           item.gunLevel_th,
           item.gunLevel_en,
+          item.rank,
+          item.rank_th,
+          item.rank_en,
           item.warranty,
           item.warranty_th,
           item.warranty_en,
@@ -709,6 +722,7 @@ function App() {
             )) ||
             (targetTag === 'rankready' && (
               item.category === 'rank-ready' ||
+              (item.rank && (item.rank.toLowerCase().includes('rank ready') || item.rank.toLowerCase().includes('tier') || item.rank.includes('แรงค์'))) ||
               fullText.includes('rank') ||
               fullText.includes('แรงค์') ||
               fullText.includes('plus')
