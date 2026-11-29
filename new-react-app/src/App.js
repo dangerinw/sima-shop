@@ -24,6 +24,7 @@ import { translations } from './data/translations';
 import { getStoredSettings, saveStoredSettings } from './data/defaultSettings';
 import { dbService } from './services/dbService';
 import { isSkinMatchingAccount } from './utils/pubgSkinMatcher';
+import { WEAPON_MAP, isWeaponMatchingAccount } from './data/pubgWeapons';
 
 // Cross-shop deduplication key helper for Chinese accounts
 function getCnDedupKey(acc) {
@@ -103,6 +104,25 @@ function App() {
   // Item Image Filter States ⭐ (Noctis-style filter)
   const [selectedItemIds, setSelectedItemIds] = useState([]);
   const [isItemFilterOpen, setIsItemFilterOpen] = useState(false);
+
+  // Base Weapons Filter States ⭐ (AUG, ACE32, M24, Dragunov, etc.)
+  const [selectedWeaponIds, setSelectedWeaponIds] = useState([]);
+  const [weaponMatchMode, setWeaponMatchMode] = useState('and'); // 'and' | 'or'
+
+  const handleToggleWeapon = useCallback((weaponId) => {
+    setSelectedWeaponIds((prev) => {
+      if (prev.includes(weaponId)) {
+        return prev.filter((id) => id !== weaponId);
+      }
+      return [...prev, weaponId];
+    });
+    setCurrentPage(1);
+  }, []);
+
+  const handleClearWeapons = useCallback(() => {
+    setSelectedWeaponIds([]);
+    setCurrentPage(1);
+  }, []);
 
   // Country Trading Rules Modal States ⭐ (China, Thailand, Vietnam)
   const [isRulesModalOpen, setIsRulesModalOpen] = useState(false);
@@ -487,7 +507,7 @@ function App() {
   // Reset pagination to page 1 whenever any filter or search query changes
   useEffect(() => {
     setCurrentPage(1);
-  }, [activeCategory, packageSubFilter, activeRegion, selectedTags, searchQuery, sortBy]);
+  }, [activeCategory, packageSubFilter, activeRegion, selectedTags, searchQuery, sortBy, selectedItemIds, selectedWeaponIds, weaponMatchMode]);
 
   // Current translation dictionary
   const t = useMemo(() => {
@@ -735,6 +755,21 @@ function App() {
         Array.isArray(item.skinItems) ? item.skinItems.map((it) => `${it.id} ${it.name} ${it.thaiName || ''}`).join(' ') : ''
       ].filter(Boolean).join(' ').toLowerCase();
 
+      // 4.5. Base Weapon Model Filter ⭐ (Select multiple weapons: AUG, ACE32, M24, Dragunov, etc.)
+      if (selectedWeaponIds && selectedWeaponIds.length > 0) {
+        const weaponMatches = selectedWeaponIds.map((wid) => {
+          const wObj = WEAPON_MAP.get(wid);
+          return wObj ? isWeaponMatchingAccount(wObj, item) : false;
+        });
+
+        if (weaponMatchMode === 'or') {
+          if (!weaponMatches.some(Boolean)) return false;
+        } else {
+          // Default 'and' mode: account must possess ALL selected weapons
+          if (!weaponMatches.every(Boolean)) return false;
+        }
+      }
+
       // 5. Item image / skin filter ⭐ (Noctis-style filter with Smart Fuzzy Alias Matcher)
       if (selectedFilterItems.length > 0) {
         const matchEveryItem = selectedFilterItems.every((selItem) => {
@@ -752,10 +787,23 @@ function App() {
             // Smart Gun & Skin Aliases
             if ((term === 'm4' || term === 'm416') && (fullCorpus.includes('m416') || fullCorpus.includes('หมูชมพู') || fullCorpus.includes('กลาเซีย') || fullCorpus.includes('ฟักทอง') || fullCorpus.includes('glacier'))) return true;
             if (term === 'aug' && (fullCorpus.includes('aug') || fullCorpus.includes('มิโนทอร์') || fullCorpus.includes('นีออน') || fullCorpus.includes('กระทิงทอง') || fullCorpus.includes('ระเบิดศึก') || fullCorpus.includes('minotaur'))) return true;
+            if ((term === 'ace' || term === 'ace32' || term === 'เอซีอี' || term === 'เอซ32') && (fullCorpus.includes('ace') || fullCorpus.includes('demon') || fullCorpus.includes('สัมผัสอสูร'))) return true;
+            if ((term === 'm24' || term === 'เอ็ม24') && (fullCorpus.includes('m24') || fullCorpus.includes('หงอคง') || fullCorpus.includes('doll cannon') || fullCorpus.includes('wukong') || fullCorpus.includes('สายรุ้ง'))) return true;
+            if ((term === 'dragunov' || term === 'ดรากูนอฟ' || term === 'ดากูนอฟ' || term === 'ดรากู' || term === 'ดากู' || term === 'svd') && (fullCorpus.includes('dragunov') || fullCorpus.includes('ดรากู') || fullCorpus.includes('ดากู') || fullCorpus.includes('德拉古诺夫') || fullCorpus.includes('svd') || fullCorpus.includes('rest in pink'))) return true;
             if ((term === 'beryl' || term === '762' || term === 'm762') && (fullCorpus.includes('beryl') || fullCorpus.includes('m762') || fullCorpus.includes('กิเลนไฟ') || fullCorpus.includes('762') || fullCorpus.includes('เมดูซ่า') || fullCorpus.includes('gear head'))) return true;
             if ((term === 'mk12' || term === 'mk') && (fullCorpus.includes('mk12') || fullCorpus.includes('เงามืด') || fullCorpus.includes('shadow lord') || fullCorpus.includes('โฮคัส'))) return true;
             if (term === 'awm' && (fullCorpus.includes('awm') || fullCorpus.includes('เมดูซ่า') || fullCorpus.includes('ฟันเฟือง') || fullCorpus.includes('gear head'))) return true;
-            if ((term === '98k' || term === 'kar98') && (fullCorpus.includes('kar98') || fullCorpus.includes('98k') || fullCorpus.includes('จักรวาล'))) return true;
+            if ((term === '98k' || term === 'kar98' || term === 'kar98k') && (fullCorpus.includes('kar98') || fullCorpus.includes('98k') || fullCorpus.includes('จักรวาล'))) return true;
+            if ((term === 'mini' || term === 'mini14') && (fullCorpus.includes('mini') || fullCorpus.includes('yule') || fullCorpus.includes('คริสต์มาส'))) return true;
+            if (term === 'slr' && (fullCorpus.includes('slr') || fullCorpus.includes('buzzkill') || fullCorpus.includes('dollhouse'))) return true;
+            if (term === 'akm' && (fullCorpus.includes('akm') || fullCorpus.includes('ak') || fullCorpus.includes('เอเค'))) return true;
+            if (term === 'groza' && (fullCorpus.includes('groza') || fullCorpus.includes('โกซ่า') || fullCorpus.includes('absolute'))) return true;
+            if ((term === 'mp5' || term === 'mp5k') && (fullCorpus.includes('mp5') || fullCorpus.includes('zero-g'))) return true;
+            if (term === 'm249' && (fullCorpus.includes('m249') || fullCorpus.includes('ปืนร้อย') || fullCorpus.includes('cerberus'))) return true;
+            if ((term === 'กระทะ' || term === 'pan') && (fullCorpus.includes('pan') || fullCorpus.includes('กระทะ'))) return true;
+            if (term === 'ar' && (fullCorpus.includes('aug') || fullCorpus.includes('m416') || fullCorpus.includes('beryl') || fullCorpus.includes('762') || fullCorpus.includes('ace') || fullCorpus.includes('akm') || fullCorpus.includes('groza') || fullCorpus.includes('scar'))) return true;
+            if (term === 'dmr' && (fullCorpus.includes('dragunov') || fullCorpus.includes('ดรากู') || fullCorpus.includes('ดากู') || fullCorpus.includes('mk12') || fullCorpus.includes('mini') || fullCorpus.includes('slr') || fullCorpus.includes('sks'))) return true;
+            if ((term === 'sr' || term === 'sniper') && (fullCorpus.includes('m24') || fullCorpus.includes('kar98') || fullCorpus.includes('98k') || fullCorpus.includes('awm') || fullCorpus.includes('สไน'))) return true;
             if (term === 'หมู' && (fullCorpus.includes('หมูชมพู') || fullCorpus.includes('หมูทองคำ') || fullCorpus.includes('pigsy'))) return true;
             if (term === 'กระทิง' && (fullCorpus.includes('กระทิงทอง') || fullCorpus.includes('มิโนทอร์') || fullCorpus.includes('minotaur'))) return true;
             if (term === 'มัมมี่' && (fullCorpus.includes('มัมมี่ดำ') || fullCorpus.includes('มัมมี่ขาว') || fullCorpus.includes('ผ้าพันแผล') || fullCorpus.includes('mummy'))) return true;
@@ -783,7 +831,7 @@ function App() {
       }
       return a.id === b.id ? 0 : (b.id > a.id ? 1 : -1);
     });
-  }, [accounts, activeCategory, packageSubFilter, activeRegion, selectedTags, searchQuery, sortBy, currency, selectedFilterItems]);
+  }, [accounts, activeCategory, packageSubFilter, activeRegion, selectedTags, searchQuery, sortBy, currency, selectedFilterItems, selectedWeaponIds, weaponMatchMode]);
 
   // Storefront Pagination Calculations
   const totalPages = Math.max(1, Math.ceil(filteredAccounts.length / pageSize));
@@ -1088,6 +1136,11 @@ function App() {
         selectedItemIds={selectedItemIds}
         onRemoveSelectedItem={(id) => setSelectedItemIds((prev) => prev.filter((i) => i !== id))}
         onClearItemFilter={() => setSelectedItemIds([])}
+        selectedWeaponIds={selectedWeaponIds}
+        onToggleWeapon={handleToggleWeapon}
+        onClearWeapons={handleClearWeapons}
+        weaponMatchMode={weaponMatchMode}
+        onSetWeaponMatchMode={setWeaponMatchMode}
       />
 
       {/* Main Account Catalog */}
@@ -1203,7 +1256,7 @@ function App() {
         onOpenWarranty={handleOpenWarranty}
       />
 
-      {/* Item Image Filter Modal ⭐ (Noctis-style filter) */}
+      {/* Item Image & Base Weapons Filter Modal ⭐ */}
       <ItemFilterModal
         isOpen={isItemFilterOpen}
         onClose={() => setIsItemFilterOpen(false)}
@@ -1212,6 +1265,14 @@ function App() {
           setSelectedItemIds(ids);
           setCurrentPage(1);
         }}
+        selectedWeaponIds={selectedWeaponIds}
+        onApplyWeapons={(wIds, mode) => {
+          setSelectedWeaponIds(wIds);
+          setWeaponMatchMode(mode);
+          setCurrentPage(1);
+        }}
+        weaponMatchMode={weaponMatchMode}
+        onSetWeaponMatchMode={setWeaponMatchMode}
         accounts={accounts}
         lang={lang}
       />

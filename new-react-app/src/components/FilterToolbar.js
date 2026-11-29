@@ -1,5 +1,25 @@
 import React from 'react';
 import filterCategoriesData from '../data/filterCategories.json';
+import { WEAPON_MAP } from '../data/pubgWeapons';
+
+const POPULAR_QUICK_WEAPONS = [
+  'w-aug',
+  'w-ace32',
+  'w-m24',
+  'w-dragunov',
+  'w-m416',
+  'w-m762',
+  'w-mk12',
+  'w-awm',
+  'w-kar98k',
+  'w-akm',
+  'w-mini14',
+  'w-slr',
+  'w-groza',
+  'w-mp5k',
+  'w-m249',
+  'w-pan'
+];
 
 const allFilterItemsMap = new Map();
 filterCategoriesData.forEach((cat) => {
@@ -36,7 +56,12 @@ export default function FilterToolbar({
   onOpenItemFilter,
   selectedItemIds = [],
   onRemoveSelectedItem,
-  onClearItemFilter
+  onClearItemFilter,
+  selectedWeaponIds = [],
+  onToggleWeapon,
+  onClearWeapons,
+  weaponMatchMode = 'and',
+  onSetWeaponMatchMode
 }) {
   const quickTags = [
     { id: 'Progressive', label: t.tagProgressive },
@@ -189,6 +214,48 @@ export default function FilterToolbar({
 
         </div>
 
+        {/* Quick Weapon Models Filter Bar ⭐ (AUG, ACE32, M24, Dragunov...) */}
+        <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none text-xs bg-slate-950/60 p-2 rounded-2xl border border-slate-850">
+          <div className="flex items-center gap-1.5 shrink-0 px-2 py-1 text-slate-400 font-bold">
+            <span className="text-amber-400 text-sm">🔫</span>
+            <span className="whitespace-nowrap">{lang === 'th' ? 'เลือกรุ่นปืนด่วน:' : 'Quick Guns:'}</span>
+          </div>
+
+          {POPULAR_QUICK_WEAPONS.map((wid) => {
+            const w = WEAPON_MAP.get(wid);
+            if (!w) return null;
+            const isSelected = selectedWeaponIds.includes(wid);
+            return (
+              <button
+                key={w.id}
+                type="button"
+                onClick={() => onToggleWeapon && onToggleWeapon(w.id)}
+                className={`px-3 py-1.5 rounded-xl font-bold whitespace-nowrap transition-all flex items-center gap-1.5 border text-xs cursor-pointer shrink-0 ${
+                  isSelected
+                    ? 'bg-amber-400 text-black border-amber-300 shadow-md shadow-amber-500/25 scale-[1.03] ring-1 ring-amber-300'
+                    : 'bg-slate-900/90 text-slate-300 border-slate-800 hover:border-slate-750 hover:bg-slate-850 hover:text-white'
+                }`}
+                title={`ค้นหาไอดีที่มีปืน ${w.name} (${w.thaiName})`}
+              >
+                {w.localIcon && (
+                  <img src={w.localIcon} alt={w.name} className="w-4 h-4 object-contain brightness-110" />
+                )}
+                <span>{w.name}</span>
+                {isSelected && <span className="font-black text-black">✓</span>}
+              </button>
+            );
+          })}
+
+          <button
+            type="button"
+            onClick={onOpenItemFilter}
+            className="px-3 py-1.5 rounded-xl font-bold whitespace-nowrap transition-all flex items-center gap-1 bg-gradient-to-r from-amber-500/20 to-purple-500/20 text-amber-300 border border-amber-500/40 hover:border-amber-400 hover:text-white text-xs cursor-pointer shrink-0 shadow-sm"
+          >
+            <span>+</span>
+            <span>{lang === 'th' ? 'เลือกปืน/หมวดปืนเพิ่มเติม 🎯' : 'More Weapons 🎯'}</span>
+          </button>
+        </div>
+
         {/* Hybrid Showcase Banner for Smurf Accounts & Workshop Crates ⭐ */}
         {activeCategory === 'smurf' ? (
           <div className="flex flex-col gap-2.5 animate-in fade-in">
@@ -272,6 +339,79 @@ export default function FilterToolbar({
                 {counts.smurf || 245}
               </span>
               <span>→</span>
+            </button>
+          </div>
+        )}
+
+        {/* Active Weapon Filter Tags Bar ⭐ */}
+        {selectedWeaponIds.length > 0 && (
+          <div className="p-3 rounded-2xl bg-gradient-to-r from-amber-950/40 via-slate-950 to-slate-950 border border-amber-500/50 flex items-center gap-2 flex-wrap shadow-xl animate-in fade-in">
+            <span className="text-xs font-bold text-amber-400 flex items-center gap-1.5 shrink-0">
+              <span>🔫</span>
+              <span>{lang === 'th' ? 'รุ่นปืนที่เลือกกรอง:' : 'Selected Guns:'}</span>
+            </span>
+
+            {selectedWeaponIds.map((wid) => {
+              const w = WEAPON_MAP.get(wid);
+              if (!w) return null;
+              return (
+                <span
+                  key={w.id}
+                  className="inline-flex items-center gap-1.5 pl-2 pr-2 py-1 rounded-xl bg-amber-500/20 border border-amber-500/60 text-amber-200 text-xs font-bold shadow-sm"
+                >
+                  {w.localIcon && (
+                    <img src={w.localIcon} alt={w.name} className="w-5 h-5 object-contain" />
+                  )}
+                  <span>{w.name}</span>
+                  <span className="text-[10px] text-amber-400/80 font-normal">({w.categoryLabel})</span>
+                  <button
+                    type="button"
+                    onClick={() => onToggleWeapon && onToggleWeapon(w.id)}
+                    className="w-4 h-4 rounded-full bg-slate-800 hover:bg-rose-600 text-slate-300 hover:text-white flex items-center justify-center text-[10px] transition-colors ml-0.5 cursor-pointer"
+                    title={`ลบปืน ${w.name}`}
+                  >
+                    ✕
+                  </button>
+                </span>
+              );
+            })}
+
+            {/* Match Mode Switcher (AND vs OR) */}
+            {selectedWeaponIds.length >= 2 && (
+              <div className="inline-flex items-center gap-1 bg-slate-900 px-2 py-0.5 rounded-lg border border-slate-800 text-[11px]">
+                <button
+                  type="button"
+                  onClick={() => onSetWeaponMatchMode && onSetWeaponMatchMode('and')}
+                  className={`px-2 py-0.5 rounded font-bold cursor-pointer transition-all ${
+                    weaponMatchMode === 'and'
+                      ? 'bg-amber-400 text-black shadow'
+                      : 'text-slate-400 hover:text-white'
+                  }`}
+                  title="ต้องมีครบทุกปืนที่เลือกในไอดีเดียว"
+                >
+                  ✓ มีครบทุกปืน (AND)
+                </button>
+                <button
+                  type="button"
+                  onClick={() => onSetWeaponMatchMode && onSetWeaponMatchMode('or')}
+                  className={`px-2 py-0.5 rounded font-bold cursor-pointer transition-all ${
+                    weaponMatchMode === 'or'
+                      ? 'bg-amber-400 text-black shadow'
+                      : 'text-slate-400 hover:text-white'
+                  }`}
+                  title="มีปืนใดปืนหนึ่งก็ค้นพบ"
+                >
+                  ○ มีปืนใดปืนหนึ่ง (OR)
+                </button>
+              </div>
+            )}
+
+            <button
+              type="button"
+              onClick={onClearWeapons}
+              className="text-xs text-rose-400 hover:underline px-2 py-1 font-semibold cursor-pointer"
+            >
+              {lang === 'th' ? 'ล้างรุ่นปืนทั้งหมด' : 'Clear guns'}
             </button>
           </div>
         )}
