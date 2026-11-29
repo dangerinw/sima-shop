@@ -254,8 +254,7 @@ export default function Navbar({
                 }}
                 className="px-3.5 py-2.5 rounded-xl text-slate-200 hover:bg-slate-800/60 hover:text-white flex items-center gap-2.5 transition-colors text-left"
               >
-                <span>📜</span>
-                <span>{t.navRules}</span>
+                <span>{t.navRules && t.navRules.startsWith('📜') ? t.navRules : `📜 ${t.navRules}`}</span>
               </button>
               <button
                 type="button"
@@ -285,40 +284,35 @@ export default function Navbar({
                 onClick={() => setMobileMenuOpen(false)}
                 className="px-3.5 py-2.5 rounded-xl text-slate-200 hover:bg-slate-800/60 hover:text-white flex items-center gap-2.5 transition-colors"
               >
-                <span>🛡️</span>
-                <span>{t.navWarranty}</span>
+                <span>{t.navWarranty && t.navWarranty.startsWith('🛡️') ? t.navWarranty : `🛡️ ${t.navWarranty}`}</span>
               </a>
               <a 
                 href="#gcoin-codes" 
                 onClick={() => setMobileMenuOpen(false)}
                 className="px-3.5 py-2.5 rounded-xl bg-amber-500/10 text-amber-300 font-bold hover:bg-amber-500/20 flex items-center gap-2.5 transition-colors border border-amber-500/30"
               >
-                <span>🪙</span>
-                <span>{t.navGcoinCodes || 'กด Code & เติม G-Coin (All New Code)'}</span>
+                <span>{t.navGcoinCodes && t.navGcoinCodes.startsWith('🪙') ? t.navGcoinCodes : `🪙 ${t.navGcoinCodes || 'กด Code & เติม G-Coin'}`}</span>
               </a>
               <a 
                 href="#community" 
                 onClick={() => setMobileMenuOpen(false)}
                 className="px-3.5 py-2.5 rounded-xl bg-blue-500/10 text-cyan-300 font-bold hover:bg-blue-500/20 flex items-center gap-2.5 transition-colors border border-blue-500/30"
               >
-                <span>🎧</span>
-                <span>{t.navCommunity || 'หาตี้เล่น PUBG (TeamSpeak: THPUBG-TS)'}</span>
+                <span>{t.navCommunity && t.navCommunity.startsWith('🎧') ? t.navCommunity : `🎧 ${t.navCommunity || 'หาตี้เล่น PUBG (TeamSpeak)'}`}</span>
               </a>
               <a 
                 href="#reviews" 
                 onClick={() => setMobileMenuOpen(false)}
                 className="px-3.5 py-2.5 rounded-xl text-slate-200 hover:bg-slate-800/60 hover:text-white flex items-center gap-2.5 transition-colors"
               >
-                <span>⭐</span>
-                <span>{t.navReviews}</span>
+                <span>{t.navReviews && t.navReviews.startsWith('⭐') ? t.navReviews : `⭐ ${t.navReviews}`}</span>
               </a>
               <a 
                 href="#faq" 
                 onClick={() => setMobileMenuOpen(false)}
                 className="px-3.5 py-2.5 rounded-xl text-slate-200 hover:bg-slate-800/60 hover:text-white flex items-center gap-2.5 transition-colors"
               >
-                <span>❓</span>
-                <span>{t.navFaq}</span>
+                <span>{t.navFaq && t.navFaq.startsWith('❓') ? t.navFaq : `❓ ${t.navFaq}`}</span>
               </a>
 
               {/* Trade Manager Card 1: SunsnappZ in Mobile Menu */}
