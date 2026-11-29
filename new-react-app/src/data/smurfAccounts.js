@@ -201,8 +201,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 新女团必选",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 高GB女团优选版 (ราคาจีน ¥154 หยวน)",
-    "gunLevel_en": "Package Spec: 高GB女团优选版 (¥154)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 高GB女团优选版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 高GB女团优选版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -212,7 +212,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/20/6db134c6-7518-473e-b373-586eabb9cb4c.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 高GB女团优选版\n- หมวดหมู่สินค้า: 高GB区\n- ป้ายกำกับ: 新女团必选\n- ราคาจีน: ¥154 หยวน (แปลงเป็นเงินไทย ฿900 บาท)\n- สต็อกพร้อมส่ง: 10 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 高GB女团优选版\n- หมวดหมู่สินค้า: 高GB区\n- ป้ายกำกับ: 新女团必选\n- สต็อกพร้อมส่ง: 10 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-562",
@@ -248,8 +248,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 新女团必选",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 高GB女团精选版 (ราคาจีน ¥187 หยวน)",
-    "gunLevel_en": "Package Spec: 高GB女团精选版 (¥187)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 高GB女团精选版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 高GB女团精选版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -259,7 +259,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/16/9dcb347c-90fa-4dda-9d2d-172ba715c00e.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 高GB女团精选版\n- หมวดหมู่สินค้า: 高GB区\n- ป้ายกำกับ: 新女团必选\n- ราคาจีน: ¥187 หยวน (แปลงเป็นเงินไทย ฿1,070 บาท)\n- สต็อกพร้อมส่ง: 10 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 高GB女团精选版\n- หมวดหมู่สินค้า: 高GB区\n- ป้ายกำกับ: 新女团必选\n- สต็อกพร้อมส่ง: 10 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-300",
@@ -295,8 +295,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 火爆",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 畅玩版 (ราคาจีน ¥67 หยวน)",
-    "gunLevel_en": "Package Spec: 畅玩版 (¥67)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 畅玩版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 畅玩版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -306,7 +306,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/07/bd8d4e1c-25a2-4ea0-b729-331d42ecb736.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 畅玩版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: 火爆\n- ราคาจีน: ¥67 หยวน (แปลงเป็นเงินไทย ฿400 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 畅玩版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: 火爆\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-312",
@@ -342,8 +342,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 火爆",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 进阶版 (ราคาจีน ¥78 หยวน)",
-    "gunLevel_en": "Package Spec: 进阶版 (¥78)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 进阶版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 进阶版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -353,7 +353,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/7f85bbd0-ad3e-4d78-ae80-01f2f0a82bfb.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 进阶版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: 火爆\n- ราคาจีน: ¥78 หยวน (แปลงเป็นเงินไทย ฿460 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 进阶版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: 火爆\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-304",
@@ -389,8 +389,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 火爆",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷进阶版 (ราคาจีน ¥78 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷进阶版 (¥78)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷进阶版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷进阶版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -400,7 +400,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/62687466-ec0b-4226-a00b-ee108280400b.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷进阶版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: 火爆\n- ราคาจีน: ¥78 หยวน (แปลงเป็นเงินไทย ฿460 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷进阶版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: 火爆\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-305",
@@ -436,8 +436,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 热销",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 臻选版 (ราคาจีน ¥103 หยวน)",
-    "gunLevel_en": "Package Spec: 臻选版 (¥103)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 臻选版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 臻选版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -447,7 +447,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/10/720b57db-bce8-4df1-846a-cfa548551aa9.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 臻选版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: 热销\n- ราคาจีน: ¥103 หยวน (แปลงเป็นเงินไทย ฿640 บาท)\n- สต็อกพร้อมส่ง: 17 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 臻选版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: 热销\n- สต็อกพร้อมส่ง: 17 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-521",
@@ -483,8 +483,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 热销",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷臻选版 (ราคาจีน ¥100 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷臻选版 (¥100)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷臻选版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷臻选版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -494,7 +494,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/60aa6745-da87-4ee2-a8e7-c60da0cef6b7.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷臻选版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: 热销\n- ราคาจีน: ¥100 หยวน (แปลงเป็นเงินไทย ฿620 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷臻选版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: 热销\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-424",
@@ -530,8 +530,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 多马丁",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 多马丁高级版 (ราคาจีน ¥201 หยวน)",
-    "gunLevel_en": "Package Spec: 多马丁高级版 (¥201)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 多马丁高级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 多马丁高级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -541,7 +541,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/6f7b50ce-044c-4642-b26e-bec5e2773b03.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 多马丁高级版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: 多马丁\n- ราคาจีน: ¥201 หยวน (แปลงเป็นเงินไทย ฿1,150 บาท)\n- สต็อกพร้อมส่ง: 13 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 多马丁高级版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: 多马丁\n- สต็อกพร้อมส่ง: 13 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-426",
@@ -577,8 +577,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 多马丁",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 多马丁中级版 (ราคาจีน ¥143 หยวน)",
-    "gunLevel_en": "Package Spec: 多马丁中级版 (¥143)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 多马丁中级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 多马丁中级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -588,7 +588,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/16/ba8be95e-0ff3-41d1-837d-df055e6dd872.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 多马丁中级版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: 多马丁\n- ราคาจีน: ¥143 หยวน (แปลงเป็นเงินไทย ฿840 บาท)\n- สต็อกพร้อมส่ง: 16 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 多马丁中级版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: 多马丁\n- สต็อกพร้อมส่ง: 16 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-427",
@@ -624,8 +624,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 多马丁",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 多马丁初级版 (ราคาจีน ¥112 หยวน)",
-    "gunLevel_en": "Package Spec: 多马丁初级版 (¥112)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 多马丁初级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 多马丁初级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -635,7 +635,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/792d3c85-cedb-460e-8c21-2b3782e91d77.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 多马丁初级版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: 多马丁\n- ราคาจีน: ¥112 หยวน (แปลงเป็นเงินไทย ฿680 บาท)\n- สต็อกพร้อมส่ง: 16 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 多马丁初级版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: 多马丁\n- สต็อกพร้อมส่ง: 16 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-425",
@@ -671,8 +671,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 多马丁",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 多马丁入门版 (ราคาจีน ¥84 หยวน)",
-    "gunLevel_en": "Package Spec: 多马丁入门版 (¥84)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 多马丁入门版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 多马丁入门版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -682,7 +682,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/bd6cc463-41dc-4c4b-8aac-6980730c99c4.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 多马丁入门版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: 多马丁\n- ราคาจีน: ¥84 หยวน (แปลงเป็นเงินไทย ฿490 บาท)\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 多马丁入门版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: 多马丁\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-417",
@@ -718,8 +718,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 竞争者专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷引流竞争版 (ราคาจีน ¥32 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷引流竞争版 (¥32)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷引流竞争版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷引流竞争版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -729,7 +729,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/18189a42-0677-4ad7-b947-6ab11d48f49b.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷引流竞争版\n- หมวดหมู่สินค้า: 竞争者专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥32 หยวน (แปลงเป็นเงินไทย ฿220 บาท)\n- สต็อกพร้อมส่ง: 53 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷引流竞争版\n- หมวดหมู่สินค้า: 竞争者专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 53 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-422",
@@ -765,8 +765,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 竞争者专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 青铜竞争版 (ราคาจีน ¥49 หยวน)",
-    "gunLevel_en": "Package Spec: 青铜竞争版 (¥49)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 青铜竞争版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 青铜竞争版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -776,7 +776,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/e8514734-d7b7-4f39-be72-0c6817977373.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 青铜竞争版\n- หมวดหมู่สินค้า: 竞争者专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥49 หยวน (แปลงเป็นเงินไทย ฿300 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 青铜竞争版\n- หมวดหมู่สินค้า: 竞争者专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-421",
@@ -812,8 +812,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 竞争者专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷青铜竞争版 (ราคาจีน ¥49 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷青铜竞争版 (¥49)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷青铜竞争版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷青铜竞争版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -823,7 +823,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/61cd5dee-b5f7-47ee-9d07-19a62070402a.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷青铜竞争版\n- หมวดหมู่สินค้า: 竞争者专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥49 หยวน (แปลงเป็นเงินไทย ฿300 บาท)\n- สต็อกพร้อมส่ง: 27 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷青铜竞争版\n- หมวดหมู่สินค้า: 竞争者专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 27 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-423",
@@ -859,8 +859,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 竞争者专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 进阶竞争版 (ราคาจีน ¥78 หยวน)",
-    "gunLevel_en": "Package Spec: 进阶竞争版 (¥78)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 进阶竞争版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 进阶竞争版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -870,7 +870,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/83379129-1854-478a-974d-dbe7cfe414b3.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 进阶竞争版\n- หมวดหมู่สินค้า: 竞争者专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥78 หยวน (แปลงเป็นเงินไทย ฿460 บาท)\n- สต็อกพร้อมส่ง: 38 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 进阶竞争版\n- หมวดหมู่สินค้า: 竞争者专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 38 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-418",
@@ -906,8 +906,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 竞争者专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 臻选竞争版 (ราคาจีน ¥103 หยวน)",
-    "gunLevel_en": "Package Spec: 臻选竞争版 (¥103)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 臻选竞争版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 臻选竞争版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -917,7 +917,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/4099bd44-ee0f-42c9-9d9c-b7b5b87ad3f5.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 臻选竞争版\n- หมวดหมู่สินค้า: 竞争者专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥103 หยวน (แปลงเป็นเงินไทย ฿640 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 臻选竞争版\n- หมวดหมู่สินค้า: 竞争者专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-563",
@@ -953,8 +953,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 显卡专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡新手版 (ราคาจีน ¥76 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡新手版 (¥76)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡新手版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡新手版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -964,7 +964,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/07/800f09f9-7086-465d-bf29-d3fd775a0709.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡新手版\n- หมวดหมู่สินค้า: 显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥76 หยวน (แปลงเป็นเงินไทย ฿450 บาท)\n- สต็อกพร้อมส่ง: 42 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡新手版\n- หมวดหมู่สินค้า: 显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 42 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-402",
@@ -1000,8 +1000,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 显卡专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡入门版 (ราคาจีน ¥100 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡入门版 (¥100)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡入门版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡入门版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1011,7 +1011,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/2f0bac5d-136c-4947-8f33-7aecf2406981.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡入门版\n- หมวดหมู่สินค้า: 显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥100 หยวน (แปลงเป็นเงินไทย ฿620 บาท)\n- สต็อกพร้อมส่ง: 28 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡入门版\n- หมวดหมู่สินค้า: 显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 28 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-404",
@@ -1047,8 +1047,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 显卡专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡初级版 (ราคาจีน ¥137 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡初级版 (¥137)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡初级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡初级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1058,7 +1058,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/cf06a9a0-47fc-4533-a18d-8793824f5a70.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡初级版\n- หมวดหมู่สินค้า: 显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥137 หยวน (แปลงเป็นเงินไทย ฿810 บาท)\n- สต็อกพร้อมส่ง: 23 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡初级版\n- หมวดหมู่สินค้า: 显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 23 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-403",
@@ -1094,8 +1094,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 显卡专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡中级版 (ราคาจีน ¥167 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡中级版 (¥167)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡中级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡中级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1105,7 +1105,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/60adc0b9-74d0-4ac0-b0b5-e0d4ab1af206.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡中级版\n- หมวดหมู่สินค้า: 显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥167 หยวน (แปลงเป็นเงินไทย ฿970 บาท)\n- สต็อกพร้อมส่ง: 26 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡中级版\n- หมวดหมู่สินค้า: 显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 26 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-405",
@@ -1141,8 +1141,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 显卡专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡高级版 (ราคาจีน ¥221 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡高级版 (¥221)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡高级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡高级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1152,7 +1152,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/a4c5e11c-277a-45e1-9ad3-93eea2448da1.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡高级版\n- หมวดหมู่สินค้า: 显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥221 หยวน (แปลงเป็นเงินไทย ฿1,260 บาท)\n- สต็อกพร้อมส่ง: 25 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡高级版\n- หมวดหมู่สินค้า: 显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 25 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-533",
@@ -1188,8 +1188,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 显卡异色专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡新异色入门版 (ราคาจีน ¥221 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡新异色入门版 (¥221)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡新异色入门版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡新异色入门版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1199,7 +1199,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/21/b699f7f2-5eff-4445-80a0-7ffd745e7107.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡新异色入门版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥221 หยวน (แปลงเป็นเงินไทย ฿1,260 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡新异色入门版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-532",
@@ -1235,8 +1235,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 显卡异色专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡新异色初级版 (ราคาจีน ¥254 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡新异色初级版 (¥254)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡新异色初级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡新异色初级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1246,7 +1246,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/21/ca700939-6881-4c86-b33f-8c6beb05cb13.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡新异色初级版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥254 หยวน (แปลงเป็นเงินไทย ฿1,450 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡新异色初级版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-534",
@@ -1282,8 +1282,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 显卡异色专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡新异色中级版 (ราคาจีน ¥321 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡新异色中级版 (¥321)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡新异色中级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡新异色中级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1293,7 +1293,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/21/b7c94e3d-87ee-4202-80a1-e836b12c9718.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡新异色中级版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥321 หยวน (แปลงเป็นเงินไทย ฿1,840 บาท)\n- สต็อกพร้อมส่ง: 4 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡新异色中级版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 4 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-535",
@@ -1329,8 +1329,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 显卡异色专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡新异色高级版 (ราคาจีน ¥388 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡新异色高级版 (¥388)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡新异色高级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡新异色高级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1340,7 +1340,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/08/48153ffc-6e9a-4694-bdde-ce3476dd9932.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡新异色高级版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥388 หยวน (แปลงเป็นเงินไทย ฿2,220 บาท)\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡新异色高级版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-540",
@@ -1376,8 +1376,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 显卡异色专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡老异色入门版 (ราคาจีน ¥321 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡老异色入门版 (¥321)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡老异色入门版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡老异色入门版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1387,7 +1387,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/21/da08c4cc-21e4-4317-8e6a-a7bd44965ab5.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡老异色入门版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥321 หยวน (แปลงเป็นเงินไทย ฿1,840 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡老异色入门版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-538",
@@ -1423,8 +1423,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 显卡异色专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡老异色初级版 (ราคาจีน ¥344 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡老异色初级版 (¥344)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡老异色初级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡老异色初级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1434,7 +1434,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/21/413b0ea8-be5e-40c9-860b-6b01ae6feceb.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡老异色初级版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥344 หยวน (แปลงเป็นเงินไทย ฿1,970 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡老异色初级版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-539",
@@ -1470,8 +1470,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 显卡异色专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡老异色中级版 (ราคาจีน ¥444 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡老异色中级版 (¥444)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡老异色中级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡老异色中级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1481,7 +1481,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/21/f922662f-c007-45b8-977c-3d9113378fee.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡老异色中级版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥444 หยวน (แปลงเป็นเงินไทย ฿2,540 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡老异色中级版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-542",
@@ -1517,8 +1517,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 显卡异色专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡老异色高级版 (ราคาจีน ¥500 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡老异色高级版 (¥500)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡老异色高级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡老异色高级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1528,7 +1528,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/21/11a5ed17-5a32-449b-bf02-963228d87c35.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡老异色高级版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥500 หยวน (แปลงเป็นเงินไทย ฿2,860 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡老异色高级版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-541",
@@ -1564,8 +1564,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 显卡异色专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡双异色极品版 (ราคาจีน ¥1080 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡双异色极品版 (¥1080)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡双异色极品版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡双异色极品版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1575,7 +1575,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/13/f49f16ab-fbff-40d7-9ac9-ebff79d04234.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡双异色极品版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥1080 หยวน (แปลงเป็นเงินไทย ฿6,180 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡双异色极品版\n- หมวดหมู่สินค้า: 显卡异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-543",
@@ -1611,8 +1611,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 美杜莎异色专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎白蛇显卡顶级版 (ราคาจีน ¥1884 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎白蛇显卡顶级版 (¥1884)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎白蛇显卡顶级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎白蛇显卡顶级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1622,7 +1622,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/09/5706d6ce-6bc7-4a4e-b072-b04a23055d8c.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎白蛇显卡顶级版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥1884 หยวน (แปลงเป็นเงินไทย ฿10,780 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎白蛇显卡顶级版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-537",
@@ -1658,8 +1658,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 美杜莎异色专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎白蛇显卡初级版 (ราคาจีน ¥1115 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎白蛇显卡初级版 (¥1115)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎白蛇显卡初级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎白蛇显卡初级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1669,7 +1669,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/22/0871522f-8736-48bb-80c0-90854ad1007c.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎白蛇显卡初级版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥1115 หยวน (แปลงเป็นเงินไทย ฿6,380 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎白蛇显卡初级版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-536",
@@ -1705,8 +1705,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 美杜莎异色专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎白蛇98k权志龙版 (ราคาจีน ¥1784 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎白蛇98k权志龙版 (¥1784)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎白蛇98k权志龙版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎白蛇98k权志龙版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1716,7 +1716,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/21/53939f2b-0a19-4cd8-a607-69762ebf4c51.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎白蛇98k权志龙版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥1784 หยวน (แปลงเป็นเงินไทย ฿10,200 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎白蛇98k权志龙版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-408",
@@ -1752,8 +1752,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ PUBG夹克专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: PUBG夹克标准版 (ราคาจีน ¥78 หยวน)",
-    "gunLevel_en": "Package Spec: PUBG夹克标准版 (¥78)",
+    "gunLevel_th": "สเปกแพ็กเกจ: PUBG夹克标准版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: PUBG夹克标准版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1763,7 +1763,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/681bd3f4-22bb-4863-909a-b0ab3a528cdb.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: PUBG夹克标准版\n- หมวดหมู่สินค้า: PUBG夹克专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥78 หยวน (แปลงเป็นเงินไทย ฿460 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: PUBG夹克标准版\n- หมวดหมู่สินค้า: PUBG夹克专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-401",
@@ -1799,8 +1799,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ PUBG夹克专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: PUBG夹克优选版 (ราคาจีน ¥123 หยวน)",
-    "gunLevel_en": "Package Spec: PUBG夹克优选版 (¥123)",
+    "gunLevel_th": "สเปกแพ็กเกจ: PUBG夹克优选版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: PUBG夹克优选版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1810,7 +1810,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/5ecfeb6e-5004-4e31-bedd-c081eb50b424.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: PUBG夹克优选版\n- หมวดหมู่สินค้า: PUBG夹克专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥123 หยวน (แปลงเป็นเงินไทย ฿740 บาท)\n- สต็อกพร้อมส่ง: 4 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: PUBG夹克优选版\n- หมวดหมู่สินค้า: PUBG夹克专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 4 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-400",
@@ -1846,8 +1846,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ PUBG夹克专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: PUBG夹克尊享版 (ราคาจีน ¥143 หยวน)",
-    "gunLevel_en": "Package Spec: PUBG夹克尊享版 (¥143)",
+    "gunLevel_th": "สเปกแพ็กเกจ: PUBG夹克尊享版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: PUBG夹克尊享版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1857,7 +1857,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/90161791-9fe2-4ad6-9c3d-2a0af4063718.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: PUBG夹克尊享版\n- หมวดหมู่สินค้า: PUBG夹克专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥143 หยวน (แปลงเป็นเงินไทย ฿840 บาท)\n- สต็อกพร้อมส่ง: 10 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: PUBG夹克尊享版\n- หมวดหมู่สินค้า: PUBG夹克专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 10 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-493",
@@ -1893,8 +1893,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 宇宙98K专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 宇宙98k入门版 (ราคาจีน ¥58 หยวน)",
-    "gunLevel_en": "Package Spec: 宇宙98k入门版 (¥58)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 宇宙98k入门版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 宇宙98k入门版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1904,7 +1904,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/0f22605e-40b2-49b3-9ffe-073f39b868db.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 宇宙98k入门版\n- หมวดหมู่สินค้า: 宇宙98K专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥58 หยวน (แปลงเป็นเงินไทย ฿350 บาท)\n- สต็อกพร้อมส่ง: 21 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 宇宙98k入门版\n- หมวดหมู่สินค้า: 宇宙98K专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 21 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-490",
@@ -1940,8 +1940,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 宇宙98K专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 宇宙98k初级版 (ราคาจีน ¥84 หยวน)",
-    "gunLevel_en": "Package Spec: 宇宙98k初级版 (¥84)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 宇宙98k初级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 宇宙98k初级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1951,7 +1951,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/66f75d8d-54b8-4a42-981b-32d4b6575971.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 宇宙98k初级版\n- หมวดหมู่สินค้า: 宇宙98K专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥84 หยวน (แปลงเป็นเงินไทย ฿490 บาท)\n- สต็อกพร้อมส่ง: 28 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 宇宙98k初级版\n- หมวดหมู่สินค้า: 宇宙98K专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 28 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-491",
@@ -1987,8 +1987,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 宇宙98K专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 宇宙98k中级版 (ราคาจีน ¥112 หยวน)",
-    "gunLevel_en": "Package Spec: 宇宙98k中级版 (¥112)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 宇宙98k中级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 宇宙98k中级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -1998,7 +1998,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/21/15438914-23b9-47ee-9af7-0adce4617b42.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 宇宙98k中级版\n- หมวดหมู่สินค้า: 宇宙98K专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥112 หยวน (แปลงเป็นเงินไทย ฿680 บาท)\n- สต็อกพร้อมส่ง: 24 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 宇宙98k中级版\n- หมวดหมู่สินค้า: 宇宙98K专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 24 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-486",
@@ -2034,8 +2034,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 宇宙98K专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 宇宙98k高级版 (ราคาจีน ¥145 หยวน)",
-    "gunLevel_en": "Package Spec: 宇宙98k高级版 (¥145)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 宇宙98k高级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 宇宙98k高级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2045,7 +2045,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/e6363458-96f9-4f8b-b5c3-5ce260c9b850.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 宇宙98k高级版\n- หมวดหมู่สินค้า: 宇宙98K专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥145 หยวน (แปลงเป็นเงินไทย ฿850 บาท)\n- สต็อกพร้อมส่ง: 17 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 宇宙98k高级版\n- หมวดหมู่สินค้า: 宇宙98K专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 17 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-489",
@@ -2081,8 +2081,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 宇宙98K专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 宇宙98k异色入门版 (ราคาจีน ¥154 หยวน)",
-    "gunLevel_en": "Package Spec: 宇宙98k异色入门版 (¥154)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 宇宙98k异色入门版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 宇宙98k异色入门版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2092,7 +2092,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/0e0a419c-7bef-4ee5-b3e9-1acd64caccf3.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 宇宙98k异色入门版\n- หมวดหมู่สินค้า: 宇宙98K专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥154 หยวน (แปลงเป็นเงินไทย ฿900 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 宇宙98k异色入门版\n- หมวดหมู่สินค้า: 宇宙98K专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-492",
@@ -2128,8 +2128,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 宇宙98K专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 宇宙98k异色初级版 (ราคาจีน ¥179 หยวน)",
-    "gunLevel_en": "Package Spec: 宇宙98k异色初级版 (¥179)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 宇宙98k异色初级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 宇宙98k异色初级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2139,7 +2139,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/64b67b53-f245-4b43-ac52-de1ecfdfb8c2.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 宇宙98k异色初级版\n- หมวดหมู่สินค้า: 宇宙98K专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥179 หยวน (แปลงเป็นเงินไทย ฿1,020 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 宇宙98k异色初级版\n- หมวดหมู่สินค้า: 宇宙98K专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-488",
@@ -2175,8 +2175,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 宇宙98K专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 宇宙98k异色中级版 (ราคาจีน ¥232 หยวน)",
-    "gunLevel_en": "Package Spec: 宇宙98k异色中级版 (¥232)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 宇宙98k异色中级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 宇宙98k异色中级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2186,7 +2186,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/4392616f-b4de-4d6f-9e37-be02aacaf51b.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 宇宙98k异色中级版\n- หมวดหมู่สินค้า: 宇宙98K专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥232 หยวน (แปลงเป็นเงินไทย ฿1,330 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 宇宙98k异色中级版\n- หมวดหมู่สินค้า: 宇宙98K专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-487",
@@ -2222,8 +2222,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 宇宙98K专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 宇宙98k异色高级版 (ราคาจีน ¥266 หยวน)",
-    "gunLevel_en": "Package Spec: 宇宙98k异色高级版 (¥266)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 宇宙98k异色高级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 宇宙98k异色高级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2233,7 +2233,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/17/84b83925-2fc8-491e-8be1-a6866eca25e3.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 宇宙98k异色高级版\n- หมวดหมู่สินค้า: 宇宙98K专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥266 หยวน (แปลงเป็นเงินไทย ฿1,520 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 宇宙98k异色高级版\n- หมวดหมู่สินค้า: 宇宙98K专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-407",
@@ -2269,8 +2269,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 美杜莎显卡专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡优选版 (ราคาจีน ¥411 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎显卡优选版 (¥411)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡优选版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎显卡优选版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2280,7 +2280,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/505062ed-c541-4c9b-823b-578a8d28a23b.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎显卡优选版\n- หมวดหมู่สินค้า: 美杜莎显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥411 หยวน (แปลงเป็นเงินไทย ฿2,350 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎显卡优选版\n- หมวดหมู่สินค้า: 美杜莎显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-409",
@@ -2316,8 +2316,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 美杜莎显卡专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡精选版 (ราคาจีน ¥545 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎显卡精选版 (¥545)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡精选版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎显卡精选版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2327,7 +2327,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/14/25a191ac-ab24-4408-bae5-db515adc6db3.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎显卡精选版\n- หมวดหมู่สินค้า: 美杜莎显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥545 หยวน (แปลงเป็นเงินไทย ฿3,120 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎显卡精选版\n- หมวดหมู่สินค้า: 美杜莎显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-406",
@@ -2363,8 +2363,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 美杜莎显卡专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡进阶版 (ราคาจีน ¥600 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎显卡进阶版 (¥600)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡进阶版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎显卡进阶版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2374,7 +2374,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/d4c0b1f3-25a1-4248-b074-dac5e876374d.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎显卡进阶版\n- หมวดหมู่สินค้า: 美杜莎显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥600 หยวน (แปลงเป็นเงินไทย ฿3,430 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎显卡进阶版\n- หมวดหมู่สินค้า: 美杜莎显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-410",
@@ -2410,8 +2410,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 美杜莎显卡专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡豪华版 (ราคาจีน ¥701 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎显卡豪华版 (¥701)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡豪华版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎显卡豪华版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2421,7 +2421,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/16/9d58d95c-7a90-4fa0-987c-022e47d75421.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎显卡豪华版\n- หมวดหมู่สินค้า: 美杜莎显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥701 หยวน (แปลงเป็นเงินไทย ฿4,010 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎显卡豪华版\n- หมวดหมู่สินค้า: 美杜莎显卡专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-269",
@@ -2457,8 +2457,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎黑蛇优选版 (ราคาจีน ¥254 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎黑蛇优选版 (¥254)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎黑蛇优选版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎黑蛇优选版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2468,7 +2468,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/28/b891ca4d-8ab2-4a51-a669-fc5bbc9e1d45.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎黑蛇优选版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: 精品\n- ราคาจีน: ¥254 หยวน (แปลงเป็นเงินไทย ฿1,450 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎黑蛇优选版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: 精品\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-271",
@@ -2504,8 +2504,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎黑蛇精选版 (ราคาจีน ¥487 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎黑蛇精选版 (¥487)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎黑蛇精选版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎黑蛇精选版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2515,7 +2515,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/28/8f426a06-b910-4818-a78f-e6304197c0a1.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎黑蛇精选版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: 精品\n- ราคาจีน: ¥487 หยวน (แปลงเป็นเงินไทย ฿2,790 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎黑蛇精选版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: 精品\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-270",
@@ -2551,8 +2551,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎白蛇尊享版 (ราคาจีน ¥679 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎白蛇尊享版 (¥679)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎白蛇尊享版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎白蛇尊享版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2562,7 +2562,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/04/41daf797-de61-4afc-a6ac-1b65e1c554ce.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎白蛇尊享版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: 精品\n- ราคาจีน: ¥679 หยวน (แปลงเป็นเงินไทย ฿3,880 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎白蛇尊享版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: 精品\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-272",
@@ -2598,8 +2598,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎白蛇卓越版 (ราคาจีน ¥1896 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎白蛇卓越版 (¥1896)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎白蛇卓越版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎白蛇卓越版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2609,7 +2609,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/28/e1f054b6-39b3-4236-970e-5d1763229f68.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎白蛇卓越版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: 精品\n- ราคาจีน: ¥1896 หยวน (แปลงเป็นเงินไทย ฿10,850 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎白蛇卓越版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: 精品\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-552",
@@ -2645,8 +2645,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 宿傩入门版 (ราคาจีน ¥65 หยวน)",
-    "gunLevel_en": "Package Spec: 宿傩入门版 (¥65)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 宿傩入门版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 宿傩入门版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2656,7 +2656,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/26/05708b89-ecc4-45b1-92fc-887cb9260ef3.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 宿傩入门版\n- หมวดหมู่สินค้า: 精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥65 หยวน (แปลงเป็นเงินไทย ฿390 บาท)\n- สต็อกพร้อมส่ง: 34 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 宿傩入门版\n- หมวดหมู่สินค้า: 精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 34 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-553",
@@ -2692,8 +2692,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 宿傩中级版 (ราคาจีน ¥154 หยวน)",
-    "gunLevel_en": "Package Spec: 宿傩中级版 (¥154)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 宿傩中级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 宿傩中级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2703,7 +2703,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/18/29ab0143-53ed-41e4-b213-839e84f22660.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 宿傩中级版\n- หมวดหมู่สินค้า: 精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥154 หยวน (แปลงเป็นเงินไทย ฿900 บาท)\n- สต็อกพร้อมส่ง: 23 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 宿傩中级版\n- หมวดหมู่สินค้า: 精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 23 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-554",
@@ -2739,8 +2739,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 宿傩高级版 (ราคาจีน ¥162 หยวน)",
-    "gunLevel_en": "Package Spec: 宿傩高级版 (¥162)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 宿傩高级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 宿傩高级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2750,7 +2750,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/26/48839b9c-5b15-48ff-b0fc-2604a4a070c5.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 宿傩高级版\n- หมวดหมู่สินค้า: 精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥162 หยวน (แปลงเป็นเงินไทย ฿940 บาท)\n- สต็อกพร้อมส่ง: 23 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 宿傩高级版\n- หมวดหมู่สินค้า: 精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 23 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-555",
@@ -2786,8 +2786,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 宿傩顶级版 (ราคาจีน ¥195 หยวน)",
-    "gunLevel_en": "Package Spec: 宿傩顶级版 (¥195)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 宿傩顶级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 宿傩顶级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2797,7 +2797,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/18/be03689f-e294-4ddf-b715-2d2af5f7bab5.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 宿傩顶级版\n- หมวดหมู่สินค้า: 精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥195 หยวน (แปลงเป็นเงินไทย ฿1,120 บาท)\n- สต็อกพร้อมส่ง: 19 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 宿傩顶级版\n- หมวดหมู่สินค้า: 精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 19 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-556",
@@ -2833,8 +2833,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 宿傩纸壳子版 (ราคาจีน ¥76 หยวน)",
-    "gunLevel_en": "Package Spec: 宿傩纸壳子版 (¥76)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 宿傩纸壳子版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 宿傩纸壳子版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2844,7 +2844,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/26/fd7f08ee-4c68-4947-b8d0-27b5562ca707.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 宿傩纸壳子版\n- หมวดหมู่สินค้า: 精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥76 หยวน (แปลงเป็นเงินไทย ฿450 บาท)\n- สต็อกพร้อมส่ง: 17 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 宿傩纸壳子版\n- หมวดหมู่สินค้า: 精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 17 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-551",
@@ -2880,8 +2880,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 宿傩宇宙之力版 (ราคาจีน ¥98 หยวน)",
-    "gunLevel_en": "Package Spec: 宿傩宇宙之力版 (¥98)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 宿傩宇宙之力版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 宿傩宇宙之力版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2891,7 +2891,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/26/72d89505-3b29-4c64-bb13-5a04f053d117.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 宿傩宇宙之力版\n- หมวดหมู่สินค้า: 精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥98 หยวน (แปลงเป็นเงินไทย ฿610 บาท)\n- สต็อกพร้อมส่ง: 12 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 宿傩宇宙之力版\n- หมวดหมู่สินค้า: 精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 12 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-232",
@@ -2927,8 +2927,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 高GB",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 高GB标准版 (ราคาจีน ¥266 หยวน)",
-    "gunLevel_en": "Package Spec: 高GB标准版 (¥266)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 高GB标准版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 高GB标准版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2938,7 +2938,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/14/fdc2c49e-617d-4cd0-9f90-dc106417d216.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 高GB标准版\n- หมวดหมู่สินค้า: 高GB区\n- ป้ายกำกับ: 高GB\n- ราคาจีน: ¥266 หยวน (แปลงเป็นเงินไทย ฿1,520 บาท)\n- สต็อกพร้อมส่ง: 8 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 高GB标准版\n- หมวดหมู่สินค้า: 高GB区\n- ป้ายกำกับ: 高GB\n- สต็อกพร้อมส่ง: 8 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-518",
@@ -2974,8 +2974,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 高GB",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 高GB精英版 (ราคาจีน ¥290 หยวน)",
-    "gunLevel_en": "Package Spec: 高GB精英版 (¥290)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 高GB精英版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 高GB精英版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -2985,7 +2985,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/14/14a4a4d7-94dd-4256-ad94-0940a85e38e9.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 高GB精英版\n- หมวดหมู่สินค้า: 高GB区\n- ป้ายกำกับ: 高GB\n- ราคาจีน: ¥290 หยวน (แปลงเป็นเงินไทย ฿1,660 บาท)\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 高GB精英版\n- หมวดหมู่สินค้า: 高GB区\n- ป้ายกำกับ: 高GB\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-519",
@@ -3021,8 +3021,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 高GB",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 高GB���尊版 (ราคาจีน ¥323 หยวน)",
-    "gunLevel_en": "Package Spec: 高GB���尊版 (¥323)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 高GB���尊版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 高GB���尊版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3032,7 +3032,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/14/f9efceca-38b5-466b-886f-a5642f1c9c33.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 高GB���尊版\n- หมวดหมู่สินค้า: 高GB区\n- ป้ายกำกับ: 高GB\n- ราคาจีน: ¥323 หยวน (แปลงเป็นเงินไทย ฿1,850 บาท)\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 高GB���尊版\n- หมวดหมู่สินค้า: 高GB区\n- ป้ายกำกับ: 高GB\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-520",
@@ -3068,8 +3068,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 高GB",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 高GB终极版 (ราคาจีน ¥357 หยวน)",
-    "gunLevel_en": "Package Spec: 高GB终极版 (¥357)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 高GB终极版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 高GB终极版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3079,7 +3079,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/14/0797ebd8-a55d-441d-a93d-20460c734d06.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 高GB终极版\n- หมวดหมู่สินค้า: 高GB区\n- ป้ายกำกับ: 高GB\n- ราคาจีน: ¥357 หยวน (แปลงเป็นเงินไทย ฿2,040 บาท)\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 高GB终极版\n- หมวดหมู่สินค้า: 高GB区\n- ป้ายกำกับ: 高GB\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-295",
@@ -3115,8 +3115,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 哈雷专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 哈雷逐风版 (ราคาจีน ¥50 หยวน)",
-    "gunLevel_en": "Package Spec: 哈雷逐风版 (¥50)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 哈雷逐风版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 哈雷逐风版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3126,7 +3126,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/17/b1c8ed76-e14d-4e0d-874f-09b10acef346.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 哈雷逐风版\n- หมวดหมู่สินค้า: 哈雷专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥50 หยวน (แปลงเป็นเงินไทย ฿310 บาท)\n- สต็อกพร้อมส่ง: 31 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 哈雷逐风版\n- หมวดหมู่สินค้า: 哈雷专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 31 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-297",
@@ -3162,8 +3162,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 哈雷专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 哈雷乘风版 (ราคาจีน ¥56 หยวน)",
-    "gunLevel_en": "Package Spec: 哈雷乘风版 (¥56)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 哈雷乘风版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 哈雷乘风版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3173,7 +3173,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/17/6ea69d6f-851c-4480-9bc1-7d58a49d2cc5.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 哈雷乘风版\n- หมวดหมู่สินค้า: 哈雷专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥56 หยวน (แปลงเป็นเงินไทย ฿340 บาท)\n- สต็อกพร้อมส่ง: 25 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 哈雷乘风版\n- หมวดหมู่สินค้า: 哈雷专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 25 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-298",
@@ -3209,8 +3209,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 哈雷专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 哈雷凌风版 (ราคาจีน ¥32 หยวน)",
-    "gunLevel_en": "Package Spec: 哈雷凌风版 (¥32)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 哈雷凌风版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 哈雷凌风版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3220,7 +3220,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/15/83af1949-6a94-4ec1-a738-31df177896fe.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 哈雷凌风版\n- หมวดหมู่สินค้า: 哈雷专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥32 หยวน (แปลงเป็นเงินไทย ฿220 บาท)\n- สต็อกพร้อมส่ง: 33 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 哈雷凌风版\n- หมวดหมู่สินค้า: 哈雷专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 33 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-247",
@@ -3256,8 +3256,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 马丁精品专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 马丁逐梦启程版 (ราคาจีน ¥58 หยวน)",
-    "gunLevel_en": "Package Spec: 马丁逐梦启程版 (¥58)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 马丁逐梦启程版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 马丁逐梦启程版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3267,7 +3267,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/17/e8d8284c-81ca-4676-984c-261161abafab.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 马丁逐梦启程版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥58 หยวน (แปลงเป็นเงินไทย ฿350 บาท)\n- สต็อกพร้อมส่ง: 27 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 马丁逐梦启程版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 27 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-246",
@@ -3303,8 +3303,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 马丁精品专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 马丁筑梦进阶版 (ราคาจีน ¥84 หยวน)",
-    "gunLevel_en": "Package Spec: 马丁筑梦进阶版 (¥84)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 马丁筑梦进阶版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 马丁筑梦进阶版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3314,7 +3314,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/17/8eae47b7-09fa-4c0c-b45a-2f92562c68cd.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 马丁筑梦进阶版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥84 หยวน (แปลงเป็นเงินไทย ฿490 บาท)\n- สต็อกพร้อมส่ง: 22 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 马丁筑梦进阶版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 22 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-245",
@@ -3350,8 +3350,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 马丁精品专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 马丁燃梦冲刺版 (ราคาจีน ¥89 หยวน)",
-    "gunLevel_en": "Package Spec: 马丁燃梦冲刺版 (¥89)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 马丁燃梦冲刺版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 马丁燃梦冲刺版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3361,7 +3361,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/17/9d34cf15-214d-4c80-89ae-e0528bf2ddf4.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 马丁燃梦冲刺版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥89 หยวน (แปลงเป็นเงินไทย ฿510 บาท)\n- สต็อกพร้อมส่ง: 17 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 马丁燃梦冲刺版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 17 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-248",
@@ -3397,8 +3397,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 马丁精品专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 马丁圆梦典藏版 (ราคาจีน ¥210 หยวน)",
-    "gunLevel_en": "Package Spec: 马丁圆梦典藏版 (¥210)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 马丁圆梦典藏版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 马丁圆梦典藏版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3408,7 +3408,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/10/ce376bec-4027-4970-8cd8-8a17a3317453.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 马丁圆梦典藏版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥210 หยวน (แปลงเป็นเงินไทย ฿1,200 บาท)\n- สต็อกพร้อมส่ง: 14 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 马丁圆梦典藏版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 14 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-258",
@@ -3444,8 +3444,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 自玩",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 红信中级版 (ราคาจีน ¥47 หยวน)",
-    "gunLevel_en": "Package Spec: 红信中级版 (¥47)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 红信中级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 红信中级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3455,7 +3455,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/def27c02-348d-41a4-bd7e-b944cc02b0e5.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 红信中级版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: 自玩\n- ราคาจีน: ¥47 หยวน (แปลงเป็นเงินไทย ฿290 บาท)\n- สต็อกพร้อมส่ง: 60 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 红信中级版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: 自玩\n- สต็อกพร้อมส่ง: 60 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-274",
@@ -3491,8 +3491,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 自玩",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 红信初级版 (ราคาจีน ¥41 หยวน)",
-    "gunLevel_en": "Package Spec: 红信初级版 (¥41)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 红信初级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 红信初级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3502,7 +3502,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/30/61c16b34-3c91-4978-9110-0ba8148c781f.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 红信初级版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: 自玩\n- ราคาจีน: ¥41 หยวน (แปลงเป็นเงินไทย ฿260 บาท)\n- สต็อกพร้อมส่ง: 67 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 红信初级版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: 自玩\n- สต็อกพร้อมส่ง: 67 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-156",
@@ -3538,8 +3538,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ:  保时捷低级版 (ราคาจีน ¥125 หยวน)",
-    "gunLevel_en": "Package Spec:  保时捷低级版 (¥125)",
+    "gunLevel_th": "สเปกแพ็กเกจ:  保时捷低级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec:  保时捷低级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3549,7 +3549,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/25/b7fc952c-0214-4ef5-bd7c-ba3811d91612.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ:  保时捷低级版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥125 หยวน (แปลงเป็นเงินไทย ฿750 บาท)\n- สต็อกพร้อมส่ง: 39 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ:  保时捷低级版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 39 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-160",
@@ -3585,8 +3585,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷白金版 (ราคาจีน ¥145 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷白金版 (¥145)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷白金版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷白金版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3596,7 +3596,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/f7058480-b66f-4f5e-a4fa-2993bfe2254b.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷白金版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥145 หยวน (แปลงเป็นเงินไทย ฿850 บาท)\n- สต็อกพร้อมส่ง: 28 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷白金版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 28 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-313",
@@ -3632,8 +3632,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷优选版 (ราคาจีน ¥114 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷优选版 (¥114)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷优选版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷优选版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3643,7 +3643,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/b272d400-cf79-4a1c-8b1b-c42af283daf2.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷优选版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥114 หยวน (แปลงเป็นเงินไทย ฿690 บาท)\n- สต็อกพร้อมส่ง: 50 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷优选版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 50 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-157",
@@ -3679,8 +3679,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷黄金版 (ราคาจีน ¥333 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷黄金版 (¥333)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷黄金版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷黄金版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3690,7 +3690,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/20/3c56cf39-a290-4299-9a82-b55dbea16620.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷黄金版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥333 หยวน (แปลงเป็นเงินไทย ฿1,910 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷黄金版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-161",
@@ -3726,8 +3726,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷白银版 (ราคาจีน ¥117 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷白银版 (¥117)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷白银版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷白银版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3737,7 +3737,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/5fea7aaf-31e5-4050-8047-966704ec9c21.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷白银版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥117 หยวน (แปลงเป็นเงินไทย ฿710 บาท)\n- สต็อกพร้อมส่ง: 40 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷白银版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 40 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-155",
@@ -3773,8 +3773,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ:  保时捷简单版 (ราคาจีน ¥115 หยวน)",
-    "gunLevel_en": "Package Spec:  保时捷简单版 (¥115)",
+    "gunLevel_th": "สเปกแพ็กเกจ:  保时捷简单版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec:  保时捷简单版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3784,7 +3784,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/692fd801-d74b-4236-922e-f83de53479cd.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ:  保时捷简单版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥115 หยวน (แปลงเป็นเงินไทย ฿700 บาท)\n- สต็อกพร้อมส่ง: 4 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ:  保时捷简单版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 4 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-154",
@@ -3820,8 +3820,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ:  保时捷特惠版 (ราคาจีน ¥199 หยวน)",
-    "gunLevel_en": "Package Spec:  保时捷特惠版 (¥199)",
+    "gunLevel_th": "สเปกแพ็กเกจ:  保时捷特惠版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec:  保时捷特惠版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3831,7 +3831,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/05/d8a9a819-c6b7-4f44-aec6-9a89378c755a.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ:  保时捷特惠版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥199 หยวน (แปลงเป็นเงินไทย ฿1,140 บาท)\n- สต็อกพร้อมส่ง: 15 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ:  保时捷特惠版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 15 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-308",
@@ -3867,8 +3867,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷标准版 (ราคาจีน ¥73 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷标准版 (¥73)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷标准版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷标准版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3878,7 +3878,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/51e0c63a-2d59-4738-bbe7-ce7a1e572001.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷标准版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥73 หยวน (แปลงเป็นเงินไทย ฿430 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷标准版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-159",
@@ -3914,8 +3914,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷推荐版 (ราคาจีน ¥121 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷推荐版 (¥121)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷推荐版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷推荐版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3925,7 +3925,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/15/9559127e-c134-49cb-bcbd-8b4c34ae99a2.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷推荐版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥121 หยวน (แปลงเป็นเงินไทย ฿730 บาท)\n- สต็อกพร้อมส่ง: 35 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷推荐版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 35 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-217",
@@ -3961,8 +3961,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷普通版 (ราคาจีน ¥64 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷普通版 (¥64)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷普通版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷普通版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -3972,7 +3972,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/56d6e402-0abb-406b-86f1-ce1569ae02af.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷普通版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥64 หยวน (แปลงเป็นเงินไทย ฿380 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷普通版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-310",
@@ -4008,8 +4008,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷入门版 (ราคาจีน ¥58 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷入门版 (¥58)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷入门版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷入门版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4019,7 +4019,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/3a9c5632-0e54-4146-90c6-dba5835e530c.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷入门版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥58 หยวน (แปลงเป็นเงินไทย ฿350 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷入门版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-158",
@@ -4055,8 +4055,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷青铜版 (ราคาจีน ¥49 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷青铜版 (¥49)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷青铜版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷青铜版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4066,7 +4066,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/575fdd28-4255-4ec9-aa82-ac5e2fac6123.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷青铜版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥49 หยวน (แปลงเป็นเงินไทย ฿300 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷青铜版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-311",
@@ -4102,8 +4102,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷基础版 (ราคาจีน ¥33 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷基础版 (¥33)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷基础版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷基础版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4113,7 +4113,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/50ea82e6-dfc5-4450-aa9a-5d40795850d5.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷基础版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥33 หยวน (แปลงเป็นเงินไทย ฿220 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷基础版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-167",
@@ -4149,8 +4149,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷黄铜版 (ราคาจีน ¥45 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷黄铜版 (¥45)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷黄铜版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷黄铜版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4160,7 +4160,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/17/64e9ae8c-4199-4055-9918-a54483e83fda.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷黄铜版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥45 หยวน (แปลงเป็นเงินไทย ฿280 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷黄铜版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-302",
@@ -4196,8 +4196,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷尝鲜版 (ราคาจีน ¥56 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷尝鲜版 (¥56)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷尝鲜版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷尝鲜版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4207,7 +4207,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/20/70a442fd-0f9d-4ae4-8a82-14918f3af17f.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷尝鲜版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥56 หยวน (แปลงเป็นเงินไทย ฿340 บาท)\n- สต็อกพร้อมส่ง: 23 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷尝鲜版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 23 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-303",
@@ -4243,8 +4243,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷冒险版 (ราคาจีน ¥30 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷冒险版 (¥30)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷冒险版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷冒险版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4254,7 +4254,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/2723d50f-9cc7-4bab-876a-3cdef7e62325.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷冒险版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥30 หยวน (แปลงเป็นเงินไทย ฿210 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷冒险版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-163",
@@ -4290,8 +4290,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷引流版 (ราคาจีน ¥32 หยวน)",
-    "gunLevel_en": "Package Spec: 保时捷引流版 (¥32)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 保时捷引流版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 保时捷引流版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4301,7 +4301,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/25/f6e786f4-c162-4f17-bba5-2ac227bb033f.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 保时捷引流版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥32 หยวน (แปลงเป็นเงินไทย ฿220 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 保时捷引流版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-164",
@@ -4337,8 +4337,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 保时捷精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 跑车梦��版 (ราคาจีน ¥27 หยวน)",
-    "gunLevel_en": "Package Spec: 跑车梦��版 (¥27)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 跑车梦��版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 跑车梦��版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4348,7 +4348,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/25/0cdc586b-4016-4703-906b-ddd08afe9cba.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 跑车梦��版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥27 หยวน (แปลงเป็นเงินไทย ฿190 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 跑车梦��版\n- หมวดหมู่สินค้า: 保时捷精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-152",
@@ -4384,8 +4384,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 二代女团物资区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 多女团黄东豪华版 (ราคาจีน ¥254 หยวน)",
-    "gunLevel_en": "Package Spec: 多女团黄东豪华版 (¥254)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 多女团黄东豪华版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 多女团黄东豪华版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4395,7 +4395,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/5f743e6f-7716-4335-aa92-f08f69f2b467.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 多女团黄东豪华版\n- หมวดหมู่สินค้า: 二代女团物资区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥254 หยวน (แปลงเป็นเงินไทย ฿1,450 บาท)\n- สต็อกพร้อมส่ง: 11 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 多女团黄东豪华版\n- หมวดหมู่สินค้า: 二代女团物资区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 11 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-117",
@@ -4431,8 +4431,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 千票版本区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 纯数字双亚马逊版 (ราคาจีน ¥232 หยวน)",
-    "gunLevel_en": "Package Spec: 纯数字双亚马逊版 (¥232)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 纯数字双亚马逊版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 纯数字双亚马逊版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4442,7 +4442,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/e86e7bfd-1be5-4cb0-9c48-3993dfca0e0b.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 纯数字双亚马逊版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥232 หยวน (แปลงเป็นเงินไทย ฿1,330 บาท)\n- สต็อกพร้อมส่ง: 9 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 纯数字双亚马逊版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 9 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-65",
@@ -4478,8 +4478,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 千票版本区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 简装版 (ราคาจีน ¥210 หยวน)",
-    "gunLevel_en": "Package Spec: 简装版 (¥210)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 简装版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 简装版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4489,7 +4489,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/2e2d1294-c819-4b9c-b470-dc0470fd2e66.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 简装版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥210 หยวน (แปลงเป็นเงินไทย ฿1,200 บาท)\n- สต็อกพร้อมส่ง: 8 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 简装版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 8 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-150",
@@ -4525,8 +4525,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 千票版本区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 热销版 (ราคาจีน ¥110 หยวน)",
-    "gunLevel_en": "Package Spec: 热销版 (¥110)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 热销版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 热销版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4536,7 +4536,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/339acb8f-8137-45ee-aad0-06ce33fca3f3.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 热销版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥110 หยวน (แปลงเป็นเงินไทย ฿670 บาท)\n- สต็อกพร้อมส่ง: 50 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 热销版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 50 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-118",
@@ -4572,8 +4572,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 黄东精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 白金版 (ราคาจีน ¥187 หยวน)",
-    "gunLevel_en": "Package Spec: 白金版 (¥187)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 白金版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 白金版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4583,7 +4583,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/01116e11-3d09-4f62-8680-c6712f346e14.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 白金版\n- หมวดหมู่สินค้า: 黄东精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥187 หยวน (แปลงเป็นเงินไทย ฿1,070 บาท)\n- สต็อกพร้อมส่ง: 31 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 白金版\n- หมวดหมู่สินค้า: 黄东精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 31 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-307",
@@ -4619,8 +4619,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 千票版本区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 精选版 (ราคาจีน ¥117 หยวน)",
-    "gunLevel_en": "Package Spec: 精选版 (¥117)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 精选版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 精选版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4630,7 +4630,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/21/b2469689-4006-4d9c-bd67-5f124ef1632c.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 精选版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥117 หยวน (แปลงเป็นเงินไทย ฿710 บาท)\n- สต็อกพร้อมส่ง: 50 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 精选版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 50 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-116",
@@ -4666,8 +4666,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 千票版本区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 白银版 (ราคาจีน ¥117 หยวน)",
-    "gunLevel_en": "Package Spec: 白银版 (¥117)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 白银版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 白银版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4677,7 +4677,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/5fe8532e-0b22-4941-9ef3-858a7959d1ca.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 白银版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥117 หยวน (แปลงเป็นเงินไทย ฿710 บาท)\n- สต็อกพร้อมส่ง: 44 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 白银版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 44 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-67",
@@ -4713,8 +4713,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 千票版本区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 特惠版 (ราคาจีน ¥187 หยวน)",
-    "gunLevel_en": "Package Spec: 特惠版 (¥187)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 特惠版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 特惠版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4724,7 +4724,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/4def1908-167c-47fc-bb44-a36758219b73.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 特惠版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥187 หยวน (แปลงเป็นเงินไทย ฿1,070 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 特惠版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-88",
@@ -4760,8 +4760,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 千票版本区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 简单版 (ราคาจีน ¥128 หยวน)",
-    "gunLevel_en": "Package Spec: 简单版 (¥128)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 简单版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 简单版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4771,7 +4771,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/6590e69a-e2cc-4279-ae69-4e8eefea6202.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 简单版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥128 หยวน (แปลงเป็นเงินไทย ฿770 บาท)\n- สต็อกพร้อมส่ง: 36 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 简单版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 36 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-222",
@@ -4807,8 +4807,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 活动版 (ราคาจีน ¥65 หยวน)",
-    "gunLevel_en": "Package Spec: 活动版 (¥65)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 活动版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 活动版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4818,7 +4818,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/23/81d9cc84-1e06-4243-8a10-7b36b1b45378.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 活动版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥65 หยวน (แปลงเป็นเงินไทย ฿390 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 活动版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-115",
@@ -4854,8 +4854,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 推荐版 (ราคาจีน ¥134 หยวน)",
-    "gunLevel_en": "Package Spec: 推荐版 (¥134)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 推荐版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 推荐版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4865,7 +4865,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/18/a419059d-4e94-463f-ba81-ef21f20f2b15.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 推荐版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥134 หยวน (แปลงเป็นเงินไทย ฿800 บาท)\n- สต็อกพร้อมส่ง: 50 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 推荐版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 50 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-123",
@@ -4901,8 +4901,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 千票版本区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 布加迪版 (ราคาจีน ¥80 หยวน)",
-    "gunLevel_en": "Package Spec: 布加迪版 (¥80)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 布加迪版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 布加迪版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4912,7 +4912,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/4e3f8a38-0948-45fc-9636-8fb7d60349ea.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 布加迪版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥80 หยวน (แปลงเป็นเงินไทย ฿470 บาท)\n- สต็อกพร้อมส่ง: 50 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 布加迪版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 50 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-104",
@@ -4948,8 +4948,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 青铜版 (ราคาจีน ¥49 หยวน)",
-    "gunLevel_en": "Package Spec: 青铜版 (¥49)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 青铜版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 青铜版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -4959,7 +4959,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/98e3dff6-3bfc-49b7-8d40-a9d08c371f1c.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 青铜版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥49 หยวน (แปลงเป็นเงินไทย ฿300 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 青铜版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-223",
@@ -4995,8 +4995,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 素银版 (ราคาจีน ¥38 หยวน)",
-    "gunLevel_en": "Package Spec: 素银版 (¥38)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 素银版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 素银版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5006,7 +5006,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/af51f229-d889-4482-8701-c59d12d46668.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 素银版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥38 หยวน (แปลงเป็นเงินไทย ฿250 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 素银版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-243",
@@ -5042,8 +5042,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 马丁精品专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 初级马丁素银版 (ราคาจีน ¥47 หยวน)",
-    "gunLevel_en": "Package Spec: 初级马丁素银版 (¥47)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 初级马丁素银版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 初级马丁素银版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5053,7 +5053,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/ef8dd4d0-b093-4a8f-b308-df13019a971a.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 初级马丁素银版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥47 หยวน (แปลงเป็นเงินไทย ฿290 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 初级马丁素银版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-244",
@@ -5089,8 +5089,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 马丁精品专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 中级马丁素银版 (ราคาจีน ¥54 หยวน)",
-    "gunLevel_en": "Package Spec: 中级马丁素银版 (¥54)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 中级马丁素银版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 中级马丁素银版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5100,7 +5100,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/10/128d0de3-51c4-4d69-abc4-53b330aa8b07.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 中级马丁素银版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥54 หยวน (แปลงเป็นเงินไทย ฿330 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 中级马丁素银版\n- หมวดหมู่สินค้า: 马丁精品专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-314",
@@ -5136,8 +5136,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 新人版 (ราคาจีน ¥36 หยวน)",
-    "gunLevel_en": "Package Spec: 新人版 (¥36)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 新人版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 新人版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5147,7 +5147,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/2c4b8431-1e7a-4516-9c92-b8f8239d16c9.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 新人版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥36 หยวน (แปลงเป็นเงินไทย ฿240 บาท)\n- สต็อกพร้อมส่ง: 45 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 新人版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 45 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-110",
@@ -5183,8 +5183,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 引流版 (ราคาจีน ¥32 หยวน)",
-    "gunLevel_en": "Package Spec: 引流版 (¥32)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 引流版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 引流版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5194,7 +5194,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/25/7c2be003-d5b3-46c2-9c64-e38c72a01337.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 引流版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥32 หยวน (แปลงเป็นเงินไทย ฿220 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 引流版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-124",
@@ -5230,8 +5230,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 黄铜版 (ราคาจีน ¥40 หยวน)",
-    "gunLevel_en": "Package Spec: 黄铜版 (¥40)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 黄铜版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 黄铜版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5241,7 +5241,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/17/0c8a89f0-d65f-4e7b-a99e-e04c8812dae6.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 黄铜版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥40 หยวน (แปลงเป็นเงินไทย ฿260 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 黄铜版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-309",
@@ -5277,8 +5277,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 启航版 (ราคาจีน ¥25 หยวน)",
-    "gunLevel_en": "Package Spec: 启航版 (¥25)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 启航版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 启航版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5288,7 +5288,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/5730c0b3-2483-4e2b-9f28-02032b38167e.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 启航版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥25 หยวน (แปลงเป็นเงินไทย ฿180 บาท)\n- สต็อกพร้อมส่ง: 74 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 启航版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 74 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-306",
@@ -5324,8 +5324,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 滑雪镜定制版 (ราคาจีน ¥37 หยวน)",
-    "gunLevel_en": "Package Spec: 滑雪镜定制版 (¥37)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 滑雪镜定制版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 滑雪镜定制版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5335,7 +5335,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/5a8d1587-441f-4889-9c67-464f940bd9a2.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 滑雪镜定制版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥37 หยวน (แปลงเป็นเงินไทย ฿240 บาท)\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 滑雪镜定制版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-143",
@@ -5371,8 +5371,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 布加迪体验版 (ราคาจีน ¥25 หยวน)",
-    "gunLevel_en": "Package Spec: 布加迪体验版 (¥25)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 布加迪体验版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 布加迪体验版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5382,7 +5382,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/25/654c3bce-605d-4d03-979e-8e5be2ddbec7.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 布加迪体验版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥25 หยวน (แปลงเป็นเงินไทย ฿180 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 布加迪体验版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-250",
@@ -5418,8 +5418,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 黑铁版 (ราคาจีน ¥11 หยวน)",
-    "gunLevel_en": "Package Spec: 黑铁版 (¥11)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 黑铁版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 黑铁版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5429,7 +5429,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/74087a2b-539d-48fe-afc1-b43de884c1e2.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 黑铁版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥11 หยวน (แปลงเป็นเงินไทย ฿110 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 黑铁版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-340",
@@ -5465,8 +5465,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 萌新版 (ราคาจีน ¥4 หยวน)",
-    "gunLevel_en": "Package Spec: 萌新版 (¥4)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 萌新版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 萌新版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5476,7 +5476,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/a3a8e79a-65a1-42ac-80b5-c15d1f719ce3.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 萌新版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥4 หยวน (แปลงเป็นเงินไทย ฿70 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 萌新版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-95",
@@ -5512,8 +5512,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 千票版本区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 初级版 (ราคาจีน ¥100 หยวน)",
-    "gunLevel_en": "Package Spec: 初级版 (¥100)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 初级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 初级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5523,7 +5523,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/e4b66b3a-893f-4655-bdda-74df9e6c3516.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 初级版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥100 หยวน (แปลงเป็นเงินไทย ฿620 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 初级版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-195",
@@ -5559,8 +5559,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 千票版本区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 简化版 (ราคาจีน ¥98 หยวน)",
-    "gunLevel_en": "Package Spec: 简化版 (¥98)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 简化版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 简化版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5570,7 +5570,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/3731f723-ba7c-479d-834f-961c32b95362.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 简化版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥98 หยวน (แปลงเป็นเงินไทย ฿610 บาท)\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 简化版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-168",
@@ -5606,8 +5606,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 黄东精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 黄东基础版 (ราคาจีน ¥109 หยวน)",
-    "gunLevel_en": "Package Spec: 黄东基础版 (¥109)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 黄东基础版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 黄东基础版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5617,7 +5617,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/5bcd75d3-ffff-4edd-aa75-5742e89d9022.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 黄东基础版\n- หมวดหมู่สินค้า: 黄东精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥109 หยวน (แปลงเป็นเงินไทย ฿670 บาท)\n- สต็อกพร้อมส่ง: 32 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 黄东基础版\n- หมวดหมู่สินค้า: 黄东精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 32 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-169",
@@ -5653,8 +5653,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 黄东精品区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 黄东中级版 (ราคาจีน ¥145 หยวน)",
-    "gunLevel_en": "Package Spec: 黄东中级版 (¥145)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 黄东中级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 黄东中级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5664,7 +5664,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/d39fe37b-1975-48dc-89d2-0128265f0780.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 黄东中级版\n- หมวดหมู่สินค้า: 黄东精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥145 หยวน (แปลงเป็นเงินไทย ฿850 บาท)\n- สต็อกพร้อมส่ง: 24 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 黄东中级版\n- หมวดหมู่สินค้า: 黄东精品区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 24 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-72",
@@ -5700,8 +5700,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 悲喜套装区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 纯数字账号悲喜 (ราคาจีน ¥312 หยวน)",
-    "gunLevel_en": "Package Spec: 纯数字账号悲喜 (¥312)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 纯数字账号悲喜 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 纯数字账号悲喜 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5711,7 +5711,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/30/dc7f5146-e9a0-48f1-83ca-e83b318b89dd.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 纯数字账号悲喜\n- หมวดหมู่สินค้า: 悲喜套装区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥312 หยวน (แปลงเป็นเงินไทย ฿1,790 บาท)\n- สต็อกพร้อมส่ง: 10 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 纯数字账号悲喜\n- หมวดหมู่สินค้า: 悲喜套装区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 10 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-107",
@@ -5747,8 +5747,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 悲喜套装区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 悲喜小红鞋基础版 (ราคาจีน ¥187 หยวน)",
-    "gunLevel_en": "Package Spec: 悲喜小红鞋基础版 (¥187)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 悲喜小红鞋基础版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 悲喜小红鞋基础版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5758,7 +5758,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/db2cb837-7c9e-4638-92a7-37605923c29e.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 悲喜小红鞋基础版\n- หมวดหมู่สินค้า: 悲喜套装区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥187 หยวน (แปลงเป็นเงินไทย ฿1,070 บาท)\n- สต็อกพร้อมส่ง: 16 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 悲喜小红鞋基础版\n- หมวดหมู่สินค้า: 悲喜套装区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 16 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-209",
@@ -5794,8 +5794,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 千票版本区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 纯数字先锋版 (ราคาจีน ¥167 หยวน)",
-    "gunLevel_en": "Package Spec: 纯数字先锋版 (¥167)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 纯数字先锋版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 纯数字先锋版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5805,7 +5805,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/6f127c82-ed76-42f0-9053-a19cbe3e8a0b.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 纯数字先锋版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥167 หยวน (แปลงเป็นเงินไทย ฿970 บาท)\n- สต็อกพร้อมส่ง: 32 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 纯数字先锋版\n- หมวดหมู่สินค้า: 千票版本区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 32 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-301",
@@ -5841,8 +5841,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 悲喜套装区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 纯数字悲喜旗舰版 (ราคาจีน ¥156 หยวน)",
-    "gunLevel_en": "Package Spec: 纯数字悲喜旗舰版 (¥156)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 纯数字悲喜旗舰版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 纯数字悲喜旗舰版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5852,7 +5852,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/0b425d1d-6c0f-41c4-acd3-e0f76355095d.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 纯数字悲喜旗舰版\n- หมวดหมู่สินค้า: 悲喜套装区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥156 หยวน (แปลงเป็นเงินไทย ฿910 บาท)\n- สต็อกพร้อมส่ง: 44 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 纯数字悲喜旗舰版\n- หมวดหมู่สินค้า: 悲喜套装区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 44 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-377",
@@ -5888,8 +5888,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 悲喜套装区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 悲喜精选版 (ราคาจีน ¥61 หยวน)",
-    "gunLevel_en": "Package Spec: 悲喜精选版 (¥61)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 悲喜精选版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 悲喜精选版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5899,7 +5899,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/f0c5f30a-126d-43cc-8487-c85be15616ac.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 悲喜精选版\n- หมวดหมู่สินค้า: 悲喜套装区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥61 หยวน (แปลงเป็นเงินไทย ฿370 บาท)\n- สต็อกพร้อมส่ง: 50 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 悲喜精选版\n- หมวดหมู่สินค้า: 悲喜套装区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 50 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-198",
@@ -5935,8 +5935,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 悲喜套装区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 纯数字悲喜基础版 (ราคาจีน ¥69 หยวน)",
-    "gunLevel_en": "Package Spec: 纯数字悲喜基础版 (¥69)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 纯数字悲喜基础版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 纯数字悲喜基础版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5946,7 +5946,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/12/52fc2063-4115-4ab9-b793-705c560e0443.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 纯数字悲喜基础版\n- หมวดหมู่สินค้า: 悲喜套装区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥69 หยวน (แปลงเป็นเงินไทย ฿410 บาท)\n- สต็อกพร้อมส่ง: 50 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 纯数字悲喜基础版\n- หมวดหมู่สินค้า: 悲喜套装区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 50 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-251",
@@ -5982,8 +5982,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 纯数字新手版 (ราคาจีน ¥20 หยวน)",
-    "gunLevel_en": "Package Spec: 纯数字新手版 (¥20)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 纯数字新手版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 纯数字新手版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -5993,7 +5993,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/25/40dc8414-e42c-4ff1-9f30-55663be47fe7.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 纯数字新手版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥20 หยวน (แปลงเป็นเงินไทย ฿150 บาท)\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 纯数字新手版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 100 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-59",
@@ -6029,8 +6029,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 二代女团物资区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 黄东双TW夹克版 (ราคาจีน ¥355 หยวน)",
-    "gunLevel_en": "Package Spec: 黄东双TW夹克版 (¥355)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 黄东双TW夹克版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 黄东双TW夹克版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6040,7 +6040,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/4204ad49-90fa-4410-93bb-4365cf4d5848.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 黄东双TW夹克版\n- หมวดหมู่สินค้า: 二代女团物资区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥355 หยวน (แปลงเป็นเงินไทย ฿2,030 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 黄东双TW夹克版\n- หมวดหมู่สินค้า: 二代女团物资区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-172",
@@ -6076,8 +6076,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 二代女团物资区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 经典版 (ราคาจีน ¥223 หยวน)",
-    "gunLevel_en": "Package Spec: 经典版 (¥223)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 经典版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 经典版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6087,7 +6087,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/37f938d9-158a-44e1-9386-b657e7afd2a5.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 经典版\n- หมวดหมู่สินค้า: 二代女团物资区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥223 หยวน (แปลงเป็นเงินไทย ฿1,280 บาท)\n- สต็อกพร้อมส่ง: 9 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 经典版\n- หมวดหมู่สินค้า: 二代女团物资区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 9 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-63",
@@ -6123,8 +6123,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 二代女团物资区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 悲喜小红鞋高阶版 (ราคาจีน ¥433 หยวน)",
-    "gunLevel_en": "Package Spec: 悲喜小红鞋高阶版 (¥433)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 悲喜小红鞋高阶版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 悲喜小红鞋高阶版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6134,7 +6134,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/67ba717b-6eea-4424-ab5c-3e77aab9e1d9.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 悲喜小红鞋高阶版\n- หมวดหมู่สินค้า: 二代女团物资区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥433 หยวน (แปลงเป็นเงินไทย ฿2,480 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 悲喜小红鞋高阶版\n- หมวดหมู่สินค้า: 二代女团物资区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-66",
@@ -6170,8 +6170,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 二代女团物资区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 新手版 (ราคาจีน ¥656 หยวน)",
-    "gunLevel_en": "Package Spec: 新手版 (¥656)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 新手版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 新手版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6181,7 +6181,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/109f84ff-ec15-4f49-917a-4cabfb30983d.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 新手版\n- หมวดหมู่สินค้า: 二代女团物资区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥656 หยวน (แปลงเป็นเงินไทย ฿3,750 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 新手版\n- หมวดหมู่สินค้า: 二代女团物资区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-68",
@@ -6217,8 +6217,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 二代女团物资区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 版本3 (ราคาจีน ¥333 หยวน)",
-    "gunLevel_en": "Package Spec: 版本3 (¥333)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 版本3 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 版本3 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6228,7 +6228,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/14/9eabaf40-5796-4aaf-94ec-83de9bffbafb.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 版本3\n- หมวดหมู่สินค้า: 二代女团物资区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥333 หยวน (แปลงเป็นเงินไทย ฿1,910 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 版本3\n- หมวดหมู่สินค้า: 二代女团物资区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-69",
@@ -6264,8 +6264,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 二代女团物资区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 版本5 (ราคาจีน ¥400 หยวน)",
-    "gunLevel_en": "Package Spec: 版本5 (¥400)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 版本5 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 版本5 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6275,7 +6275,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/14/e7ff58da-e466-4c60-8017-e84edfeb4611.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 版本5\n- หมวดหมู่สินค้า: 二代女团物资区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥400 หยวน (แปลงเป็นเงินไทย ฿2,290 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 版本5\n- หมวดหมู่สินค้า: 二代女团物资区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-544",
@@ -6311,8 +6311,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 新品",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 80级悟空排位版 (ราคาจีน ¥210 หยวน)",
-    "gunLevel_en": "Package Spec: 80级悟空排位版 (¥210)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 80级悟空排位版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 80级悟空排位版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6322,7 +6322,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/29/2d42eaa4-0eed-4655-b872-7530dfade055.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 80级悟空排位版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: 新品\n- ราคาจีน: ¥210 หยวน (แปลงเป็นเงินไทย ฿1,200 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 80级悟空排位版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: 新品\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-182",
@@ -6358,8 +6358,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 悟空基础版 (ราคาจีน ¥545 หยวน)",
-    "gunLevel_en": "Package Spec: 悟空基础版 (¥545)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 悟空基础版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 悟空基础版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6369,7 +6369,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/8c14dcd8-0406-42fc-9f41-1cad9e0f7800.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 悟空基础版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥545 หยวน (แปลงเป็นเงินไทย ฿3,120 บาท)\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 悟空基础版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-181",
@@ -6405,8 +6405,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 悟空初级版 (ราคาจีน ¥433 หยวน)",
-    "gunLevel_en": "Package Spec: 悟空初级版 (¥433)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 悟空初级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 悟空初级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6416,7 +6416,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/3c7d1a74-3572-4265-9589-26b6306da8ef.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 悟空初级版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥433 หยวน (แปลงเป็นเงินไทย ฿2,480 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 悟空初级版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-344",
@@ -6452,8 +6452,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 美杜莎专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎基础版 (ราคาจีน ¥143 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎基础版 (¥143)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎基础版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎基础版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6463,7 +6463,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/18/4d5b3f9e-2060-44a4-b301-fbce337a26d8.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎基础版\n- หมวดหมู่สินค้า: 美杜莎专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥143 หยวน (แปลงเป็นเงินไทย ฿840 บาท)\n- สต็อกพร้อมส่ง: 20 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎基础版\n- หมวดหมู่สินค้า: 美杜莎专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 20 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-213",
@@ -6499,8 +6499,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 美杜莎专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎初级版 (ราคาจีน ¥165 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎初级版 (¥165)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎初级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎初级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6510,7 +6510,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/19/2e7cd686-48d7-45c7-b5c1-901e5b9b96b2.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎初级版\n- หมวดหมู่สินค้า: 美杜莎专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥165 หยวน (แปลงเป็นเงินไทย ฿960 บาท)\n- สต็อกพร้อมส่ง: 28 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎初级版\n- หมวดหมู่สินค้า: 美杜莎专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 28 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-215",
@@ -6546,8 +6546,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 美杜莎专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎中级版 (ราคาจีน ¥299 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎中级版 (¥299)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎中级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎中级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6557,7 +6557,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/1007c5bf-4be8-40c1-a3f5-95d8d82f89f5.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎中级版\n- หมวดหมู่สินค้า: 美杜莎专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥299 หยวน (แปลงเป็นเงินไทย ฿1,710 บาท)\n- สต็อกพร้อมส่ง: 23 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎中级版\n- หมวดหมู่สินค้า: 美杜莎专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 23 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-216",
@@ -6593,8 +6593,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 美杜莎专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎高级版 (ราคาจีน ¥323 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎高级版 (¥323)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎高级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎高级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6604,7 +6604,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/80e5c41d-6a6b-46f4-a340-1919aa0d118f.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎高级版\n- หมวดหมู่สินค้า: 美杜莎专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥323 หยวน (แปลงเป็นเงินไทย ฿1,850 บาท)\n- สต็อกพร้อมส่ง: 28 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎高级版\n- หมวดหมู่สินค้า: 美杜莎专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 28 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-432",
@@ -6640,8 +6640,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 圣诞mini专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 圣诞mini入门版 (ราคาจีน ¥65 หยวน)",
-    "gunLevel_en": "Package Spec: 圣诞mini入门版 (¥65)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 圣诞mini入门版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 圣诞mini入门版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6651,7 +6651,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/f3bd239e-c3e9-4bd9-89b9-3db9cbebb8cf.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 圣诞mini入门版\n- หมวดหมู่สินค้า: 圣诞mini专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥65 หยวน (แปลงเป็นเงินไทย ฿390 บาท)\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 圣诞mini入门版\n- หมวดหมู่สินค้า: 圣诞mini专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-433",
@@ -6687,8 +6687,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 圣诞mini专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 圣诞mini初级版 (ราคาจีน ¥95 หยวน)",
-    "gunLevel_en": "Package Spec: 圣诞mini初级版 (¥95)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 圣诞mini初级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 圣诞mini初级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6698,7 +6698,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/f17bad70-7cf1-4594-a834-0182490381e2.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 圣诞mini初级版\n- หมวดหมู่สินค้า: 圣诞mini专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥95 หยวน (แปลงเป็นเงินไทย ฿540 บาท)\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 圣诞mini初级版\n- หมวดหมู่สินค้า: 圣诞mini专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-434",
@@ -6734,8 +6734,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 圣诞mini专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 圣诞mini中级版 (ราคาจีน ¥123 หยวน)",
-    "gunLevel_en": "Package Spec: 圣诞mini中级版 (¥123)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 圣诞mini中级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 圣诞mini中级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6745,7 +6745,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/59803592-d871-41cc-95fb-ae6c36b355d3.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 圣诞mini中级版\n- หมวดหมู่สินค้า: 圣诞mini专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥123 หยวน (แปลงเป็นเงินไทย ฿740 บาท)\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 圣诞mini中级版\n- หมวดหมู่สินค้า: 圣诞mini专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-435",
@@ -6781,8 +6781,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 圣诞mini专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 圣诞mini高级版 (ราคาจีน ¥154 หยวน)",
-    "gunLevel_en": "Package Spec: 圣诞mini高级版 (¥154)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 圣诞mini高级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 圣诞mini高级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6792,7 +6792,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/11/968ffe22-8920-481b-9f23-175d17275635.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 圣诞mini高级版\n- หมวดหมู่สินค้า: 圣诞mini专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥154 หยวน (แปลงเป็นเงินไทย ฿900 บาท)\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 圣诞mini高级版\n- หมวดหมู่สินค้า: 圣诞mini专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-138",
@@ -6828,8 +6828,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 权志龙AUG区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: AUG体验版 (ราคาจีน ¥50 หยวน)",
-    "gunLevel_en": "Package Spec: AUG体验版 (¥50)",
+    "gunLevel_th": "สเปกแพ็กเกจ: AUG体验版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: AUG体验版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6839,7 +6839,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/48140606-e5ee-45bd-b02b-d4551d9f4a13.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: AUG体验版\n- หมวดหมู่สินค้า: 权志龙AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥50 หยวน (แปลงเป็นเงินไทย ฿310 บาท)\n- สต็อกพร้อมส่ง: 47 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: AUG体验版\n- หมวดหมู่สินค้า: 权志龙AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 47 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-144",
@@ -6875,8 +6875,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 权志龙AUG区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: AUG新手版 (ราคาจีน ¥109 หยวน)",
-    "gunLevel_en": "Package Spec: AUG新手版 (¥109)",
+    "gunLevel_th": "สเปกแพ็กเกจ: AUG新手版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: AUG新手版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6886,7 +6886,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/4ecb23b4-a0f7-4066-9c8f-7b79c0313154.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: AUG新手版\n- หมวดหมู่สินค้า: 权志龙AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥109 หยวน (แปลงเป็นเงินไทย ฿670 บาท)\n- สต็อกพร้อมส่ง: 22 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: AUG新手版\n- หมวดหมู่สินค้า: 权志龙AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 22 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-145",
@@ -6922,8 +6922,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 权志龙AUG区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: AUG普通版 (ราคาจีน ¥95 หยวน)",
-    "gunLevel_en": "Package Spec: AUG普通版 (¥95)",
+    "gunLevel_th": "สเปกแพ็กเกจ: AUG普通版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: AUG普通版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6933,7 +6933,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/9428313c-75da-481c-9bbe-6e1248b75378.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: AUG普通版\n- หมวดหมู่สินค้า: 权志龙AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥95 หยวน (แปลงเป็นเงินไทย ฿540 บาท)\n- สต็อกพร้อมส่ง: 23 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: AUG普通版\n- หมวดหมู่สินค้า: 权志龙AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 23 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-139",
@@ -6969,8 +6969,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 权志龙AUG区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: AUG入门版 (ราคาจีน ¥151 หยวน)",
-    "gunLevel_en": "Package Spec: AUG入门版 (¥151)",
+    "gunLevel_th": "สเปกแพ็กเกจ: AUG入门版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: AUG入门版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -6980,7 +6980,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/91174373-d06a-4b8c-874c-bd17c2ba526f.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: AUG入门版\n- หมวดหมู่สินค้า: 权志龙AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥151 หยวน (แปลงเป็นเงินไทย ฿890 บาท)\n- สต็อกพร้อมส่ง: 24 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: AUG入门版\n- หมวดหมู่สินค้า: 权志龙AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 24 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-137",
@@ -7016,8 +7016,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 权志龙AUG区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: AUG异色版 (ราคาจีน ¥277 หยวน)",
-    "gunLevel_en": "Package Spec: AUG异色版 (¥277)",
+    "gunLevel_th": "สเปกแพ็กเกจ: AUG异色版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: AUG异色版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7027,7 +7027,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/63c39c96-f698-4de0-8541-a08128244e75.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: AUG异色版\n- หมวดหมู่สินค้า: 权志龙AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥277 หยวน (แปลงเป็นเงินไทย ฿1,580 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: AUG异色版\n- หมวดหมู่สินค้า: 权志龙AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-438",
@@ -7063,8 +7063,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 双成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎权志龙aug版 (ราคาจีน ¥234 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎权志龙aug版 (¥234)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎权志龙aug版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎权志龙aug版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7074,7 +7074,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/21/88165bdc-3386-4a7f-8b85-74229663207e.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎权志龙aug版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- ราคาจีน: ¥234 หยวน (แปลงเป็นเงินไทย ฿1,340 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎权志龙aug版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-439",
@@ -7110,8 +7110,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 双成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎塞壬版 (ราคาจีน ¥223 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎塞壬版 (¥223)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎塞壬版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎塞壬版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7121,7 +7121,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/10586efb-09bb-4516-b249-1378a82fc65c.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎塞壬版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- ราคาจีน: ¥223 หยวน (แปลงเป็นเงินไทย ฿1,280 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎塞壬版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-440",
@@ -7157,8 +7157,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 双成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎牛头aug版 (ราคาจีน ¥299 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎牛头aug版 (¥299)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎牛头aug版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎牛头aug版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7168,7 +7168,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/75940a94-2c4d-4fa8-9d39-feec70a8864a.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎牛头aug版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- ราคาจีน: ¥299 หยวน (แปลงเป็นเงินไทย ฿1,710 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎牛头aug版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-441",
@@ -7204,8 +7204,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 双成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎圣诞mini版 (ราคาจีน ¥243 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎圣诞mini版 (¥243)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎圣诞mini版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎圣诞mini版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7215,7 +7215,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/ef8174b1-eda5-49d3-b688-82490cdf54b5.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎圣诞mini版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- ราคาจีน: ¥243 หยวน (แปลงเป็นเงินไทย ฿1,390 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎圣诞mini版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-442",
@@ -7251,8 +7251,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 双成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎纸壳子版 (ราคาจีน ¥173 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎纸壳子版 (¥173)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎纸壳子版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎纸壳子版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7262,7 +7262,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/55cef748-9d99-4443-a7b4-9ea5ed8e87e5.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎纸壳子版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- ราคาจีน: ¥173 หยวน (แปลงเป็นเงินไทย ฿1,000 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎纸壳子版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-443",
@@ -7298,8 +7298,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 双成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎宇宙之力98k版 (ราคาจีน ¥232 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎宇宙之力98k版 (¥232)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎宇宙之力98k版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎宇宙之力98k版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7309,7 +7309,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/a8c7ae5a-a093-4180-984b-0e7f21c99808.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎宇宙之力98k版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- ราคาจีน: ¥232 หยวน (แปลงเป็นเงินไทย ฿1,330 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎宇宙之力98k版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-444",
@@ -7345,8 +7345,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 双成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡圣诞mini版 (ราคาจีน ¥222 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡圣诞mini版 (¥222)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡圣诞mini版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡圣诞mini版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7356,7 +7356,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/31/184dbd15-4af9-444d-89d8-7ac7c88e7028.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡圣诞mini版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- ราคาจีน: ¥222 หยวน (แปลงเป็นเงินไทย ฿1,270 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡圣诞mini版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-445",
@@ -7392,8 +7392,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 双成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡纸壳子版 (ราคาจีน ¥163 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡纸壳子版 (¥163)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡纸壳子版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡纸壳子版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7403,7 +7403,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/1c59c643-15ca-4cfd-8867-98fad668d79c.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡纸壳子版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- ราคาจีน: ¥163 หยวน (แปลงเป็นเงินไทย ฿950 บาท)\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡纸壳子版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-446",
@@ -7439,8 +7439,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 双成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡权志龙aug版 (ราคาจีน ¥176 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡权志龙aug版 (¥176)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡权志龙aug版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡权志龙aug版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7450,7 +7450,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/ddca2ff4-7fdb-4fcb-950e-4093a94dde8f.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡权志龙aug版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- ราคาจีน: ¥176 หยวน (แปลงเป็นเงินไทย ฿1,010 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡权志龙aug版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-447",
@@ -7486,8 +7486,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 双成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡牛头aug版 (ราคาจีน ¥229 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡牛头aug版 (¥229)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡牛头aug版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡牛头aug版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7497,7 +7497,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/63e605e8-73c2-4c67-b64e-06944fa56c49.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡牛头aug版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- ราคาจีน: ¥229 หยวน (แปลงเป็นเงินไทย ฿1,310 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡牛头aug版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-448",
@@ -7533,8 +7533,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 双成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡宇宙之力98k版 (ราคาจีน ¥210 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡宇宙之力98k版 (¥210)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡宇宙之力98k版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡宇宙之力98k版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7544,7 +7544,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/47b0db56-88df-474f-8d6d-2b0b82c6019e.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡宇宙之力98k版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- ราคาจีน: ¥210 หยวน (แปลงเป็นเงินไทย ฿1,200 บาท)\n- สต็อกพร้อมส่ง: 7 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡宇宙之力98k版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- สต็อกพร้อมส่ง: 7 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-449",
@@ -7580,8 +7580,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 双成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡塞壬版 (ราคาจีน ¥177 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡塞壬版 (¥177)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡塞壬版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡塞壬版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7591,7 +7591,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/9f628649-6abc-4aa9-b59f-47cc71d2593b.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡塞壬版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- ราคาจีน: ¥177 หยวน (แปลงเป็นเงินไทย ฿1,010 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡塞壬版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-450",
@@ -7627,8 +7627,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 双成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 牛头圣诞mini版 (ราคาจีน ¥266 หยวน)",
-    "gunLevel_en": "Package Spec: 牛头圣诞mini版 (¥266)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 牛头圣诞mini版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 牛头圣诞mini版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7638,7 +7638,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/f7d7f847-791a-456c-9b0c-09f7ad42ef93.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 牛头圣诞mini版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- ราคาจีน: ¥266 หยวน (แปลงเป็นเงินไทย ฿1,520 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 牛头圣诞mini版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-451",
@@ -7674,8 +7674,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 双成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 牛头宇宙之力98k版 (ราคาจีน ¥201 หยวน)",
-    "gunLevel_en": "Package Spec: 牛头宇宙之力98k版 (¥201)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 牛头宇宙之力98k版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 牛头宇宙之力98k版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7685,7 +7685,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/881eac5c-ea56-41d0-a5ab-47758a0cdbec.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 牛头宇宙之力98k版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- ราคาจีน: ¥201 หยวน (แปลงเป็นเงินไทย ฿1,150 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 牛头宇宙之力98k版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-452",
@@ -7721,8 +7721,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 双成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 牛头权志龙aug版 (ราคาจีน ¥165 หยวน)",
-    "gunLevel_en": "Package Spec: 牛头权志龙aug版 (¥165)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 牛头权志龙aug版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 牛头权志龙aug版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7732,7 +7732,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/e22fd6f7-ff2f-4327-ba7e-4ec74dccd041.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 牛头权志龙aug版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- ราคาจีน: ¥165 หยวน (แปลงเป็นเงินไทย ฿960 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 牛头权志龙aug版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-453",
@@ -7768,8 +7768,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 双成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 权志龙aug宇宙之力98k版 (ราคาจีน ¥110 หยวน)",
-    "gunLevel_en": "Package Spec: 权志龙aug宇宙之力98k版 (¥110)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 权志龙aug宇宙之力98k版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 权志龙aug宇宙之力98k版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7779,7 +7779,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/6bef4362-c281-4465-878d-2a0468f75090.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 权志龙aug宇宙之力98k版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- ราคาจีน: ¥110 หยวน (แปลงเป็นเงินไทย ฿670 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 权志龙aug宇宙之力98k版\n- หมวดหมู่สินค้า: 双成长专区\n- ป้ายกำกับ: 双成长\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-456",
@@ -7815,8 +7815,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 三成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡牛头宇宙之力版 (ราคาจีน ¥300 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡牛头宇宙之力版 (¥300)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡牛头宇宙之力版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡牛头宇宙之力版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7826,7 +7826,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/577f919b-3673-45c1-98dd-5d7a393ed237.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡牛头宇宙之力版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- ราคาจีน: ¥300 หยวน (แปลงเป็นเงินไทย ฿1,720 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡牛头宇宙之力版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-457",
@@ -7862,8 +7862,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 三成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡权志龙宇宙版 (ราคาจีน ¥246 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡权志龙宇宙版 (¥246)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡权志龙宇宙版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡权志龙宇宙版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7873,7 +7873,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/2f6c8bfc-4bdd-4b62-890f-d585115b347a.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡权志龙宇宙版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- ราคาจีน: ¥246 หยวน (แปลงเป็นเงินไทย ฿1,410 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡权志龙宇宙版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-458",
@@ -7909,8 +7909,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 三成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡圣诞宇宙之力版 (ราคาจีน ¥389 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡圣诞宇宙之力版 (¥389)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡圣诞宇宙之力版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡圣诞宇宙之力版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7920,7 +7920,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/15/1d54be5a-0c05-40a1-9278-ce1db6a3bc52.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡圣诞宇宙之力版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- ราคาจีน: ¥389 หยวน (แปลงเป็นเงินไทย ฿2,230 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡圣诞宇宙之力版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-459",
@@ -7956,8 +7956,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 三成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡宇宙之力纸壳子版 (ราคาจีน ¥232 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡宇宙之力纸壳子版 (¥232)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡宇宙之力纸壳子版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡宇宙之力纸壳子版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -7967,7 +7967,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/626d63a4-2840-4fe9-b01a-26912fefd983.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡宇宙之力纸壳子版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- ราคาจีน: ¥232 หยวน (แปลงเป็นเงินไทย ฿1,330 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡宇宙之力纸壳子版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-460",
@@ -8003,8 +8003,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 四成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡权志龙宇宙塞壬版 (ราคาจีน ¥656 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡权志龙宇宙塞壬版 (¥656)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡权志龙宇宙塞壬版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡权志龙宇宙塞壬版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8014,7 +8014,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/26/7eb6d0e8-3e35-4828-bdd3-f6bd92827e31.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡权志龙宇宙塞壬版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 四成长\n- ราคาจีน: ¥656 หยวน (แปลงเป็นเงินไทย ฿3,750 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡权志龙宇宙塞壬版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 四成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-461",
@@ -8050,8 +8050,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 三成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡权志龙纸壳子版 (ราคาจีน ¥240 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡权志龙纸壳子版 (¥240)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡权志龙纸壳子版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡权志龙纸壳子版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8061,7 +8061,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/d0d741a1-39ad-4ba1-929d-64b27894b052.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡权志龙纸壳子版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- ราคาจีน: ¥240 หยวน (แปลงเป็นเงินไทย ฿1,370 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡权志龙纸壳子版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-462",
@@ -8097,8 +8097,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 三成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡宇宙之力版 (ราคาจีน ¥479 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎显卡宇宙之力版 (¥479)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡宇宙之力版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎显卡宇宙之力版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8108,7 +8108,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/489c3585-1ea6-4f21-b1b7-1ddffde0584c.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎显卡宇宙之力版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- ราคาจีน: ¥479 หยวน (แปลงเป็นเงินไทย ฿2,740 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎显卡宇宙之力版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-463",
@@ -8144,8 +8144,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 三成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡权志龙版 (ราคาจีน ¥444 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎显卡权志龙版 (¥444)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡权志龙版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎显卡权志龙版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8155,7 +8155,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/a583fda7-aadc-41a1-8976-f3cf267f8b97.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎显卡权志龙版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- ราคาจีน: ¥444 หยวน (แปลงเป็นเงินไทย ฿2,540 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎显卡权志龙版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-464",
@@ -8191,8 +8191,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 三成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡大菠萝版 (ราคาจีน ¥455 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎显卡大菠萝版 (¥455)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡大菠萝版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎显卡大菠萝版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8202,7 +8202,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/5d476d67-63b3-4280-ae62-63b2860d3b2e.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎显卡大菠萝版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- ราคาจีน: ¥455 หยวน (แปลงเป็นเงินไทย ฿2,600 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎显卡大菠萝版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-465",
@@ -8238,8 +8238,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 三成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎权志龙宇宙版 (ราคาจีน ¥424 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎权志龙宇宙版 (¥424)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎权志龙宇宙版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎权志龙宇宙版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8249,7 +8249,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/cf226675-ab9b-4888-927a-efe4c257c17f.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎权志龙宇宙版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- ราคาจีน: ¥424 หยวน (แปลงเป็นเงินไทย ฿2,430 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎权志龙宇宙版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-466",
@@ -8285,8 +8285,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 三成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎权志龙纸壳子版 (ราคาจีน ¥377 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎权志龙纸壳子版 (¥377)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎权志龙纸壳子版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎权志龙纸壳子版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8296,7 +8296,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/d0c351ed-3d76-42a3-b5e2-5b30ed55e5d4.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎权志龙纸壳子版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- ราคาจีน: ¥377 หยวน (แปลงเป็นเงินไทย ฿2,160 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎权志龙纸壳子版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-467",
@@ -8332,8 +8332,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 三成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 权志龙宇宙塞壬版 (ราคาจีน ¥206 หยวน)",
-    "gunLevel_en": "Package Spec: 权志龙宇宙塞壬版 (¥206)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 权志龙宇宙塞壬版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 权志龙宇宙塞壬版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8343,7 +8343,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/1ea7e762-cc27-425d-bd05-e215cbcff7df.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 权志龙宇宙塞壬版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- ราคาจีน: ¥206 หยวน (แปลงเป็นเงินไทย ฿1,180 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 权志龙宇宙塞壬版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-468",
@@ -8379,8 +8379,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 三成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎宇宙塞壬版 (ราคาจีน ¥656 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎宇宙塞壬版 (¥656)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎宇宙塞壬版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎宇宙塞壬版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8390,7 +8390,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/19/9db9181d-b5e2-4e36-acc2-1609310331fa.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎宇宙塞壬版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- ราคาจีน: ¥656 หยวน (แปลงเป็นเงินไทย ฿3,750 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎宇宙塞壬版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-469",
@@ -8426,8 +8426,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 三成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎大菠萝宇宙版 (ราคาจีน ¥411 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎大菠萝宇宙版 (¥411)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎大菠萝宇宙版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎大菠萝宇宙版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8437,7 +8437,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/84db659e-4f2f-4f2f-bb6d-cb2d7d7ebb35.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎大菠萝宇宙版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- ราคาจีน: ¥411 หยวน (แปลงเป็นเงินไทย ฿2,350 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎大菠萝宇宙版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-470",
@@ -8473,8 +8473,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 三成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡纸壳子版 (ราคาจีน ¥623 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎显卡纸壳子版 (¥623)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡纸壳子版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎显卡纸壳子版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8484,7 +8484,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/4b3b6bd0-945e-4af0-930d-d7617520ad84.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎显卡纸壳子版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- ราคาจีน: ¥623 หยวน (แปลงเป็นเงินไทย ฿3,560 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎显卡纸壳子版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-471",
@@ -8520,8 +8520,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 三成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡塞壬版 (ราคาจีน ¥642 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎显卡塞壬版 (¥642)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡塞壬版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎显卡塞壬版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8531,7 +8531,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/57b286e2-1333-4f0d-bcda-6deb8a2ff030.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎显卡塞壬版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- ราคาจีน: ¥642 หยวน (แปลงเป็นเงินไทย ฿3,670 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎显卡塞壬版\n- หมวดหมู่สินค้า: 三成长专区\n- ป้ายกำกับ: 三成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-472",
@@ -8567,8 +8567,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 四成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎权志龙宇宙纸壳子版 (ราคาจีน ¥881 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎权志龙宇宙纸壳子版 (¥881)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎权志龙宇宙纸壳子版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎权志龙宇宙纸壳子版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8578,7 +8578,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/5271afe5-4969-4aa1-831e-be07f5fc27b5.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎权志龙宇宙纸壳子版\n- หมวดหมู่สินค้า: 四成长专区\n- ป้ายกำกับ: 四成长\n- ราคาจีน: ¥881 หยวน (แปลงเป็นเงินไทย ฿5,040 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎权志龙宇宙纸壳子版\n- หมวดหมู่สินค้า: 四成长专区\n- ป้ายกำกับ: 四成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-473",
@@ -8614,8 +8614,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 四成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡权志龙宇宙纸壳子版 (ราคาจีน ¥701 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡权志龙宇宙纸壳子版 (¥701)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡权志龙宇宙纸壳子版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡权志龙宇宙纸壳子版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8625,7 +8625,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/683fc361-1685-483b-b601-cdc44232341a.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡权志龙宇宙纸壳子版\n- หมวดหมู่สินค้า: 四成长专区\n- ป้ายกำกับ: 四成长\n- ราคาจีน: ¥701 หยวน (แปลงเป็นเงินไทย ฿4,010 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡权志龙宇宙纸壳子版\n- หมวดหมู่สินค้า: 四成长专区\n- ป้ายกำกับ: 四成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-474",
@@ -8661,8 +8661,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 四成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡权志龙宇宙版 (ราคาจีน ¥1115 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎显卡权志龙宇宙版 (¥1115)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡权志龙宇宙版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎显卡权志龙宇宙版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8672,7 +8672,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/5b3e8d65-a4a6-4723-953e-3956bb31d911.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎显卡权志龙宇宙版\n- หมวดหมู่สินค้า: 四成长专区\n- ป้ายกำกับ: 四成长\n- ราคาจีน: ¥1115 หยวน (แปลงเป็นเงินไทย ฿6,380 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎显卡权志龙宇宙版\n- หมวดหมู่สินค้า: 四成长专区\n- ป้ายกำกับ: 四成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-475",
@@ -8708,8 +8708,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 四成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡宇宙纸壳子版 (ราคาจีน ¥991 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎显卡宇宙纸壳子版 (¥991)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡宇宙纸壳子版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎显卡宇宙纸壳子版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8719,7 +8719,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/ef3225aa-988e-470a-91e3-f9fedec52aa7.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎显卡宇宙纸壳子版\n- หมวดหมู่สินค้า: 四成长专区\n- ป้ายกำกับ: 四成长\n- ราคาจีน: ¥991 หยวน (แปลงเป็นเงินไทย ฿5,670 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎显卡宇宙纸壳子版\n- หมวดหมู่สินค้า: 四成长专区\n- ป้ายกำกับ: 四成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-476",
@@ -8755,8 +8755,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 四成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡权志龙纸壳子版 (ราคาจีน ¥1214 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎显卡权志龙纸壳子版 (¥1214)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎显卡权志龙纸壳子版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎显卡权志龙纸壳子版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8766,7 +8766,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/5f7e8779-3958-4dd6-a3ce-2e668c4b4b53.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎显卡权志龙纸壳子版\n- หมวดหมู่สินค้า: 四成长专区\n- ป้ายกำกับ: 四成长\n- ราคาจีน: ¥1214 หยวน (แปลงเป็นเงินไทย ฿6,940 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎显卡权志龙纸壳子版\n- หมวดหมู่สินค้า: 四成长专区\n- ป้ายกำกับ: 四成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-478",
@@ -8802,8 +8802,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 四成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡权志龙大菠萝宇宙版 (ราคาจีน ¥1004 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡权志龙大菠萝宇宙版 (¥1004)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡权志龙大菠萝宇宙版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡权志龙大菠萝宇宙版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8813,7 +8813,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/e1774f7c-e2cc-4ae3-9e3c-67c0cda6130d.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡权志龙大菠萝宇宙版\n- หมวดหมู่สินค้า: 四成长专区\n- ป้ายกำกับ: 四成长\n- ราคาจีน: ¥1004 หยวน (แปลงเป็นเงินไทย ฿5,740 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡权志龙大菠萝宇宙版\n- หมวดหมู่สินค้า: 四成长专区\n- ป้ายกำกับ: 四成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-479",
@@ -8849,8 +8849,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 四成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 显卡权志龙圣诞宇宙版 (ราคาจีน ¥1003 หยวน)",
-    "gunLevel_en": "Package Spec: 显卡权志龙圣诞宇宙版 (¥1003)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 显卡权志龙圣诞宇宙版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 显卡权志龙圣诞宇宙版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8860,7 +8860,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/580d4af8-1d60-4863-9aac-3d6c29fe6e0f.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 显卡权志龙圣诞宇宙版\n- หมวดหมู่สินค้า: 四成长专区\n- ป้ายกำกับ: 四成长\n- ราคาจีน: ¥1003 หยวน (แปลงเป็นเงินไทย ฿5,740 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 显卡权志龙圣诞宇宙版\n- หมวดหมู่สินค้า: 四成长专区\n- ป้ายกำกับ: 四成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-477",
@@ -8896,8 +8896,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 五成长",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 5成长武器极品版 (ราคาจีน ¥1437 หยวน)",
-    "gunLevel_en": "Package Spec: 5成长武器极品版 (¥1437)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 5成长武器极品版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 5成长武器极品版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8907,7 +8907,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/16/1a380aa1-9fcb-4a17-8364-93dc1bf82221.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 5成长武器极品版\n- หมวดหมู่สินค้า: 五成长专区\n- ป้ายกำกับ: 五成长\n- ราคาจีน: ¥1437 หยวน (แปลงเป็นเงินไทย ฿8,220 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 5成长武器极品版\n- หมวดหมู่สินค้า: 五成长专区\n- ป้ายกำกับ: 五成长\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-133",
@@ -8943,8 +8943,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 稀有",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 纯数字女团大厅版 (ราคาจีน ¥3223 หยวน)",
-    "gunLevel_en": "Package Spec: 纯数字女团大厅版 (¥3223)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 纯数字女团大厅版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 纯数字女团大厅版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -8954,7 +8954,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/693655f4-aa41-4e88-a09f-b6b35751bf79.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 纯数字女团大厅版\n- หมวดหมู่สินค้า: 女团大厅区\n- ป้ายกำกับ: 稀有\n- ราคาจีน: ¥3223 หยวน (แปลงเป็นเงินไทย ฿18,440 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 纯数字女团大厅版\n- หมวดหมู่สินค้า: 女团大厅区\n- ป้ายกำกับ: 稀有\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-162",
@@ -8990,8 +8990,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ PLUS",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 悲喜升级版 (ราคาจีน ¥321 หยวน)",
-    "gunLevel_en": "Package Spec: 悲喜升级版 (¥321)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 悲喜升级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 悲喜升级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9001,7 +9001,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/d6cc4fda-7bcc-4e82-af28-ac20bb2bc908.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 悲喜升级版\n- หมวดหมู่สินค้า: 开通PULS区\n- ป้ายกำกับ: PLUS\n- ราคาจีน: ¥321 หยวน (แปลงเป็นเงินไทย ฿1,840 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 悲喜升级版\n- หมวดหมู่สินค้า: 开通PULS区\n- ป้ายกำกับ: PLUS\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-315",
@@ -9037,8 +9037,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ PLUS",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 热血竞技版 (ราคาจีน ¥545 หยวน)",
-    "gunLevel_en": "Package Spec: 热血竞技版 (¥545)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 热血竞技版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 热血竞技版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9048,7 +9048,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/bd2cd295-07e8-4e44-a4c4-e94bd912a1a7.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 热血竞技版\n- หมวดหมู่สินค้า: 开通PULS区\n- ป้ายกำกับ: PLUS\n- ราคาจีน: ¥545 หยวน (แปลงเป็นเงินไทย ฿3,120 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 热血竞技版\n- หมวดหมู่สินค้า: 开通PULS区\n- ป้ายกำกับ: PLUS\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-134",
@@ -9084,8 +9084,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ PLUS",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 星魂滑雪镜悲喜竞技版 (ราคาจีน ¥433 หยวน)",
-    "gunLevel_en": "Package Spec: 星魂滑雪镜悲喜竞技版 (¥433)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 星魂滑雪镜悲喜竞技版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 星魂滑雪镜悲喜竞技版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9095,7 +9095,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2025/10/04/359a2fbb-1aed-4335-b05a-1faf95d98f36.jpg?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 星魂滑雪镜悲喜竞技版\n- หมวดหมู่สินค้า: 开通PULS区\n- ป้ายกำกับ: PLUS\n- ราคาจีน: ¥433 หยวน (แปลงเป็นเงินไทย ฿2,480 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 星魂滑雪镜悲喜竞技版\n- หมวดหมู่สินค้า: 开通PULS区\n- ป้ายกำกับ: PLUS\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-105",
@@ -9131,8 +9131,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ PLUS",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 兰博基尼竞技版 (ราคาจีน ¥400 หยวน)",
-    "gunLevel_en": "Package Spec: 兰博基尼竞技版 (¥400)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 兰博基尼竞技版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 兰博基尼竞技版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9142,7 +9142,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2025/06/27/48d56425-5fbf-4464-a3e9-d536e8978013.jpg?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 兰博基尼竞技版\n- หมวดหมู่สินค้า: 开通PULS区\n- ป้ายกำกับ: PLUS\n- ราคาจีน: ¥400 หยวน (แปลงเป็นเงินไทย ฿2,290 บาท)\n- สต็อกพร้อมส่ง: 8 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 兰博基尼竞技版\n- หมวดหมู่สินค้า: 开通PULS区\n- ป้ายกำกับ: PLUS\n- สต็อกพร้อมส่ง: 8 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-103",
@@ -9178,8 +9178,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ PLUS",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 至尊版 (ราคาจีน ¥307 หยวน)",
-    "gunLevel_en": "Package Spec: 至尊版 (¥307)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 至尊版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 至尊版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9189,7 +9189,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/13ea59be-ca2e-43ce-a0d8-69774597e2c0.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 至尊版\n- หมวดหมู่สินค้า: 开通PULS区\n- ป้ายกำกับ: PLUS\n- ราคาจีน: ¥307 หยวน (แปลงเป็นเงินไทย ฿1,760 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 至尊版\n- หมวดหมู่สินค้า: 开通PULS区\n- ป้ายกำกับ: PLUS\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-316",
@@ -9225,8 +9225,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 牛头AUG区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 牛头AUG异色版 (ราคาจีน ¥445 หยวน)",
-    "gunLevel_en": "Package Spec: 牛头AUG异色版 (¥445)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 牛头AUG异色版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 牛头AUG异色版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9236,7 +9236,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/16/15ebbe7c-884e-4a62-940f-b69bd18a8b57.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 牛头AUG异色版\n- หมวดหมู่สินค้า: 牛头AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥445 หยวน (แปลงเป็นเงินไทย ฿2,550 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 牛头AUG异色版\n- หมวดหมู่สินค้า: 牛头AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-326",
@@ -9272,8 +9272,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 牛头AUG区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 牛头AUG终极版 (ราคาจีน ¥297 หยวน)",
-    "gunLevel_en": "Package Spec: 牛头AUG终极版 (¥297)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 牛头AUG终极版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 牛头AUG终极版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9283,7 +9283,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/864ea6b4-e5f9-4fc6-bca0-5adb4c378807.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 牛头AUG终极版\n- หมวดหมู่สินค้า: 牛头AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥297 หยวน (แปลงเป็นเงินไทย ฿1,700 บาท)\n- สต็อกพร้อมส่ง: 4 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 牛头AUG终极版\n- หมวดหมู่สินค้า: 牛头AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 4 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-318",
@@ -9319,8 +9319,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 牛头AUG区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 牛头AUG强化版 (ราคาจีน ¥199 หยวน)",
-    "gunLevel_en": "Package Spec: 牛头AUG强化版 (¥199)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 牛头AUG强化版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 牛头AUG强化版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9330,7 +9330,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/050cdc5b-80e5-4855-9507-2df4a017301e.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 牛头AUG强化版\n- หมวดหมู่สินค้า: 牛头AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥199 หยวน (แปลงเป็นเงินไทย ฿1,140 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 牛头AUG强化版\n- หมวดหมู่สินค้า: 牛头AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-324",
@@ -9366,8 +9366,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 牛头AUG区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 牛头AUG精选版 (ราคาจีน ¥187 หยวน)",
-    "gunLevel_en": "Package Spec: 牛头AUG精选版 (¥187)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 牛头AUG精选版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 牛头AUG精选版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9377,7 +9377,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/20/0eeffc6e-8433-4be3-b900-3bdc7e2883fb.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 牛头AUG精选版\n- หมวดหมู่สินค้า: 牛头AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥187 หยวน (แปลงเป็นเงินไทย ฿1,070 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 牛头AUG精选版\n- หมวดหมู่สินค้า: 牛头AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-328",
@@ -9413,8 +9413,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 牛头AUG区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 牛头AUG进阶版 (ราคาจีน ¥121 หยวน)",
-    "gunLevel_en": "Package Spec: 牛头AUG进阶版 (¥121)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 牛头AUG进阶版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 牛头AUG进阶版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9424,7 +9424,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/8cd2a28e-f6c5-4aea-a7d9-a717be686033.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 牛头AUG进阶版\n- หมวดหมู่สินค้า: 牛头AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥121 หยวน (แปลงเป็นเงินไทย ฿730 บาท)\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 牛头AUG进阶版\n- หมวดหมู่สินค้า: 牛头AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-333",
@@ -9460,8 +9460,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 牛头AUG区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 牛头AUG入门版 (ราคาจีน ¥117 หยวน)",
-    "gunLevel_en": "Package Spec: 牛头AUG入门版 (¥117)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 牛头AUG入门版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 牛头AUG入门版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9471,7 +9471,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/28/632f4c58-071a-4994-ac60-3b037cffe4a9.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 牛头AUG入门版\n- หมวดหมู่สินค้า: 牛头AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥117 หยวน (แปลงเป็นเงินไทย ฿710 บาท)\n- สต็อกพร้อมส่ง: 21 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 牛头AUG入门版\n- หมวดหมู่สินค้า: 牛头AUG区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 21 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-330",
@@ -9507,8 +9507,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 大菠萝区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 大菠萝显卡双异色版 (ราคาจีน ¥892 หยวน)",
-    "gunLevel_en": "Package Spec: 大菠萝显卡双异色版 (¥892)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 大菠萝显卡双异色版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 大菠萝显卡双异色版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9518,7 +9518,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/09/d575ab05-a1d9-4b04-9488-e1bfe9d04f9b.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 大菠萝显卡双异色版\n- หมวดหมู่สินค้า: 大菠萝区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥892 หยวน (แปลงเป็นเงินไทย ฿5,100 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 大菠萝显卡双异色版\n- หมวดหมู่สินค้า: 大菠萝区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-323",
@@ -9554,8 +9554,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 大菠萝区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 大菠萝王者版 (ราคาจีน ¥221 หยวน)",
-    "gunLevel_en": "Package Spec: 大菠萝王者版 (¥221)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 大菠萝王者版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 大菠萝王者版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9565,7 +9565,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/13/08e1e805-3f2b-41b8-a168-c729a8820d95.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 大菠萝王者版\n- หมวดหมู่สินค้า: 大菠萝区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥221 หยวน (แปลงเป็นเงินไทย ฿1,260 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 大菠萝王者版\n- หมวดหมู่สินค้า: 大菠萝区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-321",
@@ -9601,8 +9601,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 大菠萝区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 大菠萝精选版 (ราคาจีน ¥154 หยวน)",
-    "gunLevel_en": "Package Spec: 大菠萝精选版 (¥154)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 大菠萝精选版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 大菠萝精选版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9612,7 +9612,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/8f942ac3-68b8-4b0c-8880-f579adceaf67.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 大菠萝精选版\n- หมวดหมู่สินค้า: 大菠萝区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥154 หยวน (แปลงเป็นเงินไทย ฿900 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 大菠萝精选版\n- หมวดหมู่สินค้า: 大菠萝区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-331",
@@ -9648,8 +9648,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 大菠萝区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 大菠萝增强版 (ราคาจีน ¥122 หยวน)",
-    "gunLevel_en": "Package Spec: 大菠萝增强版 (¥122)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 大菠萝增强版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 大菠萝增强版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9659,7 +9659,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/05/344fd15c-bd2e-4ec5-9709-f830d60731d7.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 大菠萝增强版\n- หมวดหมู่สินค้า: 大菠萝区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥122 หยวน (แปลงเป็นเงินไทย ฿730 บาท)\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 大菠萝增强版\n- หมวดหมู่สินค้า: 大菠萝区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-329",
@@ -9695,8 +9695,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 大菠萝区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 大菠萝进阶版 (ราคาจีน ¥87 หยวน)",
-    "gunLevel_en": "Package Spec: 大菠萝进阶版 (¥87)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 大菠萝进阶版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 大菠萝进阶版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9706,7 +9706,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/30/16c445f1-a687-4cf7-b180-e0e110e44cd0.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 大菠萝进阶版\n- หมวดหมู่สินค้า: 大菠萝区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥87 หยวน (แปลงเป็นเงินไทย ฿500 บาท)\n- สต็อกพร้อมส่ง: 4 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 大菠萝进阶版\n- หมวดหมู่สินค้า: 大菠萝区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 4 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-327",
@@ -9742,8 +9742,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 大菠萝区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 大菠萝初级版 (ราคาจีน ¥65 หยวน)",
-    "gunLevel_en": "Package Spec: 大菠萝初级版 (¥65)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 大菠萝初级版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 大菠萝初级版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9753,7 +9753,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/04/62866ff2-7909-4520-bc1c-1148dd1e5643.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 大菠萝初级版\n- หมวดหมู่สินค้า: 大菠萝区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥65 หยวน (แปลงเป็นเงินไทย ฿390 บาท)\n- สต็อกพร้อมส่ง: 21 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 大菠萝初级版\n- หมวดหมู่สินค้า: 大菠萝区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 21 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-325",
@@ -9789,8 +9789,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 塞壬区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 塞壬异色版 (ราคาจีน ¥176 หยวน)",
-    "gunLevel_en": "Package Spec: 塞壬异色版 (¥176)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 塞壬异色版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 塞壬异色版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9800,7 +9800,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/c7745e4b-c31a-4d0e-8f1b-8a7a20975a9c.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 塞壬异色版\n- หมวดหมู่สินค้า: 塞壬区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥176 หยวน (แปลงเป็นเงินไทย ฿1,010 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 塞壬异色版\n- หมวดหมู่สินค้า: 塞壬区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-332",
@@ -9836,8 +9836,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 塞壬区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 塞壬巅峰版 (ราคาจีน ¥179 หยวน)",
-    "gunLevel_en": "Package Spec: 塞壬巅峰版 (¥179)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 塞壬巅峰版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 塞壬巅峰版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9847,7 +9847,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/991d4a96-e2e6-45a5-adcb-2327609f5633.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 塞壬巅峰版\n- หมวดหมู่สินค้า: 塞壬区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥179 หยวน (แปลงเป็นเงินไทย ฿1,020 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 塞壬巅峰版\n- หมวดหมู่สินค้า: 塞壬区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-319",
@@ -9883,8 +9883,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 塞壬区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 塞壬经典版 (ราคาจีน ¥121 หยวน)",
-    "gunLevel_en": "Package Spec: 塞壬经典版 (¥121)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 塞壬经典版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 塞壬经典版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9894,7 +9894,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/c663526a-3290-493c-8880-a91bae1a5056.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 塞壬经典版\n- หมวดหมู่สินค้า: 塞壬区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥121 หยวน (แปลงเป็นเงินไทย ฿730 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 塞壬经典版\n- หมวดหมู่สินค้า: 塞壬区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-317",
@@ -9930,8 +9930,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 塞壬区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 塞壬精英版 (ราคาจีน ¥112 หยวน)",
-    "gunLevel_en": "Package Spec: 塞壬精英版 (¥112)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 塞壬精英版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 塞壬精英版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9941,7 +9941,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/c8433375-54f5-4b73-94ae-114524414d1b.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 塞壬精英版\n- หมวดหมู่สินค้า: 塞壬区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥112 หยวน (แปลงเป็นเงินไทย ฿680 บาท)\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 塞壬精英版\n- หมวดหมู่สินค้า: 塞壬区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-320",
@@ -9977,8 +9977,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 塞壬区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 塞壬标准版 (ราคาจีน ¥65 หยวน)",
-    "gunLevel_en": "Package Spec: 塞壬标准版 (¥65)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 塞壬标准版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 塞壬标准版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -9988,7 +9988,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/c25de9b8-ac99-44aa-b2aa-4411f31b993d.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 塞壬标准版\n- หมวดหมู่สินค้า: 塞壬区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥65 หยวน (แปลงเป็นเงินไทย ฿390 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 塞壬标准版\n- หมวดหมู่สินค้า: 塞壬区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-322",
@@ -10024,8 +10024,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 塞壬区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 塞壬基础版 (ราคาจีน ¥50 หยวน)",
-    "gunLevel_en": "Package Spec: 塞壬基础版 (¥50)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 塞壬基础版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 塞壬基础版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10035,7 +10035,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/13/e3e1a73c-9822-46f6-88b6-5f5835686677.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 塞壬基础版\n- หมวดหมู่สินค้า: 塞壬区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥50 หยวน (แปลงเป็นเงินไทย ฿310 บาท)\n- สต็อกพร้อมส่ง: 8 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 塞壬基础版\n- หมวดหมู่สินค้า: 塞壬区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 8 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-224",
@@ -10071,8 +10071,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ PLUS",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 小丑女版 (ราคาจีน ¥545 หยวน)",
-    "gunLevel_en": "Package Spec: 小丑女版 (¥545)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 小丑女版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 小丑女版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10082,7 +10082,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/d51e7002-7275-4a50-9300-366b351c797c.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 小丑女版\n- หมวดหมู่สินค้า: 开通PULS区\n- ป้ายกำกับ: PLUS\n- ราคาจีน: ¥545 หยวน (แปลงเป็นเงินไทย ฿3,120 บาท)\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 小丑女版\n- หมวดหมู่สินค้า: 开通PULS区\n- ป้ายกำกับ: PLUS\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-252",
@@ -10118,8 +10118,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 兰博图纸版 (ราคาจีน ¥143 หยวน)",
-    "gunLevel_en": "Package Spec: 兰博图纸版 (¥143)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 兰博图纸版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 兰博图纸版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10129,7 +10129,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/6e43e331-7010-4a81-a329-3c03f5745fbf.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 兰博图纸版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥143 หยวน (แปลงเป็นเงินไทย ฿840 บาท)\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 兰博图纸版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-253",
@@ -10165,8 +10165,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 武器体验版 (ราคาจีน ¥40 หยวน)",
-    "gunLevel_en": "Package Spec: 武器体验版 (¥40)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 武器体验版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 武器体验版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10176,7 +10176,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/7284469d-660f-4247-8faa-a6693013b470.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 武器体验版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥40 หยวน (แปลงเป็นเงินไทย ฿260 บาท)\n- สต็อกพร้อมส่ง: 8 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 武器体验版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 8 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-254",
@@ -10212,8 +10212,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 推荐",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 简约版 (ราคาจีน ¥26 หยวน)",
-    "gunLevel_en": "Package Spec: 简约版 (¥26)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 简约版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 简约版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10223,7 +10223,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/5ffdd727-ff8f-4b60-b7f7-c56b68eb9bba.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 简约版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: 推荐\n- ราคาจีน: ¥26 หยวน (แปลงเป็นเงินไทย ฿190 บาท)\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 简约版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: 推荐\n- สต็อกพร้อมส่ง: 5 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-255",
@@ -10259,8 +10259,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 兰博冲锋版 (ราคาจีน ¥65 หยวน)",
-    "gunLevel_en": "Package Spec: 兰博冲锋版 (¥65)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 兰博冲锋版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 兰博冲锋版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10270,7 +10270,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/d6421098-3b7c-4550-8780-25a0f6d5d033.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 兰博冲锋版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥65 หยวน (แปลงเป็นเงินไทย ฿390 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 兰博冲锋版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-256",
@@ -10306,8 +10306,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 兰博进阶版 (ราคาจีน ¥73 หยวน)",
-    "gunLevel_en": "Package Spec: 兰博进阶版 (¥73)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 兰博进阶版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 兰博进阶版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10317,7 +10317,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/be2b737d-be57-4918-8fd9-cc83cb8573e5.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 兰博进阶版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥73 หยวน (แปลงเป็นเงินไทย ฿430 บาท)\n- สต็อกพร้อมส่ง: 4 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 兰博进阶版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 4 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-257",
@@ -10353,8 +10353,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 兰博冲刺版 (ราคาจีน ¥98 หยวน)",
-    "gunLevel_en": "Package Spec: 兰博冲刺版 (¥98)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 兰博冲刺版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 兰博冲刺版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10364,7 +10364,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/f258ba76-9e81-4dc5-8db2-303dfbd4230a.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 兰博冲刺版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥98 หยวน (แปลงเป็นเงินไทย ฿610 บาท)\n- สต็อกพร้อมส่ง: 4 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 兰博冲刺版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 4 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-259",
@@ -10400,8 +10400,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 喷子S1987版 (ราคาจีน ¥54 หยวน)",
-    "gunLevel_en": "Package Spec: 喷子S1987版 (¥54)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 喷子S1987版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 喷子S1987版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10411,7 +10411,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/a03f8728-431e-45c5-8696-799e2159c440.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 喷子S1987版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥54 หยวน (แปลงเป็นเงินไทย ฿330 บาท)\n- สต็อกพร้อมส่ง: 9 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 喷子S1987版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 9 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-260",
@@ -10447,8 +10447,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 猛虎猎手98K版 (ราคาจีน ¥76 หยวน)",
-    "gunLevel_en": "Package Spec: 猛虎猎手98K版 (¥76)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 猛虎猎手98K版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 猛虎猎手98K版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10458,7 +10458,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/10412ca1-ff7f-46f4-af5b-7391334d7958.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 猛虎猎手98K版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥76 หยวน (แปลงเป็นเงินไทย ฿450 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 猛虎猎手98K版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-262",
@@ -10494,8 +10494,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 赛博Mk12版 (ราคาจีน ¥98 หยวน)",
-    "gunLevel_en": "Package Spec: 赛博Mk12版 (¥98)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 赛博Mk12版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 赛博Mk12版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10505,7 +10505,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/13b00430-75ad-4501-97c2-e3745dfd8e46.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 赛博Mk12版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥98 หยวน (แปลงเป็นเงินไทย ฿610 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 赛博Mk12版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-263",
@@ -10541,8 +10541,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 翰娜版 (ราคาจีน ¥56 หยวน)",
-    "gunLevel_en": "Package Spec: 翰娜版 (¥56)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 翰娜版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 翰娜版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10552,7 +10552,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/9280f112-2399-4fdb-b1ab-0007893f930b.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 翰娜版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥56 หยวน (แปลงเป็นเงินไทย ฿340 บาท)\n- สต็อกพร้อมส่ง: 7 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 翰娜版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 7 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-264",
@@ -10588,8 +10588,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 无信号版 (ราคาจีน ¥110 หยวน)",
-    "gunLevel_en": "Package Spec: 无信号版 (¥110)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 无信号版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 无信号版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10599,7 +10599,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/4b95be86-2afc-4870-a508-dc6299270349.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 无信号版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥110 หยวน (แปลงเป็นเงินไทย ฿670 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 无信号版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-265",
@@ -10635,8 +10635,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 妖魔ACE版 (ราคาจีน ¥45 หยวน)",
-    "gunLevel_en": "Package Spec: 妖魔ACE版 (¥45)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 妖魔ACE版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 妖魔ACE版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10646,7 +10646,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/10/25/4375a385-98e0-4b09-9bee-69308d961758.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 妖魔ACE版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥45 หยวน (แปลงเป็นเงินไทย ฿280 บาท)\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 妖魔ACE版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-266",
@@ -10682,8 +10682,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品小号自选区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 老黑版 (ราคาจีน ¥33 หยวน)",
-    "gunLevel_en": "Package Spec: 老黑版 (¥33)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 老黑版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 老黑版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10693,7 +10693,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/4bae6b00-a072-433e-b45b-e0415684ba0a.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 老黑版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥33 หยวน (แปลงเป็นเงินไทย ฿220 บาท)\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 老黑版\n- หมวดหมู่สินค้า: 精品小号自选区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-268",
@@ -10729,8 +10729,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 无重力版 (ราคาจีน ¥98 หยวน)",
-    "gunLevel_en": "Package Spec: 无重力版 (¥98)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 无重力版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 无重力版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10740,7 +10740,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/e42c3ec2-a6cc-4d52-9ebd-4c6574fc7230.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 无重力版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥98 หยวน (แปลงเป็นเงินไทย ฿610 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 无重力版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-273",
@@ -10776,8 +10776,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎版 (ราคาจีน ¥98 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎版 (¥98)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10787,7 +10787,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/b5ca5c7a-9559-4066-9fc6-6949089b9908.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥98 หยวน (แปลงเป็นเงินไทย ฿610 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-275",
@@ -10823,8 +10823,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 彩虹之上M24版 (ราคาจีน ¥95 หยวน)",
-    "gunLevel_en": "Package Spec: 彩虹之上M24版 (¥95)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 彩虹之上M24版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 彩虹之上M24版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10834,7 +10834,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/07c139dc-341a-494d-bea1-90b2ae488fc2.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 彩虹之上M24版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥95 หยวน (แปลงเป็นเงินไทย ฿540 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 彩虹之上M24版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-276",
@@ -10870,8 +10870,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 牛头AUG版 (ราคาจีน ¥88 หยวน)",
-    "gunLevel_en": "Package Spec: 牛头AUG版 (¥88)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 牛头AUG版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 牛头AUG版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10881,7 +10881,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/9cfa0936-e928-46f0-9fa9-007a97f846aa.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 牛头AUG版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥88 หยวน (แปลงเป็นเงินไทย ฿510 บาท)\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 牛头AUG版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 3 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-277",
@@ -10917,8 +10917,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 水麒麟 (ราคาจีน ¥299 หยวน)",
-    "gunLevel_en": "Package Spec: 水麒麟 (¥299)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 水麒麟 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 水麒麟 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10928,7 +10928,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/5de52d9d-2451-4063-a35a-0d1a84429714.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 水麒麟\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥299 หยวน (แปลงเป็นเงินไทย ฿1,710 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 水麒麟\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-278",
@@ -10964,8 +10964,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 权志龙AUG版 (ราคาจีน ¥143 หยวน)",
-    "gunLevel_en": "Package Spec: 权志龙AUG版 (¥143)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 权志龙AUG版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 权志龙AUG版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -10975,7 +10975,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/11/24/77129355-696c-49da-8b52-fb8a8c83c873.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 权志龙AUG版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥143 หยวน (แปลงเป็นเงินไทย ฿840 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 权志龙AUG版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-279",
@@ -11011,8 +11011,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 魔咒之力Mk12版 (ราคาจีน ¥110 หยวน)",
-    "gunLevel_en": "Package Spec: 魔咒之力Mk12版 (¥110)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 魔咒之力Mk12版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 魔咒之力Mk12版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -11022,7 +11022,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/c922e52e-34e5-4d49-aa65-68959afac932.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 魔咒之力Mk12版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥110 หยวน (แปลงเป็นเงินไทย ฿670 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 魔咒之力Mk12版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-280",
@@ -11058,8 +11058,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 暗影之主Mk12版 (ราคาจีน ¥56 หยวน)",
-    "gunLevel_en": "Package Spec: 暗影之主Mk12版 (¥56)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 暗影之主Mk12版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 暗影之主Mk12版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -11069,7 +11069,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/a1705975-df35-4f6b-89e5-8c135e9cb924.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 暗影之主Mk12版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥56 หยวน (แปลงเป็นเงินไทย ฿340 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 暗影之主Mk12版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-281",
@@ -11105,8 +11105,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 时空使者版 (ราคาจีน ¥20 หยวน)",
-    "gunLevel_en": "Package Spec: 时空使者版 (¥20)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 时空使者版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 时空使者版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -11116,7 +11116,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/fe6864d3-b68c-49ec-9020-943ac75a7ed9.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 时空使者版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥20 หยวน (แปลงเป็นเงินไทย ฿150 บาท)\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 时空使者版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 6 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-282",
@@ -11152,8 +11152,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 时光加农SKS版 (ราคาจีน ¥55 หยวน)",
-    "gunLevel_en": "Package Spec: 时光加农SKS版 (¥55)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 时光加农SKS版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 时光加农SKS版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -11163,7 +11163,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/15a243d3-a1d6-4224-b027-e648c3b66767.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 时光加农SKS版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥55 หยวน (แปลงเป็นเงินไทย ฿340 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 时光加农SKS版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-285",
@@ -11199,8 +11199,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 大菠萝版 (ราคาจีน ¥65 หยวน)",
-    "gunLevel_en": "Package Spec: 大菠萝版 (¥65)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 大菠萝版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 大菠萝版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -11210,7 +11210,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/9ac1107f-44e5-4a10-b77c-652d7a7353f3.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 大菠萝版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥65 หยวน (แปลงเป็นเงินไทย ฿390 บาท)\n- สต็อกพร้อมส่ง: 4 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 大菠萝版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 4 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-286",
@@ -11246,8 +11246,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 寒蚀MP5K版 (ราคาจีน ¥33 หยวน)",
-    "gunLevel_en": "Package Spec: 寒蚀MP5K版 (¥33)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 寒蚀MP5K版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 寒蚀MP5K版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -11257,7 +11257,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/64ffb346-e5d8-4456-8dd2-9d3c8cf0b077.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 寒蚀MP5K版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥33 หยวน (แปลงเป็นเงินไทย ฿220 บาท)\n- สต็อกพร้อมส่ง: 7 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 寒蚀MP5K版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 7 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-287",
@@ -11293,8 +11293,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 夜曲M24版 (ราคาจีน ¥33 หยวน)",
-    "gunLevel_en": "Package Spec: 夜曲M24版 (¥33)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 夜曲M24版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 夜曲M24版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -11304,7 +11304,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/6992ccce-b30a-4146-86c0-94e0b9e6ea84.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 夜曲M24版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥33 หยวน (แปลงเป็นเงินไทย ฿220 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 夜曲M24版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-288",
@@ -11340,8 +11340,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 成长武器区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 玩偶炮版 (ราคาจีน ¥45 หยวน)",
-    "gunLevel_en": "Package Spec: 玩偶炮版 (¥45)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 玩偶炮版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 玩偶炮版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -11351,7 +11351,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/17/0fc9159d-50ea-436a-b0c5-7f9dfe07dead.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 玩偶炮版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥45 หยวน (แปลงเป็นเงินไทย ฿280 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 玩偶炮版\n- หมวดหมู่สินค้า: 成长武器区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-292",
@@ -11387,8 +11387,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 美杜莎专区",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 三级美杜莎版 (ราคาจีน ¥350 หยวน)",
-    "gunLevel_en": "Package Spec: 三级美杜莎版 (¥350)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 三级美杜莎版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 三级美杜莎版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -11398,7 +11398,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/09/24/c48ee3a7-535f-4a7d-beee-91f16cd6d7c1.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 三级美杜莎版\n- หมวดหมู่สินค้า: 美杜莎专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- ราคาจีน: ¥350 หยวน (แปลงเป็นเงินไทย ฿2,000 บาท)\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 三级美杜莎版\n- หมวดหมู่สินค้า: 美杜莎专区\n- ป้ายกำกับ: สินค้าคุณภาพ\n- สต็อกพร้อมส่ง: 1 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-334",
@@ -11434,8 +11434,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎白蛇盲盒版 (ราคาจีน ¥511 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎白蛇盲盒版 (¥511)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎白蛇盲盒版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎白蛇盲盒版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -11445,7 +11445,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/06/02/20680290-f555-4f3b-869d-4c0ce725c9db.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎白蛇盲盒版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: 精品\n- ราคาจีน: ¥511 หยวน (แปลงเป็นเงินไทย ฿2,920 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎白蛇盲盒版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: 精品\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   },
   {
     "id": "CN-XF53-335",
@@ -11481,8 +11481,8 @@ export const smurfAccounts = [
     "rank": "แพ็กเกจ 精品",
     "playtime_th": "พร้อมจัดส่ง 24 ชม.",
     "playtime_en": "Instant 24H Delivery",
-    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎双异色盲盒版 (ราคาจีน ¥768 หยวน)",
-    "gunLevel_en": "Package Spec: 美杜莎双异色盲盒版 (¥768)",
+    "gunLevel_th": "สเปกแพ็กเกจ: 美杜莎双异色盲盒版 (คลังพรีเมียมพร้อมส่ง 24 ชม.)",
+    "gunLevel_en": "Package Spec: 美杜莎双异色盲盒版 (Instant 24H Delivery)",
     "warranty_th": "รับประกันส่งมอบถูกต้อง 100% (ส่งรหัสอัตโนมัติ 24 ชม.)",
     "warranty_en": "100% Delivery Guarantee (24H Automated Delivery)",
     "isInstant": true,
@@ -11492,7 +11492,7 @@ export const smurfAccounts = [
       "https://static.jcdianwan.com/profile/upload/2026/06/02/1d1f0c0b-d085-4b0a-80f4-3cb6675cb493.png?x-oss-process=image/resize,w_1200,m_lfit"
     ],
     "accentColor": "from-purple-950 via-slate-900 to-slate-950",
-    "details_th": "แพ็กเกจไอดีจีน PUBG สต็อกตรงจากซัพพลายเออร์ Xiafei (#53)\n- ชื่อแพ็กเกจ: 美杜莎双异色盲盒版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: 精品\n- ราคาจีน: ¥768 หยวน (แปลงเป็นเงินไทย ฿4,390 บาท)\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังผู้ผลิต\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
+    "details_th": "แพ็กเกจไอดี PUBG PC คลังพรีเมียม (PUBG SIAM)\n- ชื่อแพ็กเกจ: 美杜莎双异色盲盒版\n- หมวดหมู่สินค้า: 美杜莎异色专区\n- ป้ายกำกับ: 精品\n- สต็อกพร้อมส่ง: 2 รายการ\n- รูปภาพประกอบ: รูปจริงตารางไอเทม/กล่องสุ่ม/สกินจากคลังพรีเมียม\n- ส่งมอบข้อมูลไอดีและรหัสผ่านอัตโนมัติ 24 ชม. รับประกันความปลอดภัย 100%"
   }
 ];
 export default smurfAccounts;

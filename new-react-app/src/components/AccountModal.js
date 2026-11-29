@@ -252,7 +252,12 @@ export default function AccountModal({
   const playtime = lang === 'th' ? (account.playtime_th || '1,000+ ชม.') : (account.playtime_en || '1,000+ hrs');
 
   const rawGun = lang === 'th' ? (account.gunLevel_th || 'ปืนอัปเกรด Progressive') : (account.gunLevel_en || 'Progressive Weapons');
-  const gunLevel = (isPackageOrSmurf || lang !== 'th') ? rawGun : translateChinesePubgTitle(rawGun);
+  const gunLevelCleaned = rawGun
+    .replace(/\(ราคาจีน[^)]+\)/gi, '')
+    .replace(/\(¥[^)]+\)/gi, '')
+    .replace(/¥\s*\d+(\.\d+)?/gi, '')
+    .trim();
+  const gunLevel = (isPackageOrSmurf || lang !== 'th') ? gunLevelCleaned : translateChinesePubgTitle(gunLevelCleaned);
 
   const rank = lang === 'th' ? translateChinesePubgTitle(account.rank || 'แรงค์ Tier 4 (Rank Ready Plus)') : (account.rank || 'Tier 4 (Rank Ready)');
   const warranty = lang === 'th' 
@@ -262,16 +267,36 @@ export default function AccountModal({
   const defaultDetailsTh = `รหัสไอดี: #${displayCode}\nสเปกคลัง & สกินเด่น: ${title}\nระดับการเล่น: ${rank}\nปืนอัปเกรด: ${gunLevel}\nสถานะความปลอดภัย: ปลอดภัย 100% มีประกันมือ 1 โอนย้าย Steam ทันที`;
   const defaultDetailsEn = `Stock ID: #${displayCode}\nSkins & Loadout: ${title}\nRank: ${rank}\nWeapons: ${gunLevel}\nSecurity: 100% Instant Steam Transfer with Warranty`;
   const rawDetails = lang === 'th' ? (account.details_th || defaultDetailsTh) : (account.details_en || defaultDetailsEn);
-  // Sanitize details: strictly remove wholesale cost, profit margin %, RMB prices, and translate any Chinese
+  // Sanitize details: strictly remove wholesale cost, profit margin %, RMB prices, supplier names, and translate any Chinese
   const details = (rawDetails || '')
     .split('\n')
     .filter((line) => {
       const lower = line.toLowerCase();
-      if (line.includes('ราคาทุน') || line.includes('กำไรบวกเพิ่ม') || line.includes('ต้นทุน')) return false;
-      if (lower.includes('original price') || lower.includes('markup') || lower.includes('rmb')) return false;
+      if (
+        line.includes('ราคาทุน') || 
+        line.includes('ราคาจีน') || 
+        line.includes('กำไรบวกเพิ่ม') || 
+        line.includes('ต้นทุน') ||
+        line.includes('หยวน') ||
+        line.includes('แปลงเป็นเงินไทย') ||
+        line.includes('ซัพพลายเออร์') ||
+        line.includes('xiafei') ||
+        line.includes('xuegaokk') ||
+        line.includes('jcdianwan')
+      ) return false;
+      if (
+        lower.includes('original price') || 
+        lower.includes('markup') || 
+        lower.includes('rmb') || 
+        lower.includes('¥') || 
+        lower.includes('cost') ||
+        lower.includes('supplier')
+      ) return false;
       return true;
     })
+    .map(line => line.replace(/\(ราคาจีน[^)]+\)/gi, '').replace(/\(¥[^)]+\)/gi, '').trim())
     .map(line => lang === 'th' ? translateChinesePubgTitle(line) : line)
+    .filter(Boolean)
     .join('\n')
     .trim();
 
@@ -291,13 +316,7 @@ export default function AccountModal({
   const directUrl = getSourceUrl(account);
 
   const handleCopyOrderInfo = () => {
-    const rawCodeLine = account.rawBianhao ? `\n🇨🇳 รหัสค้นหาในจีน: ${account.rawBianhao}` : '';
-    const chineseSkuLine = account.chineseSkuName ? `\n🇨🇳 ชื่อแพ็กเกจในจีน (Ctrl+F): ${account.chineseSkuName}` : '';
-    const categoryLine = account.chineseCategory ? `\n🗂️ หมวดหมู่ในจีน: ${account.chineseCategory}` : '';
-    const rmbPriceLine = account.rmbPrice ? `\n💴 ราคาทุนจีน: ¥${account.rmbPrice} หยวน` : '';
-    const sourceShopLine = account.sourceShop ? `\n🏪 คลังจีนต้นทาง: ${account.sourceShop}` : '';
-    const urlLine = directUrl ? `\n🔗 ลิงก์สั่งซื้อในเว็บจีน: ${directUrl}` : '';
-    const orderText = `สวัสดีครับ สนใจสั่งซื้อไอดี PUBG PC\nรหัสไอดีหน้าร้าน: #${displayCode}${rawCodeLine}${chineseSkuLine}${categoryLine}${rmbPriceLine}${sourceShopLine}${urlLine}\nราคา: ${formatPrice(account.priceVND, account.priceTHB)}\nชื่อสกิน: ${title}\n(จากร้าน PUBG SIAM)`;
+    const orderText = `สวัสดีครับ สนใจสั่งซื้อไอดี PUBG PC\nรหัสไอดีหน้าร้าน: #${displayCode}\nราคา: ${formatPrice(account.priceVND, account.priceTHB)}\nชื่อสกิน: ${title}\n(จากร้าน PUBG SIAM)`;
     navigator.clipboard.writeText(orderText);
     setCopiedText(true);
     setTimeout(() => setCopiedText(false), 2500);
@@ -336,20 +355,10 @@ export default function AccountModal({
                   <span className="text-xs text-slate-300 font-semibold">
                     {getRegionText(account.region)}
                   </span>
-                  {account.rawBianhao && account.rawBianhao !== displayCode && (
-                    <span className="text-[11px] font-mono text-slate-300 bg-slate-900 border border-slate-700 px-2 py-0.5 rounded shadow" title="รหัสต้นฉบับสำหรับค้นหาในเว็บจีน">
-                      🇨🇳 รหัสในจีน: <strong className="text-amber-300 font-bold">{account.rawBianhao}</strong>
-                    </span>
-                  )}
                   {account.chineseSkuName && (
-                    <span className="text-[11px] font-mono text-amber-300 bg-amber-950/70 border border-amber-500/40 px-2 py-0.5 rounded shadow flex items-center gap-1" title="ชื่อแพ็กเกจสำหรับค้นหาในเว็บจีน">
-                      <span>🇨🇳 ชื่อในจีน:</span>
+                    <span className="text-[11px] font-mono text-amber-300 bg-amber-950/70 border border-amber-500/40 px-2 py-0.5 rounded shadow flex items-center gap-1">
+                      <span>🏷️ แพ็กเกจ:</span>
                       <strong className="text-amber-200 font-bold">{account.chineseSkuName}</strong>
-                    </span>
-                  )}
-                  {account.sourceShop && (
-                    <span className="text-[11px] text-blue-300 bg-blue-950/60 border border-blue-800/50 px-2 py-0.5 rounded font-medium">
-                      🏪 {account.sourceShop}
                     </span>
                   )}
                 </div>
