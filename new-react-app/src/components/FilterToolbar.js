@@ -197,13 +197,13 @@ export default function FilterToolbar({
                 <span className="text-2xl p-2 rounded-xl bg-amber-500/20 border border-amber-500/40">📦</span>
                 <div>
                   <div className="text-xs sm:text-sm font-bold text-amber-300 flex items-center gap-2">
-                    <span>{lang === 'th' ? `คลังแพ็กเกจไอดีจีนโรงงาน Xiafei (#53) & กล่องสุ่ม (${counts.smurf || 245} แพ็กเกจ)` : `Chinese Xiafei Factory Packages & Crates (${counts.smurf || 245} Items)`}</span>
+                    <span>{lang === 'th' ? `คลังแพ็กเกจไอดีจีนพรีเมียม & กล่องสุ่ม (${counts.smurf || 245} แพ็กเกจ)` : `Chinese Premium Packages & Crates (${counts.smurf || 245} Items)`}</span>
                     <span className="px-2 py-0.5 rounded-md bg-amber-500 text-black text-[10px] font-extrabold uppercase">
-                      Xiafei Direct
+                      PUBG SIAM DIRECT
                     </span>
                   </div>
                   <div className="text-[11px] text-slate-300 mt-0.5">
-                    {lang === 'th' ? 'มีครบทั้งรูปจริงตารางสกินทุกแพ็กเกจ, ปืนเติบโต Progressive 1-5 กระบอก, ซูเปอร์คาร์, Medusa งูขาว, ตั๋วดำ และไอดีไก่ ส่งมอบออโต้ 24 ชม.' : 'All 241 authentic packages from Chinese supplier #53 with real infographic images'}
+                    {lang === 'th' ? 'มีครบทั้งรูปจริงตารางสกินทุกแพ็กเกจ, ปืนเติบโต Progressive 1-5 กระบอก, ซูเปอร์คาร์, Medusa งูขาว, ตั๋วดำ และไอดีไก่ ส่งมอบออโต้ 24 ชม.' : 'All 241 authentic packages with real infographic spec sheets: Progressive, Supercars & Smurf'}
                   </div>
                 </div>
               </div>
@@ -252,13 +252,13 @@ export default function FilterToolbar({
               <span className="text-2xl p-1.5 sm:p-2 rounded-xl bg-amber-500/15 border border-amber-500/30">📦</span>
               <div>
                 <div className="text-xs sm:text-sm font-bold text-amber-300 flex items-center gap-2">
-                  <span>{lang === 'th' ? `คลังแพ็กเกจไอดีจีนตรงจากโรงงาน Xiafei (#53) & กล่องสุ่ม (${counts.smurf || 245} รายการ)` : `Chinese Xiafei Factory Packages & Crates (${counts.smurf || 245} Items)`}</span>
+                  <span>{lang === 'th' ? `คลังแพ็กเกจไอดีจีนพรีเมียม & กล่องสุ่ม (${counts.smurf || 245} รายการ)` : `Chinese Premium Packages & Crates (${counts.smurf || 245} Items)`}</span>
                   <span className="hidden sm:inline-block px-1.5 py-0.2 rounded bg-amber-500/20 text-amber-400 text-[10px] font-bold border border-amber-500/30">
                     24H Auto Delivery
                   </span>
                 </div>
                 <div className="text-[11px] text-slate-400 mt-0.5">
-                  {lang === 'th' ? 'มีรูปตารางจริงทุกแพ็กเกจ: ปืนเติบโต Progressive, รถ Porsche / Martin, งูขาว Medusa, ตั๋วดำ และไอดีไก่ ส่งมอบออโต้ 24 ชม.' : 'Authentic Xiafei China packages with real images: Progressive, Porsche, Medusa & Smurf'}
+                  {lang === 'th' ? 'มีรูปตารางจริงทุกแพ็กเกจ: ปืนเติบโต Progressive, รถ Porsche / Martin, งูขาว Medusa, ตั๋วดำ และไอดีไก่ ส่งมอบออโต้ 24 ชม.' : 'Authentic China packages with real images: Progressive, Porsche, Medusa & Smurf'}
                 </div>
               </div>
             </div>

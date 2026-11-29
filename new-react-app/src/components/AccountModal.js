@@ -313,8 +313,6 @@ export default function AccountModal({
     return '🇹🇭 เซิร์ฟเวอร์ไทย (Thailand Steam)';
   };
 
-  const directUrl = getSourceUrl(account);
-
   const handleCopyOrderInfo = () => {
     const orderText = `สวัสดีครับ สนใจสั่งซื้อไอดี PUBG PC\nรหัสไอดีหน้าร้าน: #${displayCode}\nราคา: ${formatPrice(account.priceVND, account.priceTHB)}\nชื่อสกิน: ${title}\n(จากร้าน PUBG SIAM)`;
     navigator.clipboard.writeText(orderText);
@@ -1049,19 +1047,9 @@ export default function AccountModal({
                 <div className="p-3.5 rounded-xl bg-slate-950 font-mono text-xs text-slate-300 border border-slate-800/80 leading-relaxed space-y-1">
                   <div>สวัสดีครับ สนใจสั่งซื้อไอดี PUBG PC</div>
                   <div>รหัสไอดีหน้าร้าน: <strong className="text-amber-400">#{displayCode}</strong></div>
-                  {account.rawBianhao && (
-                    <div>รหัสค้นหาในจีน: <strong className="text-amber-300 font-bold">{account.rawBianhao}</strong></div>
-                  )}
-                  {account.sourceShop && (
-                    <div>คลังจีนต้นทาง: <strong className="text-blue-300">{account.sourceShop}</strong></div>
-                  )}
-                  {directUrl && (
-                    <div className="text-sky-400 break-all">
-                      ลิงก์ไอดีในจีน: <a href={directUrl} target="_blank" rel="noreferrer" className="underline hover:text-sky-300">{directUrl}</a>
-                    </div>
-                  )}
                   <div>ราคา: <strong className="text-emerald-400">{formatPrice(account.priceVND, account.priceTHB)}</strong></div>
                   <div className="truncate">ชื่อสกิน: {title}</div>
+                  <div className="text-[11px] text-slate-500 pt-1">(จากร้าน PUBG SIAM)</div>
                 </div>
               </div>
 
