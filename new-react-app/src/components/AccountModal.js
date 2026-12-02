@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { translateChinesePubgTitle } from '../services/chinaSync/chinaAccountParser';
 
 // In-memory cache for ultra-fast instant opening of account detail images (0ms on revisit)
@@ -137,7 +137,13 @@ export default function AccountModal({
   const [loadingDetailImg, setLoadingDetailImg] = useState(false);
   const [detailImages, setDetailImages] = useState([]);
   const [coverImg, setCoverImg] = useState('');
-  const isSoldOut = Boolean(account?.isSold);
+  const [confirmedSoldOut, setConfirmedSoldOut] = useState(false);
+  const [liveRawId, setLiveRawId] = useState(null);
+  const onMarkSoldRef = useRef(onMarkSold);
+  useEffect(() => {
+    onMarkSoldRef.current = onMarkSold;
+  }, [onMarkSold]);
+  const isSoldOut = Boolean(account?.isSold || confirmedSoldOut);
 
   // Determine if account is pulled from external API vs posted by our shop
   const isApiStock = Boolean(
@@ -176,9 +182,17 @@ export default function AccountModal({
     setCopiedText(false);
     setIsLightboxOpen(false);
     setLightboxZoom('fit');
+    setConfirmedSoldOut(false);
+    setLiveRawId(null);
 
     const cacheKey = getCacheKey(account);
     const cached = clientDetailCache.get(cacheKey);
+    if (cached?.confirmedSoldOut) {
+      setConfirmedSoldOut(true);
+    }
+    if (cached?.rawId) {
+      setLiveRawId(cached.rawId);
+    }
 
     const initialCover = cached?.coverImg || account.coverImg || account.images?.[0] || '';
     setCoverImg(initialCover);
@@ -212,7 +226,17 @@ export default function AccountModal({
         .then((r) => (r.ok ? r.json() : null))
         .then((data) => {
           setLoadingDetailImg(false);
-          if (data && data.success) {
+          if (data && data.confirmedSoldOut) {
+            setConfirmedSoldOut(true);
+            account.isSold = true;
+            clientDetailCache.set(cacheKey, { confirmedSoldOut: true, coverImg: initialCover, detailImages: [] });
+            onMarkSoldRef.current && onMarkSoldRef.current(account.id);
+            setActiveTab('cover');
+          } else if (data && data.success) {
+            if (data.rawId) {
+              setLiveRawId(data.rawId);
+              account.rawId = data.rawId;
+            }
             if (data.coverImg && !initialCover) {
               setCoverImg(data.coverImg);
               account.coverImg = data.coverImg;
@@ -220,10 +244,10 @@ export default function AccountModal({
             if (data.detailImages && data.detailImages.length > 0) {
               setDetailImages(data.detailImages);
               account.detailImages = data.detailImages;
-              clientDetailCache.set(cacheKey, { coverImg: data.coverImg || initialCover, detailImages: data.detailImages });
+              clientDetailCache.set(cacheKey, { rawId: data.rawId, coverImg: data.coverImg || initialCover, detailImages: data.detailImages });
               setActiveTab('detail');
             } else {
-              clientDetailCache.set(cacheKey, { coverImg: initialCover, detailImages: [] });
+              clientDetailCache.set(cacheKey, { rawId: data.rawId, coverImg: initialCover, detailImages: [] });
               setActiveTab('cover');
             }
           } else {
@@ -257,10 +281,20 @@ export default function AccountModal({
       .then((r) => (r.ok ? r.json() : null))
       .then((data) => {
         setLoadingDetailImg(false);
-        if (data && data.success && data.detailImages && data.detailImages.length > 0) {
+        if (data && data.confirmedSoldOut) {
+          setConfirmedSoldOut(true);
+          account.isSold = true;
+          clientDetailCache.set(cacheKey, { confirmedSoldOut: true, coverImg: coverImg, detailImages: [] });
+          onMarkSold && onMarkSold(account.id);
+          setActiveTab('cover');
+        } else if (data && data.success && data.detailImages && data.detailImages.length > 0) {
+          if (data.rawId) {
+            setLiveRawId(data.rawId);
+            account.rawId = data.rawId;
+          }
           setDetailImages(data.detailImages);
           account.detailImages = data.detailImages;
-          clientDetailCache.set(cacheKey, { coverImg: data.coverImg || coverImg, detailImages: data.detailImages });
+          clientDetailCache.set(cacheKey, { rawId: data.rawId, coverImg: data.coverImg || coverImg, detailImages: data.detailImages });
           setActiveTab('detail');
         } else {
           setActiveTab('cover');
@@ -368,7 +402,7 @@ export default function AccountModal({
     return '🇹🇭 เซิร์ฟเวอร์ไทย (Thailand Steam)';
   };
 
-  const directUrl = getSourceUrl(account);
+  const directUrl = getSourceUrl(liveRawId ? { ...account, rawId: liveRawId } : account);
 
   const handleCopyOrderInfo = () => {
     const rawCodeLine = account.rawBianhao ? `🇨🇳 รหัสค้นหาในจีน: ${account.rawBianhao}\n` : '';

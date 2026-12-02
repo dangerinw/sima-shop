@@ -26,15 +26,13 @@ function isStarterOrF2P(acc) {
     full.includes('chushi') || 
     full.includes('白号') || 
     full.includes('自抽') || 
-    full.includes('0级') || 
-    full.includes('1级') || 
     full.includes('新手号') ||
     full.includes('带纯初始') ||
     full.includes('纯初始');
 
   const isF2P = 
     full.includes('免费版') || 
-    full.includes('f2p') || 
+    /\bf2p\b/i.test(full) || 
     full.includes('不可排') || 
     full.includes('不能排') || 
     full.includes('未排位') || 
@@ -91,5 +89,5 @@ data.forEach((item) => {
 
 console.log(`Updated ${starterCount} starter accounts and ${f2pCount} F2P non-rank accounts.`);
 
-fs.writeFileSync(stockPath, JSON.stringify(data, null, 2), 'utf8');
+fs.writeFileSync(stockPath, JSON.stringify(data), 'utf8');
 console.log('Successfully saved updated china_stock.json!');

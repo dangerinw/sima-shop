@@ -16,8 +16,7 @@ const CN_ID_MAP = {
 const SOURCES = [
   { key: 'xgkk', name: 'XueGaoKK (Link 4)', origin: 'https://xuegaokk.ayxds.com', type: 'ayxds' },
   { key: 'xf', name: 'XF Shop (Link 1)', origin: 'https://xf.ayxds.com', type: 'ayxds' },
-  { key: 'xmgg', name: 'XMGG Shop (Link 3)', origin: 'https://xmgg.ayxds.com', type: 'ayxds' },
-  { key: 'xf_jc', name: 'Xiafei (JCDianwan)', origin: 'https://xiafei.jcdianwan.com', type: 'xiafei' }
+  { key: 'xmgg', name: 'XMGG Shop (Link 3)', origin: 'https://xmgg.ayxds.com', type: 'ayxds' }
 ];
 
 function extractCleanCode(rawBianhao, id) {
@@ -164,8 +163,35 @@ module.exports = async function handler(req, res) {
         if (seenDedupKeys.has(dedupKey)) continue;
         seenDedupKeys.add(dedupKey);
 
+        if (priceTHB < 500) continue;
+
         const priceVND = Math.round((rawVnd * (1 + activeMarkup / 100)) / 1000) * 1000;
         const id = `CN-${src.key.toUpperCase()}-${cleanCode}`;
+
+        const rawTitle = item.title || '';
+        const fullCheck = `${rawTitle} ${item.bianhao || ''} ${cleanCode}`.toLowerCase();
+        const isStarter = fullCheck.includes('带初始') || fullCheck.includes('初始') || fullCheck.includes('withinit') || fullCheck.includes('chushi') || fullCheck.includes('白号') || fullCheck.includes('自抽');
+        const isF2p = fullCheck.includes('免费版') || /\bf2p\b/i.test(fullCheck) || fullCheck.includes('不可排') || fullCheck.includes('不能排') || fullCheck.includes('未排位');
+
+        let rankStr = 'แรงค์ Tier 3 (Rank Ready Plus)';
+        let playtimeStr = '800+ ชม.';
+        if (isStarter) {
+          rankStr = 'ไอดีเริ่มต้น Lv.1 (ยังไม่ถึงเวล 80 / ยังลงแรงค์ไม่ได้)';
+          playtimeStr = '1-10 ชม. (ไอดีเริ่มต้น)';
+        } else if (isF2p) {
+          rankStr = 'ไอดี F2P (ยังไม่ปลด Plus / ต้องเก็บเวล 80)';
+          playtimeStr = '10-50 ชม.';
+        } else if (rawTitle.includes('5阶段') || rawTitle.includes('五阶段')) {
+          rankStr = 'แรงค์ Tier 5 (Rank Ready Plus)';
+          playtimeStr = '1,500+ ชม.';
+        } else if (rawTitle.includes('4阶段') || rawTitle.includes('四阶段')) {
+          rankStr = 'แรงค์ Tier 4 (Rank Ready Plus)';
+          playtimeStr = '1,000+ ชม.';
+        } else if (rawTitle.includes('2阶段') || rawTitle.includes('二阶段')) {
+          rankStr = 'แรงค์ Tier 2 (Rank Ready Plus)';
+        } else if (rawTitle.includes('1阶段') || rawTitle.includes('一阶段')) {
+          rankStr = 'แรงค์ Tier 1 (Rank Ready Plus)';
+        }
 
         if (!itemMap.has(id)) {
           itemMap.set(id, {
@@ -190,8 +216,8 @@ module.exports = async function handler(req, res) {
             tags: ['ไอดีจีนแท้', 'มือ 1 ปลอดภัย', 'มีประกัน', 'โอนย้ายได้'],
             images: [item.img].filter(Boolean),
             binding_th: 'โอนย้ายเข้า Steam ปลอดภัย 100% มีประกันมือ 1 ไม่ดึงคืน',
-            rank: 'Gold / Platinum',
-            playtime_th: '100+ ชม.',
+            rank: rankStr,
+            playtime_th: playtimeStr,
             gunLevel_th: 'ปืนอัปเกรด & สกินเด่นในคลัง',
             warranty_th: 'มีประกันมือ 1 แท้ (ปลอดภัย 100% ไม่ดึงคืน)',
             isSold: false,

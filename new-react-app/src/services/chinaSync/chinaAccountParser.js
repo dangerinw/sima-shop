@@ -508,8 +508,8 @@ export function normalizeChinaAccount(rawItem, rawDetail = {}, config = {}) {
   const tags = extractTags(title);
 
   const fullCheck = (title + ' ' + (rawDetail.bianhao || '') + ' ' + (rawItem.bianhao || '')).toLowerCase();
-  const isStarter = fullCheck.includes('带初始') || fullCheck.includes('初始') || fullCheck.includes('withinit') || fullCheck.includes('chushi') || fullCheck.includes('白号') || fullCheck.includes('自抽') || fullCheck.includes('0级') || fullCheck.includes('1级');
-  const isF2p = fullCheck.includes('免费版') || fullCheck.includes('f2p') || fullCheck.includes('不可排') || fullCheck.includes('不能排') || fullCheck.includes('未排位') || rawDetail.shifoupaiwei === '否' || rawDetail.shifoupaiwei === '0';
+  const isStarter = fullCheck.includes('带初始') || fullCheck.includes('初始') || fullCheck.includes('withinit') || fullCheck.includes('chushi') || fullCheck.includes('白号') || fullCheck.includes('自抽');
+  const isF2p = fullCheck.includes('免费版') || /\bf2p\b/i.test(fullCheck) || fullCheck.includes('不可排') || fullCheck.includes('不能排') || fullCheck.includes('未排位') || rawDetail.shifoupaiwei === '否' || rawDetail.shifoupaiwei === '0';
 
   let rankTh = 'แรงค์ Tier 3 (Rank Ready Plus)';
   let playtime = '800+ ชม.';

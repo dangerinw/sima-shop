@@ -110,6 +110,9 @@ module.exports = async function handler(req, res) {
       cleanCode = decodeURIComponent(mBianhao[1]).trim();
     }
 
+    // Preserve raw code (e.g. "XGKK-3018" actually has XGKK- in Chinese DB!) alongside stripped code
+    const rawCleanCode = cleanCode;
+
     // Check code prefix for source hints
     let prefixSource = null;
     if (/^XMGG[-_]/i.test(cleanCode)) {
@@ -263,8 +266,10 @@ module.exports = async function handler(req, res) {
       xf: { origin: 'https://xf.ayxds.com', code: 'XF', name: 'XF Shop (Link 1)', url: 'https://xf.ayxds.com/pc/' }
     };
 
-    async function tryAyxdsOrigin(item, rawId, code, rmbPrice) {
+    async function tryAyxdsOrigin(item, rawId, rawCode, strippedCode, rmbPrice) {
       let data = null;
+      let respondedOk = false;
+
       // 1. Try direct numeric ID first if available
       if (rawId) {
         try {
@@ -284,76 +289,89 @@ module.exports = async function handler(req, res) {
             const detailData = await detailRes.json();
             if (detailData.code === 'true' && detailData.data && detailData.data.title) {
               data = detailData.data;
+              respondedOk = true;
+            } else if (detailData.code === 'false') {
+              respondedOk = true;
             }
           }
         } catch (e) {}
       }
 
-      // 2. If direct ID failed or not provided, search by code on this origin with smart price matching
-      if (!data && code) {
-        try {
-          const listRes = await fetchWithTimeout('https://fzht.xuxug.com/api/api/newShangpinList', {
-            method: 'POST',
-            headers: {
-              'Accept': 'application/json, text/plain, */*',
-              'Content-Type': 'application/json',
-              'Origin': item.origin,
-              'Referer': `${item.origin}/`,
-              'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
-            },
-            body: JSON.stringify({
-              page: 1,
-              datainfo: { zuidijia: '', zuigaojia: '', guanjianci: code, biaoqian: [], paixu: '' }
-            })
-          }, 3800);
+      // 2. If direct ID failed or not provided, search by exact code on this origin with smart price matching
+      const searchKeywords = [];
+      if (rawCode) searchKeywords.push(rawCode);
+      if (strippedCode && strippedCode !== rawCode) searchKeywords.push(strippedCode);
 
-          if (listRes.ok) {
-            const listData = await listRes.json();
-            const list = listData?.data?.data || [];
-            
-            // Filter items matching the bianhao
-            const target = String(code).trim().toLowerCase();
-            const exactMatches = list.filter(it => {
-              if (!it) return false;
-              const itBianhao = String(it.bianhao || '').trim().toLowerCase();
-              return itBianhao === target || itBianhao.includes(target) || target.includes(itBianhao);
-            });
+      if (!data && searchKeywords.length > 0 && detectedSource !== 'xf_jc') {
+        for (const kw of searchKeywords) {
+          if (data) break;
+          try {
+            const listRes = await fetchWithTimeout('https://fzht.xuxug.com/api/api/newShangpinList', {
+              method: 'POST',
+              headers: {
+                'Accept': 'application/json, text/plain, */*',
+                'Content-Type': 'application/json',
+                'Origin': item.origin,
+                'Referer': `${item.origin}/`,
+                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
+              },
+              body: JSON.stringify({
+                page: 1,
+                datainfo: { zuidijia: '', zuigaojia: '', guanjianci: kw, biaoqian: [], paixu: '' }
+              })
+            }, 3800);
 
-            // If multiple items have the same bianhao, match the closest price!
-            let bestMatch = exactMatches[0];
-            if (exactMatches.length > 1 && rmbPrice > 0) {
-              let minDiff = Infinity;
-              for (const it of exactMatches) {
-                const diff = Math.abs(Number(it.shoujia) - rmbPrice);
-                if (diff < minDiff) {
-                  minDiff = diff;
-                  bestMatch = it;
+            if (listRes.ok) {
+              const listData = await listRes.json();
+              if (listData && (listData.code === 'true' || listData.data)) {
+                respondedOk = true;
+              }
+              const list = listData?.data?.data || [];
+
+              // Exact case-insensitive match ONLY (avoid partial substring hijack like 3018 -> Lydj13018)
+              const targetRaw = String(rawCode || '').trim().toLowerCase();
+              const targetStripped = String(strippedCode || '').trim().toLowerCase();
+              const exactMatches = list.filter(it => {
+                if (!it) return false;
+                const itBianhao = String(it.bianhao || '').trim().toLowerCase();
+                return itBianhao === targetRaw || (targetStripped && itBianhao === targetStripped);
+              });
+
+              let bestMatch = exactMatches[0];
+              if (exactMatches.length > 1 && rmbPrice > 0) {
+                let minDiff = Infinity;
+                for (const it of exactMatches) {
+                  const diff = Math.abs(Number(it.shoujia) - rmbPrice);
+                  if (diff < minDiff) {
+                    minDiff = diff;
+                    bestMatch = it;
+                  }
+                }
+              }
+
+              if (bestMatch && bestMatch.id) {
+                const detailRes = await fetchWithTimeout('https://fzht.xuxug.com/api/api/newGoodsDetails', {
+                  method: 'POST',
+                  headers: {
+                    'Accept': 'application/json, text/plain, */*',
+                    'Content-Type': 'application/json',
+                    'Origin': item.origin,
+                    'Referer': `${item.origin}/`,
+                    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
+                  },
+                  body: JSON.stringify({ id: Number(bestMatch.id) })
+                }, 3500);
+
+                if (detailRes.ok) {
+                  const detailData = await detailRes.json();
+                  if (detailData.code === 'true' && detailData.data && detailData.data.title) {
+                    data = detailData.data;
+                  }
                 }
               }
             }
-
-            if (bestMatch && bestMatch.id) {
-              const detailRes = await fetchWithTimeout('https://fzht.xuxug.com/api/api/newGoodsDetails', {
-                method: 'POST',
-                headers: {
-                  'Accept': 'application/json, text/plain, */*',
-                  'Content-Type': 'application/json',
-                  'Origin': item.origin,
-                  'Referer': `${item.origin}/`,
-                  'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
-                },
-                body: JSON.stringify({ id: Number(bestMatch.id) })
-              }, 3500);
-
-              if (detailRes.ok) {
-                const detailData = await detailRes.json();
-                if (detailData.code === 'true' && detailData.data && detailData.data.title) {
-                  data = detailData.data;
-                }
-              }
-            }
-          }
-        } catch (e) {}
+          } catch (e) {}
+        }
       }
 
       if (data) {
@@ -369,35 +387,38 @@ module.exports = async function handler(req, res) {
 
         const priceInfo = calculateTieredPrice(data.shoujia || rmbPrice || 0);
 
-        const rawTitleStr = ((data.title || '') + ' ' + (data.bianhao || code || '')).toLowerCase();
-        const isStarterCheck = rawTitleStr.includes('带初始') || rawTitleStr.includes('初始') || rawTitleStr.includes('白号') || rawTitleStr.includes('0级') || rawTitleStr.includes('1级') || rawTitleStr.includes('自抽') || rawTitleStr.includes('免费版') || rawTitleStr.includes('f2p') || rawTitleStr.includes('不可排') || rawTitleStr.includes('不能排');
+        const rawTitleStr = ((data.title || '') + ' ' + (data.bianhao || rawCode || '')).toLowerCase();
+        const isStarterCheck = rawTitleStr.includes('带初始') || rawTitleStr.includes('初始') || rawTitleStr.includes('白号') || rawTitleStr.includes('自抽') || rawTitleStr.includes('免费版') || /\bf2p\b/i.test(rawTitleStr) || rawTitleStr.includes('不可排') || rawTitleStr.includes('不能排');
         const defaultCanRank = isStarterCheck ? '否' : '是';
         const defaultTierStr = isStarterCheck ? '一阶段 (Tier 1 Lv.1)' : '三阶段 (Tier 3)';
 
         return {
-          success: true,
-          source: item.code,
-          sourceName: `${item.name}`,
-          sourceUrl: item.url,
-          rawId: data.id,
-          bianhao: data.bianhao || code,
-          title: data.title,
-          coverImg,
-          detailImages,
-          specs: {
-            shengcundengji: data.shengcundengji || defaultTierStr,
-            xinyongdengji: data.xinyongdengji || 'ระดับ 3 (สมบูรณ์)',
-            shifoupaiwei: data.shifoupaiwei || defaultCanRank,
+          respondedOk: true,
+          result: {
+            success: true,
+            source: item.code,
+            sourceName: `${item.name}`,
+            sourceUrl: item.url,
+            rawId: data.id,
+            bianhao: data.bianhao || rawCode,
+            title: data.title,
+            coverImg,
+            detailImages,
+            specs: {
+              shengcundengji: data.shengcundengji || defaultTierStr,
+              xinyongdengji: data.xinyongdengji || 'ระดับ 3 (สมบูรณ์)',
+              shifoupaiwei: data.shifoupaiwei || defaultCanRank,
+              shoujiaRmb: data.shoujia || rmbPrice || 0
+            },
+            priceTHB: priceInfo.priceTHB,
+            priceVND: priceInfo.priceVND,
+            originalPriceTHB: priceInfo.originalPriceTHB,
+            originalPriceVND: priceInfo.originalPriceVND,
             shoujiaRmb: data.shoujia || rmbPrice || 0
-          },
-          priceTHB: priceInfo.priceTHB,
-          priceVND: priceInfo.priceVND,
-          originalPriceTHB: priceInfo.originalPriceTHB,
-          originalPriceVND: priceInfo.originalPriceVND,
-          shoujiaRmb: data.shoujia || rmbPrice || 0
+          }
         };
       }
-      return null;
+      return { respondedOk, result: null };
     }
 
     const candidateOrigins = [];
@@ -412,15 +433,20 @@ module.exports = async function handler(req, res) {
     }
 
     // 1. Try the primary detected origin first for maximum speed (~2s)
-    let result = await tryAyxdsOrigin(candidateOrigins[0], directNumericId, cleanCode, targetRmbPrice);
+    const primaryRes = await tryAyxdsOrigin(candidateOrigins[0], directNumericId, rawCleanCode, cleanCode, targetRmbPrice);
+    let result = primaryRes.result;
+    let respondedOrigins = primaryRes.respondedOk ? 1 : 0;
 
     // 2. If primary failed, try the other candidates concurrently in parallel
     if (!result && candidateOrigins.length > 1) {
       const otherPromises = candidateOrigins.slice(1).map(originItem => 
-        tryAyxdsOrigin(originItem, directNumericId, cleanCode, targetRmbPrice)
+        tryAyxdsOrigin(originItem, directNumericId, rawCleanCode, cleanCode, targetRmbPrice)
       );
       const otherResults = await Promise.all(otherPromises);
-      result = otherResults.find(Boolean);
+      for (const r of otherResults) {
+        if (r.respondedOk) respondedOrigins++;
+        if (!result && r.result) result = r.result;
+      }
     }
 
     if (result) {
@@ -428,9 +454,22 @@ module.exports = async function handler(req, res) {
       return res.status(200).json(result);
     }
 
+    // Confirm sold out ONLY when ALL ayxds origins responded cleanly (not timeouts) and none had the item
+    const confirmedSoldOut = detectedSource !== 'xf_jc' && respondedOrigins === candidateOrigins.length;
+    if (confirmedSoldOut) {
+      const soldPayload = {
+        success: false,
+        confirmedSoldOut: true,
+        message: `ไอดี "${rawCleanCode}" ปิดการขายหรือถูกลบออกจากคลังจีนแล้ว`
+      };
+      detailsCache.set(cacheKey, { timestamp: Date.now(), data: soldPayload });
+      return res.status(200).json(soldPayload);
+    }
+
     return res.status(404).json({
       success: false,
-      message: `ไม่พบข้อมูลไอดี "${cleanCode}" ในระบบคลังจีนทั้ง 4 แพลตฟอร์ม (XF, YYYXKCH, XMGG, XGKK) กรุณาตรวจสอบลิงก์หรือรหัสอีกครั้ง`
+      confirmedSoldOut: false,
+      message: `ไม่พบข้อมูลไอดี "${rawCleanCode}" ในระบบคลังจีนขณะนี้`
     });
 
   } catch (error) {

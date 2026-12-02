@@ -597,14 +597,12 @@ function App() {
           fullText.includes('chushi') || 
           fullText.includes('白号') || 
           fullText.includes('自抽') || 
-          fullText.includes('0级') || 
-          fullText.includes('1级') || 
           fullText.includes('不可排') || 
           fullText.includes('不能排') || 
           fullText.includes('未排位') || 
           fullText.includes('未满80') || 
           fullText.includes('免费版') || 
-          fullText.includes('f2p');
+          /\bf2p\b/i.test(fullText);
 
         if (a.category === 'progressive' || fullText.includes('progressive') || fullText.includes('lv.') || fullText.includes('max') || fullText.includes('ปืนอัปเกรด')) progressive++;
         if (!isNotRankReady && (
@@ -705,14 +703,12 @@ function App() {
           fullText.includes('chushi') || 
           fullText.includes('白号') || 
           fullText.includes('自抽') || 
-          fullText.includes('0级') || 
-          fullText.includes('1级') || 
           fullText.includes('不可排') || 
           fullText.includes('不能排') || 
           fullText.includes('未排位') || 
           fullText.includes('未满80') || 
           fullText.includes('免费版') || 
-          fullText.includes('f2p');
+          /\bf2p\b/i.test(fullText);
 
         const matchesKeywords = 
           (activeCategory === 'progressive' && (fullText.includes('progressive') || fullText.includes('lv.') || fullText.includes('max') || fullText.includes('ปืนอัปเกรด') || fullText.includes('เติบโต') || fullText.includes('ปืนโต') || fullText.includes('chroma'))) ||
@@ -774,14 +770,12 @@ function App() {
             fullText.includes('chushi') || 
             fullText.includes('白号') || 
             fullText.includes('自抽') || 
-            fullText.includes('0级') || 
-            fullText.includes('1级') || 
             fullText.includes('不可排') || 
             fullText.includes('不能排') || 
             fullText.includes('未排位') || 
             fullText.includes('未满80') || 
             fullText.includes('免费版') || 
-            fullText.includes('f2p');
+            /\bf2p\b/i.test(fullText);
 
           const matchesTagHeuristics =
             (targetTag === 'progressive' && (
@@ -1042,7 +1036,7 @@ function App() {
       })
     );
     setSoldAccountIds((prev) => (prev.includes(accountId) ? prev : [...prev, accountId]));
-    if (targetAcc) {
+    if (targetAcc && targetAcc.region !== 'cn') {
       dbService.saveAccount(targetAcc);
     }
   }, []);

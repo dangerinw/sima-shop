@@ -317,7 +317,23 @@ const CHINESE_SKIN_DICTIONARY = [
   { cn: '竞争者', th: 'Battlestat', en: 'Battlestat' },
   { cn: '作战燃料', th: 'ไอเทม Combat Fuel', en: 'Combat Fuel' },
   { cn: '电磁背包', th: 'กระเป๋าเป้แม่เหล็กไฟฟ้า', en: 'Electromagnetic Backpack' },
-  { cn: '免费版', th: 'เวอร์ชัน F2P (ปลด Plus แล้ว)', en: 'F2P Version (Plus Unlocked)' },
+  { cn: '免费版', th: 'เวอร์ชันเล่นฟรี F2P (ยังไม่ปลด Plus / ต้องเก็บเวล 80)', en: 'F2P Version (No Plus / Below Lv.80)' },
+  { cn: '带初始', th: 'ไอดีเริ่มต้น Lv.1', en: 'Starter Lv.1' },
+  { cn: '带纯初始', th: 'ไอดีเริ่มต้น Lv.1', en: 'Starter Lv.1' },
+  { cn: '初始号', th: 'ไอดีเริ่มต้น Lv.1', en: 'Starter Lv.1' },
+  { cn: '纯初始', th: 'ไอดีเริ่มต้น Lv.1', en: 'Starter Lv.1' },
+  { cn: '初始', th: 'ไอดีเริ่มต้น Lv.1', en: 'Starter Lv.1' },
+  { cn: '白号', th: 'ไอดีเปล่า Lv.1', en: 'Blank Lv.1' },
+  { cn: '自抽号', th: 'ไอดีเปิดกล่อง Lv.1', en: 'Crate Starter Lv.1' },
+  { cn: '自抽', th: 'ไอดีเปิดกล่อง Lv.1', en: 'Crate Starter Lv.1' },
+  { cn: '不可排位', th: 'ยังลงแรงค์ไม่ได้', en: 'Not Rank Ready' },
+  { cn: '不能排位', th: 'ยังลงแรงค์ไม่ได้', en: 'Not Rank Ready' },
+  { cn: '未排位', th: 'ยังไม่ได้จัดอันดับ', en: 'Unranked' },
+  { cn: '可排位', th: 'พร้อมเล่นแรงค์ (Rank Ready)', en: 'Rank Ready' },
+  { cn: '能排位', th: 'พร้อมเล่นแรงค์ (Rank Ready)', en: 'Rank Ready' },
+  { cn: '可竞技', th: 'พร้อมลงแข่ง/แรงค์ (Rank Ready)', en: 'Rank Ready' },
+  { cn: '满80级', th: 'เลเวล 80+ พร้อมลงแรงค์', en: 'Level 80+ Rank Ready' },
+  { cn: '80级', th: 'เลเวล 80+ พร้อมลงแรงค์', en: 'Level 80+ Rank Ready' },
   { cn: '极品', th: 'เกรดเทพท็อปเซิร์ฟ', en: 'God Tier Top Account' },
   { cn: '找回包赔', th: 'รับประกันไม่ดึงคืน 100%', en: '100% Anti-pullback Warranty' },
   { cn: '信誉等级三', th: 'เกียรติยศระดับ 3 (ขาวสะอาด)', en: 'Reputation Level 3 (Clean)' },
@@ -505,9 +521,7 @@ function httpRequest(url, method, payload, customHeaders = {}) {
 const SOURCES = [
   { key: 'xgkk', name: 'XueGaoKK (Link 4)', origin: 'https://xuegaokk.ayxds.com', type: 'ayxds' },
   { key: 'xf', name: 'XF Shop (Link 1)', origin: 'https://xf.ayxds.com', type: 'ayxds' },
-  { key: 'xmgg', name: 'XMGG Shop (Link 3)', origin: 'https://xmgg.ayxds.com', type: 'ayxds' },
-  { key: 'yyy', name: 'YiYou Shop (Link 2)', origin: 'https://www.yyyxkch.com', type: 'yyy' },
-  { key: 'xf_jc', name: 'Xiafei JCDianwan (Link 5)', origin: 'https://xiafei.jcdianwan.com', type: 'xiafei' }
+  { key: 'xmgg', name: 'XMGG Shop (Link 3)', origin: 'https://xmgg.ayxds.com', type: 'ayxds' }
 ];
 
 async function fetchSourcePage(src, page, retries = 2) {
@@ -594,21 +608,14 @@ async function fetchSourcePage(src, page, retries = 2) {
 
 async function syncCycle() {
   console.log(`\n======================================================`);
-  console.log(`[${new Date().toLocaleString()}] 🚀 เริ่มต้นรอบซิงค์สต็อกไอดีจีน 5 แพลตฟอร์มพาร์ทเนอร์ (Multi-Source Engine)...`);
-  
-  if (fetchAll && fs.existsSync(CONFIG.outputPath)) {
-    try {
-      fs.unlinkSync(CONFIG.outputPath);
-      console.log(`🗑️ ลบไฟล์สต็อกเดิมออกเรียบร้อย: ${CONFIG.outputPath}`);
-    } catch (_) {}
-  }
+  console.log(`[${new Date().toLocaleString()}] 🚀 เริ่มต้นรอบซิงค์สต็อกไอดีจีนแบบสดใหม่ (Multi-Source Engine)...`);
 
   const accountMap = new Map();
   const seenDedupKeys = new Set();
 
   // Fresh Active Mode (Default):
   // PUBG accounts sell out rapidly in China. To prevent customer frustration from seeing sold-out IDs,
-  // we build fresh inventory directly from live Chinese sources.
+  // we build fresh inventory directly from live Chinese sources in memory and only overwrite disk if valid!
   // Stale accounts that were sold or delisted are cleanly purged automatically!
   if (keepStale && fs.existsSync(CONFIG.outputPath)) {
     try {
@@ -673,20 +680,65 @@ async function syncCycle() {
 
           const rmbPrice = Number(item.shoujia || 0);
           const priceInfo = calculateTieredPrice(rmbPrice);
+          if (priceInfo.priceTHB < 500) return; // Skip sub-500 THB listings (handled by Smurf/Package catalog)
+
           const rawTitle = item.title || 'PUBG PC Steam Account';
+          const fullCheck = `${rawTitle} ${rawOriginal} ${uniqueCode}`.toLowerCase();
+
+          const isStarter =
+            fullCheck.includes('带初始') ||
+            fullCheck.includes('初始') ||
+            fullCheck.includes('withinit') ||
+            fullCheck.includes('chushi') ||
+            fullCheck.includes('白号') ||
+            fullCheck.includes('自抽') ||
+            fullCheck.includes('新手号') ||
+            fullCheck.includes('带纯初始') ||
+            fullCheck.includes('纯初始');
+
+          const isF2p =
+            fullCheck.includes('免费版') ||
+            /\bf2p\b/i.test(fullCheck) ||
+            fullCheck.includes('不可排') ||
+            fullCheck.includes('不能排') ||
+            fullCheck.includes('未排位') ||
+            fullCheck.includes('未满80') ||
+            fullCheck.includes('未到80');
 
           let rankTierTh = 'แรงค์ Tier 3 (Rank Ready Plus)';
-          if (rawTitle.includes('5阶段') || rawTitle.includes('五阶段')) rankTierTh = 'แรงค์ Tier 5 (Rank Ready Plus)';
-          else if (rawTitle.includes('4阶段') || rawTitle.includes('四阶段')) rankTierTh = 'แรงค์ Tier 4 (Rank Ready Plus)';
-          else if (rawTitle.includes('3阶段') || rawTitle.includes('三阶段')) rankTierTh = 'แรงค์ Tier 3 (Rank Ready Plus)';
-          else if (rawTitle.includes('2阶段') || rawTitle.includes('二阶段')) rankTierTh = 'แรงค์ Tier 2 (Rank Ready Plus)';
-          else if (rawTitle.includes('1阶段') || rawTitle.includes('一阶段')) rankTierTh = 'แรงค์ Tier 1 (Rank Ready Plus)';
+          let rankTierEn = 'Tier 3 (Rank Ready Plus)';
+          let playtime = '800+ ชม.';
+          let playtimeEn = '800+ hrs';
 
-          const playtime = rankTierTh.includes('5') ? '1,500+ ชม.' : (rankTierTh.includes('4') ? '1,000+ ชม.' : '800+ ชม.');
-          const playtimeEn = rankTierTh.includes('5') ? '1,500+ hrs' : (rankTierTh.includes('4') ? '1,000+ hrs' : '800+ hrs');
-
-          const images = [];
-          if (item.img) images.push(item.img);
+          if (isStarter) {
+            rankTierTh = 'ไอดีเริ่มต้น Lv.1 (ยังไม่ถึงเวล 80 / ยังลงแรงค์ไม่ได้)';
+            rankTierEn = 'Starter Lv.1 (Below Lv.80 / Not Rank Ready)';
+            playtime = '1-10 ชม. (ไอดีเริ่มต้น)';
+            playtimeEn = '1-10 hrs (Starter)';
+          } else if (isF2p) {
+            rankTierTh = 'ไอดี F2P (ยังไม่ปลด Plus / ต้องเก็บเวล 80)';
+            rankTierEn = 'F2P Account (No Plus / Below Lv.80)';
+            playtime = '10-50 ชม.';
+            playtimeEn = '10-50 hrs';
+          } else {
+            if (rawTitle.includes('5阶段') || rawTitle.includes('五阶段')) {
+              rankTierTh = 'แรงค์ Tier 5 (Rank Ready Plus)';
+              rankTierEn = 'Tier 5 (Rank Ready Plus)';
+              playtime = '1,500+ ชม.';
+              playtimeEn = '1,500+ hrs';
+            } else if (rawTitle.includes('4阶段') || rawTitle.includes('四阶段')) {
+              rankTierTh = 'แรงค์ Tier 4 (Rank Ready Plus)';
+              rankTierEn = 'Tier 4 (Rank Ready Plus)';
+              playtime = '1,000+ ชม.';
+              playtimeEn = '1,000+ hrs';
+            } else if (rawTitle.includes('2阶段') || rawTitle.includes('二阶段')) {
+              rankTierTh = 'แรงค์ Tier 2 (Rank Ready Plus)';
+              rankTierEn = 'Tier 2 (Rank Ready Plus)';
+            } else if (rawTitle.includes('1阶段') || rawTitle.includes('一阶段')) {
+              rankTierTh = 'แรงค์ Tier 1 (Rank Ready Plus)';
+              rankTierEn = 'Tier 1 (Rank Ready Plus)';
+            }
+          }
 
           const translatedTitleTh = translateToThai(rawTitle);
           const gunLevelTh = extractGunLevels(rawTitle);
@@ -698,44 +750,51 @@ async function syncCycle() {
             rawBianhao: rawOriginal,
             sourceShop: src.name,
             sourceKey: src.key,
-          region: 'cn',
-          category: detectCategory(rawTitle),
-          title_th: translatedTitleTh,
-          title_en: translateToEnglish(rawTitle),
-          rmbPrice: rmbPrice,
-          priceTHB: priceInfo.priceTHB,
-          priceVND: priceInfo.priceVND,
-          originalPriceTHB: priceInfo.originalPriceTHB,
-          originalPriceVND: priceInfo.originalPriceVND,
-          tags: extractTags(rawTitle),
-          images: item.img ? [item.img] : [],
-          coverImg: item.img || '',
-          rank: rankTierTh,
-          gunLevel_th: gunLevelTh,
-          isSold: false,
-          isHot: rmbPrice >= 5000 || rawTitle.includes('极品') || rawTitle.includes('柏林')
-        };
+            region: 'cn',
+            category: detectCategory(rawTitle),
+            title_th: translatedTitleTh,
+            title_en: translateToEnglish(rawTitle),
+            rmbPrice: rmbPrice,
+            priceTHB: priceInfo.priceTHB,
+            priceVND: priceInfo.priceVND,
+            originalPriceTHB: priceInfo.originalPriceTHB,
+            originalPriceVND: priceInfo.originalPriceVND,
+            markupAppliedPercent: priceInfo.activeMarkupPercent,
+            profitTHB: priceInfo.profitTHB,
+            tags: extractTags(rawTitle),
+            images: item.img ? [item.img] : [],
+            coverImg: item.img || '',
+            rank: rankTierTh,
+            rank_th: rankTierTh,
+            rank_en: rankTierEn,
+            playtime_th: playtime,
+            playtime_en: playtimeEn,
+            gunLevel_th: gunLevelTh,
+            isSold: false,
+            isHot: rmbPrice >= 5000 || rawTitle.includes('极品') || rawTitle.includes('柏林')
+          };
 
-        accountMap.set(id, account);
+          accountMap.set(id, account);
+        });
       });
-    });
 
       const endPage = Math.min(p + CONCURRENCY - 1, targetPages);
       const percent = Math.round((endPage / targetPages) * 100);
       const elapsedSec = Math.round((Date.now() - startTime) / 1000);
       process.stdout.write(`[${percent}%] [${src.key.toUpperCase()}] หน้า ${p}-${endPage}/${targetPages} (รวม ${accountMap.size.toLocaleString()} ไอดีใน ${elapsedSec}s)\n`);
     }
-
-    try {
-      const currentList = Array.from(accountMap.values());
-      fs.writeFileSync(CONFIG.outputPath, JSON.stringify(currentList), 'utf8');
-      console.log(`💾 เซฟสต็อกชั่วคราว: รวม ${currentList.length.toLocaleString()} ไอดีลงไฟล์`);
-    } catch (_) {}
   }
 
   const allAccounts = Array.from(accountMap.values());
 
-  // Write to JSON File
+  // Safety Guard: Never overwrite production stock if Chinese upstream failed or returned too few items
+  if (allAccounts.length < 1000) {
+    console.error(`⚠️ Safety Abort: กวาดได้เพียง ${allAccounts.length} ไอดี (ต่ำกว่าเกณฑ์ขั้นต่ำ 1,000 ไอดี) จึงไม่เขียนทับไฟล์สต็อกเดิม`);
+    process.exitCode = 1;
+    return allAccounts.length;
+  }
+
+  // Write compact JSON to File
   try {
     const dir = path.dirname(CONFIG.outputPath);
     if (!fs.existsSync(dir)) {
@@ -745,6 +804,7 @@ async function syncCycle() {
     console.log(`\n💾 บันทึกไฟล์สำเร็จ: ${CONFIG.outputPath} (ทั้งหมด ${allAccounts.length.toLocaleString()} ไอดีจีนพร้อมขาย)!`);
   } catch (fsErr) {
     console.error('Failed to write JSON output:', fsErr.message);
+    process.exitCode = 1;
   }
 
   console.log(`\n🎉 กวาดไอดีสำเร็จสมบูรณ์! ได้รับไอดีทั้งหมด ${allAccounts.length.toLocaleString()} ไอดี`);

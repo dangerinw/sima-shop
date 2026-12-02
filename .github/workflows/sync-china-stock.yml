@@ -1,0 +1,58 @@
+name: Auto-Sync China PUBG Stock
+
+on:
+  schedule:
+    # Run automatically every 6 hours (07:00, 13:00, 19:00, 01:00 Thailand time)
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+    # Allow manual 1-click trigger from GitHub Actions tab anytime
+
+permissions:
+  contents: write
+
+jobs:
+  sync-stock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Sync fresh live inventory from Chinese marketplaces
+        run: node scripts/syncChinaStock.js --all
+
+      - name: Sanitize Starter Lv.1 vs Rank Ready 80+ classification
+        run: node scripts/sanitizeRankReadyAccounts.js
+
+      - name: Validate synced china_stock.json integrity
+        run: |
+          node -e "
+            const fs = require('fs');
+            const data = JSON.parse(fs.readFileSync('new-react-app/public/data/china_stock.json', 'utf8'));
+            if (!Array.isArray(data) || data.length < 1000) {
+              console.error('Invalid or insufficient stock count:', data?.length);
+              process.exit(1);
+            }
+            console.log('Validated live China stock items:', data.length);
+          "
+
+      - name: Commit and push updated inventory to trigger Vercel deploy
+        run: |
+          git config user.name "PUBG SIAM Auto-Sync Bot"
+          git config user.email "bot@pubgsiam.local"
+          git add new-react-app/public/data/china_stock.json
+          if git diff --cached --quiet; then
+            echo "No inventory changes detected."
+          else
+            COUNT=$(node -e "console.log(JSON.parse(require('fs').readFileSync('new-react-app/public/data/china_stock.json','utf8')).length)")
+            git commit -m "chore(stock): auto-sync live China inventory ($COUNT accounts)"
+            git push
+          fi

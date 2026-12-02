@@ -17,6 +17,8 @@ if %errorlevel% neq 0 (
     exit /b %errorlevel%
 )
 
+node scripts/sanitizeRankReadyAccounts.js
+
 echo.
 echo 🚀 กำลังอัปเดตไฟล์ขึ้นระบบและ Deploy บน Vercel...
 git add new-react-app/public/data/china_stock.json
