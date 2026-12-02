@@ -14,7 +14,8 @@ import {
   setDoc, 
   deleteDoc, 
   query, 
-  orderBy 
+  orderBy,
+  arrayUnion
 } from 'firebase/firestore';
 import { 
   getStorage, 
@@ -394,6 +395,35 @@ export class FirebaseService {
     } catch (err) {
       console.warn('[Firebase] Storage upload error:', err);
       return null;
+    }
+  }
+
+  // 10. Fetch Global Confirmed Sold-Out China Account IDs (1 single doc read = ultra fast & free tier safe)
+  async getSoldChinaIds() {
+    if (!this.isInitialized || !this.db) return [];
+    try {
+      const snap = await getDoc(doc(this.db, 'china_sync', 'sold_ids'));
+      if (snap.exists()) {
+        const data = snap.data();
+        return Array.isArray(data?.ids) ? data.ids : [];
+      }
+      return [];
+    } catch (err) {
+      console.warn('[Firebase] getSoldChinaIds failed:', err);
+      return [];
+    }
+  }
+
+  // 11. Atomically record a confirmed sold-out China Account ID so all visitors hide it immediately
+  async markChinaAccountSold(accountId) {
+    if (!this.isInitialized || !this.db || !accountId) return;
+    try {
+      await setDoc(doc(this.db, 'china_sync', 'sold_ids'), {
+        ids: arrayUnion(accountId),
+        updatedAt: new Date().toISOString()
+      }, { merge: true });
+    } catch (err) {
+      console.warn('[Firebase] markChinaAccountSold failed:', err);
     }
   }
 }

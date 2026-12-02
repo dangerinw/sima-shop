@@ -546,6 +546,21 @@ export class DbService {
       reader.readAsText(file);
     });
   }
+  // 12. Global Confirmed Sold-Out China IDs (Live Cloud Blacklist via Firestore)
+  async getSoldChinaIds() {
+    if (!this.useCloudDb) return [];
+    if (this.provider === 'firebase' && firebaseService.isInitialized) {
+      return await firebaseService.getSoldChinaIds();
+    }
+    return [];
+  }
+
+  async markChinaAccountSold(accountId) {
+    if (!this.useCloudDb || !accountId) return;
+    if (this.provider === 'firebase' && firebaseService.isInitialized) {
+      await firebaseService.markChinaAccountSold(accountId);
+    }
+  }
 }
 
 export const dbService = new DbService();

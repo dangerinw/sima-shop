@@ -802,6 +802,24 @@ async function syncCycle() {
     }
     fs.writeFileSync(CONFIG.outputPath, JSON.stringify(allAccounts), 'utf8');
     console.log(`\n💾 บันทึกไฟล์สำเร็จ: ${CONFIG.outputPath} (ทั้งหมด ${allAccounts.length.toLocaleString()} ไอดีจีนพร้อมขาย)!`);
+
+    // Reset live Firestore sold-out delta list after a clean full fresh sync
+    if (!keepStale && fetchAll) {
+      try {
+        await httpRequest(
+          'https://firestore.googleapis.com/v1/projects/sima-shop-a674f/databases/(default)/documents/china_sync/sold_ids',
+          'PATCH',
+          {
+            fields: {
+              ids: { arrayValue: { values: [] } },
+              updatedAt: { stringValue: new Date().toISOString() },
+              syncedCount: { integerValue: String(allAccounts.length) }
+            }
+          }
+        );
+        console.log('🧹 รีเซ็ต Firestore china_sync/sold_ids เรียบร้อยแล้ว');
+      } catch (_) {}
+    }
   } catch (fsErr) {
     console.error('Failed to write JSON output:', fsErr.message);
     process.exitCode = 1;

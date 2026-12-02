@@ -224,6 +224,11 @@ function App() {
           setOrders(cloudOrders);
         }
       });
+      dbService.getSoldChinaIds().then((cloudSoldIds) => {
+        if (Array.isArray(cloudSoldIds) && cloudSoldIds.length > 0) {
+          setSoldAccountIds((prev) => Array.from(new Set([...prev, ...cloudSoldIds])));
+        }
+      });
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [storeSettings.useCloudDb, storeSettings.supabaseUrl, storeSettings.supabaseAnonKey]);
@@ -237,6 +242,7 @@ function App() {
       return [];
     }
   });
+  const soldIdsSet = useMemo(() => new Set(soldAccountIds), [soldAccountIds]);
 
   // Live Real-Time Stock Refresh State & Controls
   const [isStockRefreshing, setIsStockRefreshing] = useState(false);
@@ -559,7 +565,7 @@ function App() {
     let smurf = 0;
     for (let i = 0; i < accounts.length; i++) {
       const a = accounts[i];
-      if (a.isSold) continue;
+      if (a.isSold || soldIdsSet.has(a.id)) continue;
       
       const fullText = [
         a.title,
@@ -617,14 +623,14 @@ function App() {
       }
     }
     return { all, progressive, rankReady, rareSkins, smurf };
-  }, [accounts]);
+  }, [accounts, soldIdsSet]);
 
   // Filtered & Sorted accounts for Storefront
   const filteredAccounts = useMemo(() => {
     const seenCnKeys = new Set();
     let result = accounts.filter((item) => {
       // Hide sold accounts in storefront
-      if (item.isSold) return false;
+      if (item.isSold || soldIdsSet.has(item.id)) return false;
 
       // Identify whether this item is a Smurf or Crate / Workshop item
       const isSmurfItem = item.category === 'smurf' || item.isSmurf || item.category === 'chicken';
@@ -934,7 +940,7 @@ function App() {
       }
       return a.id === b.id ? 0 : (b.id > a.id ? 1 : -1);
     });
-  }, [accounts, activeCategory, packageSubFilter, activeRegion, selectedTags, searchQuery, sortBy, currency, selectedFilterItems, selectedWeaponIds, weaponMatchMode, priceRange]);
+  }, [accounts, soldIdsSet, activeCategory, packageSubFilter, activeRegion, selectedTags, searchQuery, sortBy, currency, selectedFilterItems, selectedWeaponIds, weaponMatchMode, priceRange]);
 
   // Storefront Pagination Calculations
   const totalPages = Math.max(1, Math.ceil(filteredAccounts.length / pageSize));
@@ -1036,7 +1042,9 @@ function App() {
       })
     );
     setSoldAccountIds((prev) => (prev.includes(accountId) ? prev : [...prev, accountId]));
-    if (targetAcc && targetAcc.region !== 'cn') {
+    if (String(accountId).startsWith('CN-') || (targetAcc && targetAcc.region === 'cn')) {
+      dbService.markChinaAccountSold(accountId);
+    } else if (targetAcc) {
       dbService.saveAccount(targetAcc);
     }
   }, []);
@@ -1234,7 +1242,7 @@ function App() {
         onRefreshStock={() => refreshChinaStock(false, true)}
         isStockRefreshing={isStockRefreshing}
         lastStockUpdated={lastStockUpdated}
-        totalAccountsCount={accounts.filter((a) => !a.isSold && (activeRegion === 'all' || a.region === activeRegion)).length}
+        totalAccountsCount={accounts.filter((a) => !a.isSold && !soldIdsSet.has(a.id) && (activeRegion === 'all' || a.region === activeRegion)).length}
         onOpenItemFilter={() => setIsItemFilterOpen(true)}
         selectedItemIds={selectedItemIds}
         onRemoveSelectedItem={(id) => setSelectedItemIds((prev) => prev.filter((i) => i !== id))}
