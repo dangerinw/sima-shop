@@ -1,0 +1,31 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = "npm install --prefix new-react-app && npm run build --prefix new-react-app"
+  publish = "new-react-app/build"
+  functions = "netlify/functions"
+  environment = { NODE_VERSION = "20", CI = "true" }
+
+[functions]
+  node_bundler = "esbuild"
+  included_files = ["api/**"]
+
+[[headers]]
+  for = "/static/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
+
+[[headers]]
+  for = "/data/*"
+  [headers.values]
+    Cache-Control = "public, max-age=1800, s-maxage=3600, stale-while-revalidate=86400"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

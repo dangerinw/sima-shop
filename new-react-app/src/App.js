@@ -296,24 +296,32 @@ function App() {
     soldAccountIds
   ]);
 
-  // Ref to track if 63MB static stock has already been loaded (to prevent massive redundant downloads)
+  // Ref to track if static stock has already been loaded + throttle background live arrivals
   const hasLoadedStaticStockRef = useRef(false);
+  const lastLiveFetchRef = useRef(0);
 
-  // Unified China Stock Sync & Auto-Refresh Function (Optimized for bandwidth preservation)
+  // Unified China Stock Sync & Auto-Refresh Function (Bandwidth-optimized: CDN-first + smart caching)
   const refreshChinaStock = useCallback(async (isSilent = true, loadStatic = false) => {
     if (!isSilent) setIsStockRefreshing(true);
     try {
-      // 1. Fetch static stock from china_stock.json (bypass browser cache if loadStatic is explicitly requested)
+      const isExplicitRefresh = !isSilent && loadStatic;
+      lastLiveFetchRef.current = Date.now();
+
+      // 1. Fetch static stock via GitHub Fastly CDN first (0 bytes host bandwidth!), fallback to /data/china_stock.json
       let staticPromise = Promise.resolve(null);
       if (loadStatic || !hasLoadedStaticStockRef.current) {
-        const cacheBust = loadStatic ? `?v=${Date.now()}` : '';
-        staticPromise = fetch(`/data/china_stock.json${cacheBust}`, {
-          cache: loadStatic ? 'reload' : 'default'
-        })
-          .then((res) => {
-            if (res.ok) {
+        const cacheBust = isExplicitRefresh ? `?v=${Date.now()}` : '';
+        const fetchOpts = isExplicitRefresh ? { cache: 'reload' } : { cache: 'default' };
+        const cdnUrl = `https://raw.githubusercontent.com/dangerinw/sima-shop/main/new-react-app/public/data/china_stock.json${cacheBust}`;
+        const localUrl = `/data/china_stock.json${cacheBust}`;
+
+        staticPromise = fetch(cdnUrl, fetchOpts)
+          .then((res) => (res.ok ? res.json() : Promise.reject(new Error('CDN failed'))))
+          .catch(() => fetch(localUrl, fetchOpts).then((r) => (r.ok ? r.json() : null)))
+          .then((data) => {
+            if (Array.isArray(data) && data.length > 0) {
               hasLoadedStaticStockRef.current = true;
-              return res.json();
+              return data;
             }
             return null;
           })
@@ -398,19 +406,19 @@ function App() {
     }
   }, [calculateCnPricing, storeSettings.chinaCnyRateThb, storeSettings.chinaMarkupTier1Percent, storeSettings.chinaMarkupTier2Percent]);
 
-  // Auto-refresh lifecycle: Initial fetch (with static stock) + Interval (live arrivals only every 120s)
+  // Auto-refresh lifecycle: Initial fetch (with static stock) + Interval (live arrivals every 10 mins)
   useEffect(() => {
     // 1. Initial Load: Load static stock once + live arrivals
     refreshChinaStock(true, true);
 
-    // 2. Continuous Background Interval: Check ONLY lightweight live arrivals every 2 minutes
+    // 2. Continuous Background Interval: Check ONLY lightweight live arrivals every 10 minutes
     const timer = setInterval(() => {
       refreshChinaStock(true, false);
-    }, 120 * 1000);
+    }, 600 * 1000);
 
-    // 3. Auto-refresh when customer switches back to this browser tab (live arrivals only)
+    // 3. Auto-refresh on tab return ONLY if >= 5 minutes have elapsed since last check
     const handleVisibilityChange = () => {
-      if (document.visibilityState === 'visible') {
+      if (document.visibilityState === 'visible' && (Date.now() - lastLiveFetchRef.current >= 300 * 1000)) {
         refreshChinaStock(true, false);
       }
     };

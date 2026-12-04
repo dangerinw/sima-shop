@@ -1,5 +1,7 @@
 # Ignore local scripts, documentation and utility files from Vercel builds
 scripts/
+netlify/
+netlify.toml
 *.bat
 *.sql
 *.md
