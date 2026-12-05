@@ -1,4 +1,41 @@
-// Utilities for syncing & importing Facebook reviews without Meta Graph API
+// Utilities for syncing & importing Facebook reviews
+
+/**
+ * Extract Facebook Graph API object/post ID from any standard Facebook URL or raw ID.
+ */
+export function extractFacebookObjectId(input = '') {
+  const raw = String(input || '').trim();
+  if (!raw) return '122106639411543579';
+
+  if (/^\d+(?:_\d+)?$/.test(raw)) return raw;
+
+  try {
+    const u = new URL(raw.startsWith('http') ? raw : `https://${raw}`);
+    const fbid = u.searchParams.get('fbid');
+    if (fbid && /^\d+$/.test(fbid)) return fbid;
+
+    const storyFbid = u.searchParams.get('story_fbid');
+    const pageId = u.searchParams.get('id');
+    if (storyFbid && pageId) return `${pageId}_${storyFbid}`;
+    if (storyFbid) return storyFbid;
+
+    const path = u.pathname;
+    const mPosts = path.match(/\/posts\/([^/?#]+)/i);
+    if (mPosts && mPosts[1]) {
+      const mPage = path.match(/^\/(\d+)\//);
+      return mPage ? `${mPage[1]}_${mPosts[1]}` : mPosts[1];
+    }
+
+    const mPhoto = path.match(/\/photos\/(?:[^/]+\/)?(\d+)/i);
+    if (mPhoto && mPhoto[1]) return mPhoto[1];
+
+    const mVideo = path.match(/\/(?:videos|reel)\/(\d+)/i);
+    if (mVideo && mVideo[1]) return mVideo[1];
+  } catch (_) {}
+
+  const fallbackMatch = raw.match(/fbid=(\d+)/i) || raw.match(/(\d{10,})/);
+  return fallbackMatch ? fallbackMatch[1] : '122106639411543579';
+}
 
 export function makeInitials(name = '') {
   const cleaned = String(name || '').trim();

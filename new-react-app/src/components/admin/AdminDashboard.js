@@ -6,7 +6,11 @@ import Pagination from '../Pagination';
 import { getSourceUrl } from '../AccountModal';
 import { dbService } from '../../services/dbService';
 import { defaultStoreSettings } from '../../data/defaultSettings';
-import { buildFacebookBookmarkletCode, parsePastedFacebookReviews } from '../../utils/reviewParser';
+import {
+  buildFacebookBookmarkletCode,
+  parsePastedFacebookReviews,
+  extractFacebookObjectId
+} from '../../utils/reviewParser';
 
 export default function AdminDashboard({
   accounts,
@@ -61,11 +65,62 @@ export default function AdminDashboard({
   const [pasteReviewText, setPasteReviewText] = useState('');
   const [pasteFeedback, setPasteFeedback] = useState('');
   const [bookmarkletCopied, setBookmarkletCopied] = useState(false);
+  const [syncingFbNow, setSyncingFbNow] = useState(false);
+  const [fbSyncStatus, setFbSyncStatus] = useState(null);
   const bookmarkletLinkRef = useRef(null);
   const bookmarkletCode = useMemo(
     () => buildFacebookBookmarkletCode(typeof window !== 'undefined' ? window.location.origin : 'https://pubgsiam.shop'),
     []
   );
+
+  const handleSaveAndSyncFbPostUrl = async () => {
+    const cleanUrl = (settingsForm.fbReviewsPostUrl || '').trim() || defaultStoreSettings.fbReviewsPostUrl;
+    const updatedSettings = { ...settingsForm, fbReviewsPostUrl: cleanUrl };
+    setSettingsForm(updatedSettings);
+    if (onUpdateStoreSettings) {
+      onUpdateStoreSettings(updatedSettings);
+    }
+
+    setSyncingFbNow(true);
+    setFbSyncStatus(null);
+    try {
+      const res = await fetch(`/api/fb-reviews?postUrl=${encodeURIComponent(cleanUrl)}&sync=1&_t=${Date.now()}`);
+      const data = await res.json();
+      if (data?.isLive && Array.isArray(data.reviews)) {
+        const syncedSettings = {
+          ...updatedSettings,
+          customReviews: data.reviews,
+          reviewsCommentsCount: data.commentsCount || data.reviews.length,
+          reviewsReactionsCount: typeof data.reactionsCount === 'number' ? data.reactionsCount : updatedSettings.reviewsReactionsCount
+        };
+        setSettingsForm(syncedSettings);
+        if (onUpdateStoreSettings) {
+          onUpdateStoreSettings(syncedSettings);
+        }
+        setFbSyncStatus({
+          ok: true,
+          message: `✅ ซิงก์จากโพสต์สำเร็จ! (Object ID: ${data.objectId}) ดึงได้ ${data.reviews.length} รีวิว (ใหม่ +${data.newAdded || 0} รายการ)`
+        });
+      } else if (data?.reason === 'MISSING_FB_PAGE_ACCESS_TOKEN') {
+        setFbSyncStatus({
+          ok: false,
+          message: `💾 บันทึกลิงก์ (Object ID: ${data.objectId}) ลง Cloud แล้ว — เหลือใส่ FB_PAGE_ACCESS_TOKEN ใน Netlify Env แล้ว Redeploy 1 ครั้ง ระบบจะดึงจากลิงก์นี้ Auto ทุกชั่วโมงครับ`
+        });
+      } else {
+        setFbSyncStatus({
+          ok: false,
+          message: `⚠️ บันทึกลิงก์แล้ว แต่ Meta API ตอบกลับ: ${data?.reason || 'Token ไม่ถูกต้องหรือหมดอายุ'}`
+        });
+      }
+    } catch (err) {
+      setFbSyncStatus({
+        ok: false,
+        message: `⚠️ เชื่อมต่อ /api/fb-reviews ไม่สำเร็จ: ${err.message}`
+      });
+    } finally {
+      setSyncingFbNow(false);
+    }
+  };
 
   useEffect(() => {
     if (activeTab === 'reviews' && bookmarkletLinkRef.current) {
@@ -1979,6 +2034,54 @@ export default function AdminDashboard({
               >
                 <span>{isAddingReview ? '✕ ปิดฟอร์ม' : '+ เพิ่มรีวิวใหม่'}</span>
               </button>
+            </div>
+
+            {/* Auto-Load Facebook Post URL Config (24/7 Cloud Sync) ⭐ */}
+            <div className="bg-[#111723] p-5 rounded-2xl border-2 border-indigo-500/40 shadow space-y-3">
+              <div className="flex items-center justify-between gap-2 flex-wrap">
+                <div>
+                  <h4 className="text-sm font-black text-indigo-300 flex items-center gap-2">
+                    <span>🔗</span>
+                    <span>ลิงก์โพสต์รีวิว Facebook (Auto-Load อัตโนมัติทุกชั่วโมง 24 ชม.)</span>
+                  </h4>
+                  <p className="text-xs text-slate-400 mt-0.5">
+                    วางลิงก์โพสต์ Facebook ของร้านที่ต้องการให้ระบบดึงคอมเมนต์ลูกค้ามาโชว์หน้าร้านอัตโนมัติ (เปลี่ยนลิงก์ได้ตลอด)
+                  </p>
+                </div>
+                <span className="text-[11px] font-mono bg-indigo-950/60 text-indigo-300 border border-indigo-500/30 px-2.5 py-1 rounded-lg">
+                  Object ID: {extractFacebookObjectId(settingsForm.fbReviewsPostUrl || defaultStoreSettings.fbReviewsPostUrl)}
+                </span>
+              </div>
+
+              <div className="flex flex-col sm:flex-row gap-2.5">
+                <input
+                  type="url"
+                  value={settingsForm.fbReviewsPostUrl ?? defaultStoreSettings.fbReviewsPostUrl}
+                  onChange={(e) => setSettingsForm({ ...settingsForm, fbReviewsPostUrl: e.target.value })}
+                  placeholder="https://www.facebook.com/photo?fbid=... หรือลิงก์โพสต์เพจ"
+                  className="flex-1 bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2.5 text-xs sm:text-sm text-white font-mono focus:outline-none focus:border-indigo-400"
+                />
+                <button
+                  type="button"
+                  disabled={syncingFbNow}
+                  onClick={handleSaveAndSyncFbPostUrl}
+                  className="px-4 py-2.5 rounded-xl bg-gradient-to-r from-indigo-500 to-blue-600 hover:from-indigo-400 hover:to-blue-500 disabled:opacity-50 text-white font-black text-xs sm:text-sm shadow-lg cursor-pointer shrink-0"
+                >
+                  {syncingFbNow ? '🔄 กำลังซิงก์จากโพสต์...' : '💾 บันทึกลิงก์ & ซิงก์จากโพสต์ทันที'}
+                </button>
+              </div>
+
+              {fbSyncStatus && (
+                <div
+                  className={`p-3 rounded-xl text-xs border ${
+                    fbSyncStatus.ok
+                      ? 'bg-emerald-950/50 border-emerald-500/40 text-emerald-300'
+                      : 'bg-amber-950/40 border-amber-500/40 text-amber-300'
+                  }`}
+                >
+                  {fbSyncStatus.message}
+                </div>
+              )}
             </div>
 
             {/* No-Facebook-API Review Sync Hub: 1-Click Chrome Bookmarklet & Paste Import ⭐ */}

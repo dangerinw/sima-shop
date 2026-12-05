@@ -203,20 +203,28 @@ function App() {
   const handleRefreshCloudReviews = useCallback(async () => {
     try {
       const cloudSettings = await dbService.getSettings();
-      if (cloudSettings && Array.isArray(cloudSettings.customReviews) && cloudSettings.customReviews.length > 0) {
+      if (cloudSettings) {
         setStoreSettings((prev) => {
           const next = {
             ...prev,
-            customReviews: cloudSettings.customReviews,
-            reviewsCommentsCount: cloudSettings.reviewsCommentsCount || cloudSettings.customReviews.length,
+            fbReviewsPostUrl: cloudSettings.fbReviewsPostUrl || prev.fbReviewsPostUrl,
+            customReviews:
+              Array.isArray(cloudSettings.customReviews) && cloudSettings.customReviews.length > 0
+                ? cloudSettings.customReviews
+                : prev.customReviews,
+            reviewsCommentsCount:
+              cloudSettings.reviewsCommentsCount ||
+              (Array.isArray(cloudSettings.customReviews) ? cloudSettings.customReviews.length : prev.reviewsCommentsCount),
             reviewsReactionsCount: cloudSettings.reviewsReactionsCount ?? prev.reviewsReactionsCount
           };
           saveStoredSettings(next);
           return next;
         });
-        try {
-          localStorage.setItem('sima_custom_reviews', JSON.stringify(cloudSettings.customReviews));
-        } catch (_) {}
+        if (Array.isArray(cloudSettings.customReviews) && cloudSettings.customReviews.length > 0) {
+          try {
+            localStorage.setItem('sima_custom_reviews', JSON.stringify(cloudSettings.customReviews));
+          } catch (_) {}
+        }
       }
     } catch (err) {
       console.warn('Cloud reviews refresh skipped:', err);

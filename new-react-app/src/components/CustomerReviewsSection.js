@@ -70,8 +70,9 @@ export default function CustomerReviewsSection({
   storeSettings = {},
   onRefreshReviews
 }) {
-  const fbPostUrl = 'https://www.facebook.com/photo?fbid=122106639411543579&set=a.122106640989543579';
-  const fbEmbedUrl = 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fphoto.php%3Ffbid%3D122106639411543579&show_text=true&width=500';
+  const defaultPostUrl = 'https://www.facebook.com/photo?fbid=122106639411543579&set=a.122106640989543579';
+  const fbPostUrl = (storeSettings?.fbReviewsPostUrl || '').trim() || defaultPostUrl;
+  const fbEmbedUrl = `https://www.facebook.com/plugins/post.php?href=${encodeURIComponent(fbPostUrl)}&show_text=true&width=500`;
 
   // Toggle between Cards view (default) and Original Facebook Post Embed
   const [activeView, setActiveView] = useState('cards'); // 'cards' | 'embed'
@@ -89,34 +90,51 @@ export default function CustomerReviewsSection({
     return DEFAULT_VERIFIED_REVIEWS;
   });
 
-  // Keep reviews synced directly with Firestore / storeSettings without being overwritten by stale FB fallback
+  // Keep reviews synced directly with Firestore / storeSettings without being overwritten by stale fallback
   useEffect(() => {
     if (storeSettings?.customReviews && Array.isArray(storeSettings.customReviews) && storeSettings.customReviews.length > 0) {
       setReviews(storeSettings.customReviews);
     }
   }, [storeSettings?.customReviews]);
 
+  const [liveStats, setLiveStats] = useState(null);
   const [isRefreshing, setIsRefreshing] = useState(false);
   const [iframeLoaded, setIframeLoaded] = useState(false);
 
   const stats = {
-    commentsCount: Math.max(reviews.length, Number(storeSettings?.reviewsCommentsCount || reviews.length || 5)),
-    reactionsCount: Number(storeSettings?.reviewsReactionsCount || 3),
+    commentsCount: liveStats?.commentsCount || Math.max(reviews.length, Number(storeSettings?.reviewsCommentsCount || reviews.length || 5)),
+    reactionsCount: liveStats?.reactionsCount ?? Number(storeSettings?.reviewsReactionsCount ?? 3),
     rating: '5.0'
   };
 
-  // Refresh reviews directly from Firestore cloud settings (no Facebook API required)
+  // Refresh from Firestore first, then auto-load live Graph API comments if FB_PAGE_ACCESS_TOKEN is active
   const fetchLatestReviews = async () => {
     setIsRefreshing(true);
     try {
       if (onRefreshReviews) {
         await onRefreshReviews();
       }
+      const res = await fetch(`/api/fb-reviews?postUrl=${encodeURIComponent(fbPostUrl)}&_t=${Date.now()}`);
+      if (res.ok) {
+        const data = await res.json();
+        if (data?.success && data?.isLive && Array.isArray(data.reviews) && data.reviews.length > 0) {
+          setReviews(data.reviews);
+          setLiveStats({
+            commentsCount: data.commentsCount || data.reviews.length,
+            reactionsCount: typeof data.reactionsCount === 'number' ? data.reactionsCount : 3
+          });
+        }
+      }
     } catch (_) {
     } finally {
       setIsRefreshing(false);
     }
   };
+
+  useEffect(() => {
+    fetchLatestReviews();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [fbPostUrl]);
 
   return (
     <section id="reviews" className="py-14 sm:py-20 bg-gradient-to-b from-slate-950 via-[#0d1424] to-slate-950 border-t border-b border-slate-800/80 relative overflow-hidden">

@@ -35,6 +35,7 @@ export const defaultStoreSettings = {
   baseDeliveredCount: 0,
 
   // Facebook Customer Reviews
+  fbReviewsPostUrl: 'https://www.facebook.com/photo?fbid=122106639411543579&set=a.122106640989543579',
   customReviews: [
     {
       id: 'real_fb_1',
