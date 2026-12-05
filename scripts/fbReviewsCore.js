@@ -265,27 +265,60 @@ function normalizeKey(rev) {
   return `${n}::${c}`;
 }
 
-function mergeLiveAndExistingReviews(liveReviews = [], existingReviews = []) {
-  const existingByFbId = new Map();
-  const existingByText = new Map();
+function normalizeCommentOnly(comment) {
+  return String(comment || '').toLowerCase().replace(/\s+/g, ' ').trim();
+}
 
-  existingReviews.forEach((r) => {
-    if (r?.fbCommentId) existingByFbId.set(r.fbCommentId, r);
-    existingByText.set(normalizeKey(r), r);
+function mergeLiveAndExistingReviews(liveReviews = [], existingReviews = []) {
+  const usedExistingIndices = new Set();
+  const existingByFbId = new Map();
+  const existingByFullKey = new Map();
+  const existingIndicesByComment = new Map();
+
+  existingReviews.forEach((r, idx) => {
+    if (r?.fbCommentId) existingByFbId.set(r.fbCommentId, idx);
+    existingByFullKey.set(normalizeKey(r), idx);
+    const ck = normalizeCommentOnly(r?.comment);
+    if (ck) {
+      if (!existingIndicesByComment.has(ck)) existingIndicesByComment.set(ck, []);
+      existingIndicesByComment.get(ck).push(idx);
+    }
   });
 
   const merged = [];
-  const seenKeys = new Set();
   let newAdded = 0;
 
-  // 1. Keep fresh live comments first, preserving any custom badges/flags set in Admin
+  // 1. Keep fresh live comments first, matching existing named reviews 1-to-1 so real names/badges are preserved
   liveReviews.forEach((live) => {
-    const textKey = normalizeKey(live);
-    const match = (live.fbCommentId && existingByFbId.get(live.fbCommentId)) || existingByText.get(textKey);
-    if (match) {
+    let matchedIdx;
+    if (live.fbCommentId && existingByFbId.has(live.fbCommentId)) {
+      const idx = existingByFbId.get(live.fbCommentId);
+      if (!usedExistingIndices.has(idx)) matchedIdx = idx;
+    }
+    if (matchedIdx === undefined) {
+      const fk = normalizeKey(live);
+      if (existingByFullKey.has(fk)) {
+        const idx = existingByFullKey.get(fk);
+        if (!usedExistingIndices.has(idx)) matchedIdx = idx;
+      }
+    }
+    // When Meta privacy omits `from.name` (`ลูกค้า Facebook`), match an existing named review with the same comment 1-to-1
+    if (matchedIdx === undefined && live.name === 'ลูกค้า Facebook') {
+      const ck = normalizeCommentOnly(live.comment);
+      const candidates = existingIndicesByComment.get(ck) || [];
+      matchedIdx = candidates.find((idx) => !usedExistingIndices.has(idx));
+    }
+
+    if (matchedIdx !== undefined) {
+      usedExistingIndices.add(matchedIdx);
+      const match = existingReviews[matchedIdx];
+      const keepExistingName = live.name === 'ลูกค้า Facebook' && match.name && match.name !== 'ลูกค้า Facebook';
       merged.push({
         ...live,
         id: match.id || live.id,
+        fbCommentId: live.fbCommentId || match.fbCommentId || '',
+        name: keepExistingName ? match.name : live.name,
+        initials: keepExistingName ? (match.initials || live.initials) : live.initials,
         hasAuthorHeart: Boolean(match.hasAuthorHeart),
         isVerifiedBadge: Boolean(match.isVerifiedBadge),
         typeBadge: match.typeBadge || live.typeBadge,
@@ -295,14 +328,11 @@ function mergeLiveAndExistingReviews(liveReviews = [], existingReviews = []) {
       newAdded++;
       merged.push(live);
     }
-    seenKeys.add(textKey);
   });
 
-  // 2. Preserve manually added / older existing reviews that weren't in the live slice
-  existingReviews.forEach((old) => {
-    const k = normalizeKey(old);
-    if (!seenKeys.has(k)) {
-      seenKeys.add(k);
+  // 2. Preserve any manually added / older existing reviews that weren't matched above
+  existingReviews.forEach((old, idx) => {
+    if (!usedExistingIndices.has(idx)) {
       merged.push(old);
     }
   });
