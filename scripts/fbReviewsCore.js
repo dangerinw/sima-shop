@@ -163,23 +163,51 @@ async function patchReviewsToFirestore({
   return true;
 }
 
+async function resolvePagePostIdForMedia(objectId, accessToken) {
+  try {
+    const res = await fetch(
+      `https://graph.facebook.com/v21.0/me/published_posts?fields=id,attachments{target}&limit=30&access_token=${encodeURIComponent(accessToken)}`,
+      { signal: AbortSignal.timeout(10000) }
+    );
+    if (!res.ok) return null;
+    const json = await res.json();
+    const posts = Array.isArray(json?.data) ? json.data : [];
+    const match = posts.find((p) =>
+      (p?.attachments?.data || []).some((att) => String(att?.target?.id || '') === String(objectId))
+    );
+    return match?.id || null;
+  } catch (_) {
+    return null;
+  }
+}
+
 async function fetchFacebookCommentsLive({ objectId, accessToken }) {
-  const commentsUrl =
-    `https://graph.facebook.com/v21.0/${encodeURIComponent(objectId)}/comments` +
+  let targetId = objectId;
+  const buildCommentsUrl = (id) =>
+    `https://graph.facebook.com/v21.0/${encodeURIComponent(id)}/comments` +
     `?fields=id,from,message,created_time,like_count&filter=toplevel&order=reverse_chronological&limit=50&summary=true` +
     `&access_token=${encodeURIComponent(accessToken)}`;
 
+  let commentsRes = await fetch(buildCommentsUrl(targetId), { signal: AbortSignal.timeout(10000) });
+  let commentsJson = await commentsRes.json().catch(() => ({}));
+
+  // If objectId is a photo/video node returning #200/#100, resolve its parent Page Post ID via me/published_posts
+  if ((!commentsRes.ok || commentsJson?.error) && !String(targetId).includes('_')) {
+    const parentPostId = await resolvePagePostIdForMedia(targetId, accessToken);
+    if (parentPostId) {
+      targetId = parentPostId;
+      commentsRes = await fetch(buildCommentsUrl(targetId), { signal: AbortSignal.timeout(10000) });
+      commentsJson = await commentsRes.json().catch(() => ({}));
+    }
+  }
+
   const summaryUrl =
-    `https://graph.facebook.com/v21.0/${encodeURIComponent(objectId)}` +
+    `https://graph.facebook.com/v21.0/${encodeURIComponent(targetId)}` +
     `?fields=reactions.summary(total_count),comments.summary(total_count)` +
     `&access_token=${encodeURIComponent(accessToken)}`;
 
-  const [commentsRes, summaryRes] = await Promise.all([
-    fetch(commentsUrl, { signal: AbortSignal.timeout(10000) }),
-    fetch(summaryUrl, { signal: AbortSignal.timeout(10000) }).catch(() => null)
-  ]);
+  const summaryRes = await fetch(summaryUrl, { signal: AbortSignal.timeout(10000) }).catch(() => null);
 
-  const commentsJson = await commentsRes.json().catch(() => ({}));
   if (!commentsRes.ok || commentsJson?.error) {
     return {
       ok: false,
