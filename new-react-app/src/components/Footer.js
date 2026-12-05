@@ -75,14 +75,14 @@ export default function Footer({ t, storeSettings = {}, onOpenRules, onOpenWarra
             {/* TeamSpeak Community Badge */}
             <a 
               href="#community"
-              className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900 border border-blue-500/30 hover:border-blue-400/60 shadow-md transition-all group"
+              className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-900 border border-purple-500/35 hover:border-fuchsia-400/60 shadow-md transition-all group"
               title="TeamSpeak หาเพื่อนเล่น: THPUBG-TS"
             >
-              <div className="w-6 h-6 rounded-lg bg-blue-500/20 border border-blue-500/40 text-blue-300 flex items-center justify-center font-black text-xs shrink-0 group-hover:scale-105 transition-transform">
+              <div className="w-6 h-6 rounded-lg bg-purple-500/20 border border-purple-500/40 text-purple-300 flex items-center justify-center font-black text-xs shrink-0 group-hover:scale-105 transition-transform">
                 🎧
               </div>
               <div className="text-left leading-tight">
-                <span className="text-[10px] text-blue-400 block font-bold group-hover:text-blue-300 transition-colors">TeamSpeak 3</span>
+                <span className="text-[10px] text-purple-300 block font-bold group-hover:text-fuchsia-300 transition-colors">TeamSpeak 3</span>
                 <span className="text-[9px] text-slate-400 font-mono">THPUBG-TS</span>
               </div>
             </a>
