@@ -105,16 +105,16 @@ export default function Navbar({
             <div className="shrink-0">
               <div className="text-sm sm:text-base xl:text-lg font-black tracking-wider text-white flex items-center gap-1.5 whitespace-nowrap">
                 PUBG<span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-fuchsia-400 to-amber-400"> SIAM</span>
-                <span className="hidden 2xl:inline-block text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-gradient-to-r from-purple-500/20 to-amber-500/20 text-amber-300 border border-purple-500/30 shadow-sm">PUBG PC</span>
+                <span className="hidden min-[1760px]:inline-block text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-gradient-to-r from-purple-500/20 to-amber-500/20 text-amber-300 border border-purple-500/30 shadow-sm">PUBG PC</span>
               </div>
-              <p className="hidden 2xl:block text-[10px] text-purple-300/80 -mt-0.5 font-semibold tracking-wide whitespace-nowrap">
+              <p className="hidden min-[1760px]:block text-[10px] text-purple-300/80 -mt-0.5 font-semibold tracking-wide whitespace-nowrap">
                 {t.brandSub}
               </p>
             </div>
           </a>
 
-          {/* DESKTOP NAV LINKS (xl and up) - Balanced & Guaranteed No Overlap at 1280px+ */}
-          <nav className="hidden xl:flex flex-1 min-w-0 items-center justify-center gap-1 xl:gap-1.5 2xl:gap-3 text-[11px] xl:text-[11.5px] 2xl:text-[13px] font-semibold overflow-hidden">
+          {/* DESKTOP NAV LINKS (xl and up) - Guaranteed zero clipping across 1280px, 1440px, 1536px, 1920px */}
+          <nav className="hidden xl:flex flex-1 min-w-0 items-center justify-center gap-1.5 2xl:gap-2 min-[1760px]:gap-3 text-[11.5px] 2xl:text-[12.5px] min-[1760px]:text-[13px] font-semibold">
             <a href="#hero" className="text-amber-400 hover:text-amber-300 transition-colors whitespace-nowrap px-0.5 2xl:px-1 py-1 shrink-0">
               {t.navHome}
             </a>
@@ -180,7 +180,7 @@ export default function Navbar({
               title="ติดต่อสั่งซื้อผ่าน Facebook: SunsnappZ"
             >
               <span>📘</span>
-              <span className="hidden 2xl:inline">Facebook</span>
+              <span className="hidden min-[1760px]:inline">Facebook</span>
             </a>
 
             {/* DISCORD CONTACT BUTTON */}
@@ -192,7 +192,7 @@ export default function Navbar({
               title="ติดต่อสั่งซื้อผ่าน Discord: AWESOMEZ SHOP"
             >
               <span>💜</span>
-              <span className="hidden 2xl:inline">Discord</span>
+              <span className="hidden min-[1760px]:inline">Discord</span>
             </a>
 
             {/* LANGUAGE DROPDOWN (TH / EN) */}
