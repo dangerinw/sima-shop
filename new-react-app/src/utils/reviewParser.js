@@ -39,7 +39,7 @@ export function extractFacebookObjectId(input = '') {
 
 export function makeInitials(name = '') {
   const cleaned = String(name || '').trim();
-  if (!cleaned) return 'FB';
+  if (!cleaned || cleaned === 'ลูกค้า Facebook') return 'FB';
   const parts = cleaned.split(/\s+/).filter(Boolean);
   if (parts.length > 1) {
     const first = Array.from(parts[0])[0] || '';
@@ -52,10 +52,15 @@ export function makeInitials(name = '') {
 export function normalizeReviewItem(raw = {}, idx = 0) {
   const name = String(raw.name || '').trim() || 'ลูกค้า Facebook';
   const comment = String(raw.comment || '').trim();
+  const initials =
+    name === 'ลูกค้า Facebook'
+      ? 'FB'
+      : raw.initials || makeInitials(name);
   return {
     id: raw.id || `fb_sync_${Date.now()}_${idx}`,
+    fbCommentId: raw.fbCommentId || '',
     name,
-    initials: raw.initials || makeInitials(name),
+    initials,
     comment,
     rating: Number(raw.rating || 5),
     date: String(raw.date || 'ล่าสุด').trim() || 'ล่าสุด',
@@ -67,24 +72,105 @@ export function normalizeReviewItem(raw = {}, idx = 0) {
   };
 }
 
+function normalizeCommentText(comment = '') {
+  return String(comment || '').toLowerCase().replace(/\s+/g, ' ').trim();
+}
+
 export function reviewDedupKey(rev) {
   const n = String(rev?.name || '').toLowerCase().replace(/\s+/g, ' ').trim();
-  const c = String(rev?.comment || '').toLowerCase().replace(/\s+/g, ' ').trim();
+  const c = normalizeCommentText(rev?.comment);
   return `${n}::${c}`;
 }
 
 export function mergeUniqueReviews(incoming = [], existing = []) {
-  const seen = new Set();
+  const existingNorm = (existing || [])
+    .filter((item) => item && item.comment)
+    .map((item, idx) => normalizeReviewItem(item, idx));
+
+  const anonSlotsByComment = new Map();
+  const existingByFbId = new Map();
+
+  existingNorm.forEach((item, idx) => {
+    if (item.fbCommentId) {
+      existingByFbId.set(item.fbCommentId, idx);
+    }
+    if (item.name === 'ลูกค้า Facebook') {
+      const cKey = normalizeCommentText(item.comment);
+      if (!anonSlotsByComment.has(cKey)) anonSlotsByComment.set(cKey, []);
+      anonSlotsByComment.get(cKey).push(idx);
+    }
+  });
+
+  const consumedExisting = new Set();
+  const seenKeys = new Set();
   const merged = [];
 
-  for (const item of [...incoming, ...existing]) {
-    if (!item || !item.comment) continue;
-    const norm = normalizeReviewItem(item, merged.length);
-    const key = reviewDedupKey(norm);
-    if (seen.has(key)) continue;
-    seen.add(key);
-    merged.push(norm);
+  const pushIfUnique = (item) => {
+    const dedup = item.fbCommentId
+      ? `fb::${item.fbCommentId}`
+      : reviewDedupKey(item);
+    if (seenKeys.has(dedup)) return;
+    seenKeys.add(dedup);
+    merged.push(item);
+  };
+
+  for (const raw of incoming || []) {
+    if (!raw || !raw.comment) continue;
+    const norm = normalizeReviewItem(raw, merged.length);
+
+    if (norm.fbCommentId && existingByFbId.has(norm.fbCommentId)) {
+      const idx = existingByFbId.get(norm.fbCommentId);
+      const ex = existingNorm[idx];
+      consumedExisting.add(idx);
+      const bestName =
+        norm.name !== 'ลูกค้า Facebook' ? norm.name : ex.name;
+      pushIfUnique({
+        ...ex,
+        ...norm,
+        id: ex.id,
+        name: bestName,
+        initials: makeInitials(bestName),
+        isVerifiedBadge: norm.isVerifiedBadge || ex.isVerifiedBadge,
+        hasAuthorHeart: norm.hasAuthorHeart || ex.hasAuthorHeart
+      });
+      continue;
+    }
+
+    const cKey = normalizeCommentText(norm.comment);
+    const anonQueue = anonSlotsByComment.get(cKey);
+    if (norm.name !== 'ลูกค้า Facebook' && anonQueue && anonQueue.length > 0) {
+      while (anonQueue.length > 0 && consumedExisting.has(anonQueue[0])) {
+        anonQueue.shift();
+      }
+      if (anonQueue.length > 0) {
+        const idx = anonQueue.shift();
+        const ex = existingNorm[idx];
+        consumedExisting.add(idx);
+        pushIfUnique({
+          ...ex,
+          name: norm.name,
+          initials: makeInitials(norm.name),
+          date:
+            norm.date && norm.date !== 'ล่าสุด'
+              ? norm.date
+              : ex.date,
+          isVerifiedBadge: norm.isVerifiedBadge || ex.isVerifiedBadge,
+          hasAuthorHeart: norm.hasAuthorHeart || ex.hasAuthorHeart,
+          typeBadge: norm.typeBadge || ex.typeBadge,
+          highlight: norm.highlight || ex.highlight
+        });
+        continue;
+      }
+    }
+
+    pushIfUnique(norm);
   }
+
+  existingNorm.forEach((ex, idx) => {
+    if (consumedExisting.has(idx)) return;
+    pushIfUnique(ex);
+  });
+
   return merged;
 }
 

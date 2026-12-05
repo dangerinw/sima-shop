@@ -9,7 +9,8 @@ import { defaultStoreSettings } from '../../data/defaultSettings';
 import {
   buildFacebookBookmarkletCode,
   parsePastedFacebookReviews,
-  extractFacebookObjectId
+  extractFacebookObjectId,
+  makeInitials
 } from '../../utils/reviewParser';
 
 export default function AdminDashboard({
@@ -67,6 +68,8 @@ export default function AdminDashboard({
   const [bookmarkletCopied, setBookmarkletCopied] = useState(false);
   const [syncingFbNow, setSyncingFbNow] = useState(false);
   const [fbSyncStatus, setFbSyncStatus] = useState(null);
+  const [editingReviewId, setEditingReviewId] = useState(null);
+  const [editingReviewName, setEditingReviewName] = useState('');
   const bookmarkletLinkRef = useRef(null);
   const bookmarkletCode = useMemo(
     () => buildFacebookBookmarkletCode(typeof window !== 'undefined' ? window.location.origin : 'https://pubgsiam.shop'),
@@ -201,6 +204,31 @@ export default function AdminDashboard({
     try {
       localStorage.setItem('sima_custom_reviews', JSON.stringify(updated));
     } catch (_) {}
+  };
+
+  const handleRenameReview = (id, rawName) => {
+    const cleanName = String(rawName || '').trim();
+    if (!cleanName) return;
+    const currentList = settingsForm.customReviews || defaultStoreSettings.customReviews || [];
+    const updated = currentList.map((r) =>
+      r.id === id
+        ? {
+            ...r,
+            name: cleanName,
+            initials: makeInitials(cleanName)
+          }
+        : r
+    );
+    const newSettings = { ...settingsForm, customReviews: updated };
+    setSettingsForm(newSettings);
+    if (onUpdateStoreSettings) {
+      onUpdateStoreSettings(newSettings);
+    }
+    try {
+      localStorage.setItem('sima_custom_reviews', JSON.stringify(updated));
+    } catch (_) {}
+    setEditingReviewId(null);
+    setEditingReviewName('');
   };
 
   // China Real-time Sync State
@@ -2265,38 +2293,88 @@ export default function AdminDashboard({
                   className="bg-[#111723] p-5 rounded-2xl border border-slate-800 shadow flex flex-col justify-between space-y-3"
                 >
                   <div className="flex items-start justify-between gap-3">
-                    <div className="flex items-center gap-3">
+                    <div className="flex items-center gap-3 min-w-0 flex-1">
                       <div className="w-10 h-10 rounded-full bg-blue-600/30 border border-blue-400 text-blue-300 font-black text-sm flex items-center justify-center shrink-0">
                         {rev.initials || 'FB'}
                       </div>
-                      <div>
-                        <div className="flex items-center gap-1.5 flex-wrap">
-                          <h4 className="font-bold text-white text-sm">{rev.name}</h4>
-                          {rev.isVerifiedBadge && (
-                            <span className="inline-flex items-center text-blue-400" title="บัญชีได้รับการยืนยันตัวตน (Verified Badge)">
-                              <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
-                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
-                              </svg>
-                            </span>
-                          )}
-                          {rev.hasAuthorHeart && (
-                            <span className="text-[10px] bg-pink-500/20 text-pink-400 border border-pink-500/30 px-1.5 py-0.5 rounded font-black">
-                              💖 ผู้เขียน
-                            </span>
-                          )}
-                        </div>
+                      <div className="min-w-0 flex-1">
+                        {editingReviewId === rev.id ? (
+                          <div className="flex items-center gap-1.5 flex-wrap">
+                            <input
+                              type="text"
+                              value={editingReviewName}
+                              onChange={(e) => setEditingReviewName(e.target.value)}
+                              onKeyDown={(e) => {
+                                if (e.key === 'Enter') handleRenameReview(rev.id, editingReviewName);
+                                if (e.key === 'Escape') {
+                                  setEditingReviewId(null);
+                                  setEditingReviewName('');
+                                }
+                              }}
+                              placeholder="ใส่ชื่อลูกค้าจริง..."
+                              autoFocus
+                              className="px-2.5 py-1 rounded-lg bg-slate-900 border border-blue-500/60 text-white text-xs font-bold focus:outline-none focus:ring-1 focus:ring-blue-400 w-44"
+                            />
+                            <button
+                              type="button"
+                              onClick={() => handleRenameReview(rev.id, editingReviewName)}
+                              className="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold transition-colors"
+                            >
+                              บันทึก
+                            </button>
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setEditingReviewId(null);
+                                setEditingReviewName('');
+                              }}
+                              className="px-2 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-bold transition-colors"
+                            >
+                              ยกเลิก
+                            </button>
+                          </div>
+                        ) : (
+                          <div className="flex items-center gap-1.5 flex-wrap">
+                            <h4 className="font-bold text-white text-sm">{rev.name}</h4>
+                            {rev.isVerifiedBadge && (
+                              <span className="inline-flex items-center text-blue-400" title="บัญชีได้รับการยืนยันตัวตน (Verified Badge)">
+                                <svg className="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                                </svg>
+                              </span>
+                            )}
+                            {rev.hasAuthorHeart && (
+                              <span className="text-[10px] bg-pink-500/20 text-pink-400 border border-pink-500/30 px-1.5 py-0.5 rounded font-black">
+                                💖 ผู้เขียน
+                              </span>
+                            )}
+                          </div>
+                        )}
                         <div className="text-[11px] text-slate-400 mt-0.5">{rev.date || 'ล่าสุด'}</div>
                       </div>
                     </div>
 
-                    <button
-                      type="button"
-                      onClick={() => handleDeleteReview(rev.id)}
-                      className="px-2.5 py-1 rounded-lg bg-rose-950/60 hover:bg-rose-900/60 text-rose-300 border border-rose-800/40 text-xs font-bold transition-colors"
-                      title="ลบรีวิวนี้"
-                    >
-                      🗑️ ลบ
-                    </button>
+                    <div className="flex items-center gap-1.5 shrink-0">
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setEditingReviewId(rev.id);
+                          setEditingReviewName(rev.name === 'ลูกค้า Facebook' ? '' : rev.name || '');
+                        }}
+                        className="px-2.5 py-1 rounded-lg bg-blue-950/60 hover:bg-blue-900/60 text-blue-300 border border-blue-800/40 text-xs font-bold transition-colors"
+                        title="แก้ไขชื่อลูกค้า"
+                      >
+                        ✏️ แก้ชื่อ
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => handleDeleteReview(rev.id)}
+                        className="px-2.5 py-1 rounded-lg bg-rose-950/60 hover:bg-rose-900/60 text-rose-300 border border-rose-800/40 text-xs font-bold transition-colors"
+                        title="ลบรีวิวนี้"
+                      >
+                        🗑️ ลบ
+                      </button>
+                    </div>
                   </div>
 
                   <div className="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800/80 text-xs sm:text-sm text-slate-200">

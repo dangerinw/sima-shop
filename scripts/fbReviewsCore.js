@@ -44,7 +44,7 @@ function extractFacebookObjectId(input = '') {
 
 function makeInitials(name = '') {
   const cleaned = String(name || '').trim();
-  if (!cleaned) return 'FB';
+  if (!cleaned || cleaned === 'ลูกค้า Facebook') return 'FB';
   const parts = cleaned.split(/\s+/).filter(Boolean);
   if (parts.length > 1) {
     const a = Array.from(parts[0])[0] || '';
