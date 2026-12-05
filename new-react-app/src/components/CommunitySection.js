@@ -67,11 +67,11 @@ export default function CommunitySection({ lang = 'th', t = {} }) {
             
             {/* LEFT: Official Graphic Banner */}
             <div className="md:col-span-5 flex flex-col items-center justify-center">
-              <div className="w-full bg-white rounded-2xl p-4 shadow-xl border border-slate-700/60 flex items-center justify-center overflow-hidden group hover:scale-[1.02] transition-transform">
+              <div className="w-full bg-[#0d0818] rounded-2xl shadow-2xl border border-purple-500/40 flex items-center justify-center overflow-hidden group hover:scale-[1.02] transition-transform">
                 <img
-                  src="/images/thpubg-ts-banner.png"
-                  alt="TS สำหรับหาเพื่อน THPUBG-TS"
-                  className="w-full h-auto max-h-48 object-contain"
+                  src="/images/thpubg-ts-banner.jpg"
+                  alt="TS สำหรับหาเพื่อนเล่น PUBG IP: THPUBG-TS"
+                  className="w-full h-auto object-cover"
                 />
               </div>
               <span className="text-[11px] text-slate-400 font-semibold mt-3 flex items-center gap-1.5">
