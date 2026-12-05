@@ -1,13 +1,9 @@
 import React from 'react';
 import { translateChinesePubgTitle } from '../services/chinaSync/chinaAccountParser';
+import { formatCurrencyPrice } from '../utils/currency';
 
-export default function AccountCard({ account, currency, lang, t, onSelect }) {
-  const formatPrice = (vnd, thb) => {
-    if (currency === 'THB') {
-      return `฿${thb.toLocaleString()}`;
-    }
-    return `${vnd.toLocaleString()} ₫`;
-  };
+export default function AccountCard({ account, currency, lang, t, onSelect, cnyRateThb = 5.2 }) {
+  const formatPrice = (vnd, thb) => formatCurrencyPrice({ vnd, thb, currency, cnyRateThb });
 
   const displayCode = account.bianhao || account.id?.replace(/^CN-/, '') || account.id;
   const isPackageOrSmurf = account.isSmurf || account.category === 'smurf' || account.isCustomLocal || String(account.id).startsWith('CN-XF53') || String(account.id).startsWith('CN-SMURF');

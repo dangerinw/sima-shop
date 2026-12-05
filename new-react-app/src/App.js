@@ -23,6 +23,7 @@ import { mockOrders } from './data/mockOrders';
 import { translations } from './data/translations';
 import { getStoredSettings, saveStoredSettings } from './data/defaultSettings';
 import { dbService } from './services/dbService';
+import { getNumericPrice } from './utils/currency';
 import { isSkinMatchingAccount } from './utils/pubgSkinMatcher';
 import { WEAPON_MAP, isWeaponMatchingAccount } from './data/pubgWeapons';
 
@@ -887,7 +888,8 @@ function App() {
       }
 
       // 5.5. Price Range Filter ⭐ (Min - Max e.g. 10000 - 50000)
-      const activePrice = currency === 'THB' ? Number(item.priceTHB || 0) : Number(item.priceVND || 0);
+      const cnyRate = Number(storeSettings?.chinaCnyRateThb || 5.2);
+      const activePrice = getNumericPrice({ vnd: item.priceVND, thb: item.priceTHB, currency, cnyRateThb: cnyRate });
       if (priceRange.min !== '' && priceRange.min !== null && !isNaN(Number(priceRange.min))) {
         if (activePrice < Number(priceRange.min)) return false;
       }
@@ -939,16 +941,19 @@ function App() {
     });
 
     // Sorting (fast comparison)
+    const cnyRate = Number(storeSettings?.chinaCnyRateThb || 5.2);
     return result.sort((a, b) => {
       if (sortBy === 'price-asc') {
-        return currency === 'THB' ? a.priceTHB - b.priceTHB : a.priceVND - b.priceVND;
+        return getNumericPrice({ vnd: a.priceVND, thb: a.priceTHB, currency, cnyRateThb: cnyRate })
+          - getNumericPrice({ vnd: b.priceVND, thb: b.priceTHB, currency, cnyRateThb: cnyRate });
       }
       if (sortBy === 'price-desc') {
-        return currency === 'THB' ? b.priceTHB - a.priceTHB : b.priceVND - a.priceVND;
+        return getNumericPrice({ vnd: b.priceVND, thb: b.priceTHB, currency, cnyRateThb: cnyRate })
+          - getNumericPrice({ vnd: a.priceVND, thb: a.priceTHB, currency, cnyRateThb: cnyRate });
       }
       return a.id === b.id ? 0 : (b.id > a.id ? 1 : -1);
     });
-  }, [accounts, soldIdsSet, activeCategory, packageSubFilter, activeRegion, selectedTags, searchQuery, sortBy, currency, selectedFilterItems, selectedWeaponIds, weaponMatchMode, priceRange]);
+  }, [accounts, soldIdsSet, activeCategory, packageSubFilter, activeRegion, selectedTags, searchQuery, sortBy, currency, selectedFilterItems, selectedWeaponIds, weaponMatchMode, priceRange, storeSettings?.chinaCnyRateThb]);
 
   // Storefront Pagination Calculations
   const totalPages = Math.max(1, Math.ceil(filteredAccounts.length / pageSize));
@@ -1292,6 +1297,7 @@ function App() {
                   currency={currency}
                   lang={lang}
                   t={t}
+                  cnyRateThb={storeSettings?.chinaCnyRateThb || 5.2}
                   onSelect={(acc) => setSelectedAccount(acc)}
                 />
               ))}

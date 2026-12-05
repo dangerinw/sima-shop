@@ -1,12 +1,13 @@
 import React from 'react';
+import { formatCurrencyPrice } from '../utils/currency';
 
 export default function HeroBanner({ currency, lang, t, onOpenAccount, hotAccount, deliveredCount = 0, storeSettings = {}, onOpenRules }) {
-  const formatPrice = (vnd, thb) => {
-    if (currency === 'THB') {
-      return `฿${thb.toLocaleString()}`;
-    }
-    return `${vnd.toLocaleString()} ₫`;
-  };
+  const formatPrice = (vnd, thb) => formatCurrencyPrice({
+    vnd,
+    thb,
+    currency,
+    cnyRateThb: storeSettings?.chinaCnyRateThb || 5.2
+  });
 
   const hotTitle = hotAccount ? (lang === 'th' ? hotAccount.title_th : hotAccount.title_en) : '';
   const hotSubtitle = hotAccount ? (lang === 'th' ? hotAccount.subtitle_th : hotAccount.subtitle_en) : '';

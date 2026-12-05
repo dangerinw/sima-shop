@@ -6,8 +6,8 @@ export const translations = {
     navCatalog: 'คลังไอดี',
     navRules: '📜 กฎซื้อขาย',
     navWarranty: 'รับประกัน',
-    navGcoinCodes: '🪙 เติม G-Coin & โค้ด',
-    navCommunity: '🎧 หาตี้เล่น TS',
+    navGcoinCodes: 'เติม G-Coin & โค้ด',
+    navCommunity: 'หาตี้เล่น TS',
     navContractAdmin: 'ใบสัญญากลางแอดมิน',
     navReviews: 'รีวิว',
     navFaq: 'FAQ',
@@ -34,7 +34,7 @@ export const translations = {
     catProgressive: 'ปืนอัปเกรด Progressive',
     catRankReady: 'พร้อมลงแรงค์',
     catRareSkins: 'ของสะสม & สกินแรร์',
-    catSmurf: '🐔 คลังแพ็กเกจจีน & กล่องสุ่ม',
+    catSmurf: 'คลังแพ็กเกจจีน & กล่องสุ่ม',
 
     // Regions
     filterRegionTitle: 'เลือกประเทศไอดี:',
@@ -119,8 +119,8 @@ export const translations = {
     navCatalog: 'Catalog',
     navRules: '📜 Rules',
     navWarranty: 'Warranty',
-    navGcoinCodes: '🪙 G-Coin & Codes',
-    navCommunity: '🎧 Squad TS3',
+    navGcoinCodes: 'G-Coin & Codes',
+    navCommunity: 'Squad TS3',
     navContractAdmin: 'Admin Contract',
     navReviews: 'Reviews',
     navFaq: 'FAQ',
@@ -147,7 +147,7 @@ export const translations = {
     catProgressive: 'Progressive Skins',
     catRankReady: 'Rank Ready',
     catRareSkins: 'Rare Outfits',
-    catSmurf: '🐔 Chinese Smurf & Crates',
+    catSmurf: 'Chinese Smurf & Crates',
 
     // Regions
     filterRegionTitle: 'Filter by Region:',

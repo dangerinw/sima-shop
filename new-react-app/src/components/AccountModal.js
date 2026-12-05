@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { translateChinesePubgTitle } from '../services/chinaSync/chinaAccountParser';
+import { formatCurrencyPrice } from '../utils/currency';
 
 // In-memory cache for ultra-fast instant opening of account detail images (0ms on revisit)
 const clientDetailCache = new Map();
@@ -389,12 +390,12 @@ export default function AccountModal({
     .join('\n')
     .trim();
 
-  const formatPrice = (vnd, thb) => {
-    if (currency === 'THB') {
-      return `฿${Number(thb).toLocaleString()}`;
-    }
-    return `${Number(vnd).toLocaleString()} ₫`;
-  };
+  const formatPrice = (vnd, thb) => formatCurrencyPrice({
+    vnd,
+    thb,
+    currency,
+    cnyRateThb: storeSettings?.chinaCnyRateThb || 5.2
+  });
 
   const getRegionText = (r) => {
     if (r === 'cn') return '🇨🇳 เซิร์ฟเวอร์จีน (China Steam)';

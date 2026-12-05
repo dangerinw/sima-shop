@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import filterCategoriesData from '../data/filterCategories.json';
 import { WEAPON_MAP } from '../data/pubgWeapons';
+import { getCurrencySymbol } from '../utils/currency';
 
 const POPULAR_QUICK_WEAPONS = [
   'w-aug',
@@ -66,7 +67,7 @@ export default function FilterToolbar({
   priceRange = { min: '', max: '' },
   setPriceRange
 }) {
-  const currencySymbol = currency === 'THB' ? '฿' : '₫';
+  const currencySymbol = getCurrencySymbol(currency);
 
   const [localMin, setLocalMin] = useState(
     priceRange?.min !== undefined && priceRange?.min !== null ? String(priceRange.min) : ''
@@ -145,7 +146,17 @@ export default function FilterToolbar({
     { label: '> 50M₫', min: 50000000, max: '' },
   ];
 
-  const pricePresets = currency === 'THB' ? thbPresets : vndPresets;
+  const cnyPresets = [
+    { label: t.priceAllPreset || '全部', min: '', max: '' },
+    { label: '< ¥200', min: '', max: 200 },
+    { label: '¥200 - ¥1,000', min: 200, max: 1000 },
+    { label: '¥1,000 - ¥2,000', min: 1000, max: 2000 },
+    { label: '¥2,000 - ¥6,000', min: 2000, max: 6000 },
+    { label: '¥6,000 - ¥10,000', min: 6000, max: 10000 },
+    { label: '> ¥10,000', min: 10000, max: '' },
+  ];
+
+  const pricePresets = currency === 'CNY' ? cnyPresets : (currency === 'VND' ? vndPresets : thbPresets);
 
   const handleSelectPreset = (p) => {
     setLocalMin(p.min !== '' ? String(p.min) : '');
@@ -212,107 +223,110 @@ export default function FilterToolbar({
     <section id="catalog" className="py-8 bg-slate-900/60 border-b border-slate-800">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
         
-        {/* Main Controls Row */}
-        <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4">
+        {/* Main Controls: Category Tabs Row + Spacious Search / Filter Row */}
+        <div className="flex flex-col gap-3">
           
-          {/* PC Category Filter Tabs */}
-          <div className="flex flex-wrap items-center bg-slate-950 p-1 rounded-xl border border-slate-800 text-xs sm:text-sm font-bold gap-1">
+          {/* Row 1: Category Filter Tabs */}
+          <div className="flex flex-wrap items-center bg-slate-950 p-1.5 rounded-xl border border-slate-800 text-xs sm:text-sm font-bold gap-1.5">
             <button 
               onClick={() => setActiveCategory('all')} 
-              className={`px-3.5 py-2 rounded-lg transition-all ${activeCategory === 'all' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
+              className={`px-3.5 py-2 rounded-lg transition-all whitespace-nowrap ${activeCategory === 'all' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
             >
               {t.catAll} ({counts.all})
             </button>
             <button 
               onClick={() => setActiveCategory('progressive')} 
-              className={`px-3.5 py-2 rounded-lg transition-all ${activeCategory === 'progressive' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
+              className={`px-3.5 py-2 rounded-lg transition-all whitespace-nowrap ${activeCategory === 'progressive' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
             >
               {t.catProgressive} ({counts.progressive})
             </button>
             <button 
               onClick={() => setActiveCategory('rank-ready')} 
-              className={`px-3.5 py-2 rounded-lg transition-all ${activeCategory === 'rank-ready' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
+              className={`px-3.5 py-2 rounded-lg transition-all whitespace-nowrap ${activeCategory === 'rank-ready' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
             >
               {t.catRankReady} ({counts.rankReady})
             </button>
             <button 
               onClick={() => setActiveCategory('rare-skins')} 
-              className={`px-3.5 py-2 rounded-lg transition-all ${activeCategory === 'rare-skins' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
+              className={`px-3.5 py-2 rounded-lg transition-all whitespace-nowrap ${activeCategory === 'rare-skins' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
             >
               {t.catRareSkins} ({counts.rareSkins})
             </button>
             <button 
               onClick={() => setActiveCategory('smurf')} 
-              className={`px-3.5 py-2 rounded-lg transition-all flex items-center gap-1.5 ${activeCategory === 'smurf' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
+              className={`px-3.5 py-2 rounded-lg transition-all flex items-center gap-1.5 whitespace-nowrap ${activeCategory === 'smurf' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
             >
               <span>🐔</span>
-              <span>{t.catSmurf || 'ไอดีไก่จีน & กล่องสุ่ม'}</span>
+              <span>{t.catSmurf || 'คลังแพ็กเกจจีน & กล่องสุ่ม'}</span>
               <span className={`px-1.5 py-0.2 rounded-full text-[11px] font-bold ${activeCategory === 'smurf' ? 'bg-black/20 text-black' : 'bg-slate-800 text-slate-300'}`}>
                 {counts.smurf || 0}
               </span>
             </button>
           </div>
 
-          {/* Search Box */}
-          <div className="relative flex-1 max-w-md">
-            <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
-              </svg>
+          {/* Row 2: Wide Search Box + Item Image Filter + Sort */}
+          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            {/* Search Box (Full comfortable width) */}
+            <div className="relative flex-1 min-w-0">
+              <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-amber-400/80">
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                </svg>
+              </div>
+              <input 
+                ref={searchInputRef}
+                type="text" 
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder={t.searchPlaceholder}
+                className="w-full pl-11 pr-10 py-3 rounded-xl bg-slate-950 border border-slate-700/80 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 text-sm text-white placeholder-slate-400 outline-none transition-all shadow-inner"
+              />
+              {searchQuery && (
+                <button 
+                  onClick={() => setSearchQuery('')}
+                  className="absolute inset-y-0 right-0 pr-3.5 flex items-center text-slate-500 hover:text-white text-xs cursor-pointer"
+                >
+                  ✕
+                </button>
+              )}
             </div>
-            <input 
-              ref={searchInputRef}
-              type="text" 
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder={t.searchPlaceholder}
-              className="w-full pl-11 pr-4 py-2.5 rounded-xl bg-slate-950 border border-slate-800 focus:border-amber-500 focus:ring-1 focus:ring-amber-500 text-sm text-white placeholder-slate-500 outline-none transition-all"
-            />
-            {searchQuery && (
-              <button 
-                onClick={() => setSearchQuery('')}
-                className="absolute inset-y-0 right-0 pr-3 flex items-center text-slate-500 hover:text-white text-xs"
+
+            <div className="flex items-center gap-2.5 shrink-0">
+              {/* Item Image Filter Button ⭐ (Noctis-style filter) */}
+              <button
+                type="button"
+                onClick={onOpenItemFilter}
+                className={`flex-1 sm:flex-initial justify-center px-4 py-2.5 rounded-xl text-xs sm:text-sm font-black transition-all flex items-center gap-2 border shadow-lg cursor-pointer shrink-0 ${
+                  selectedItemIds && selectedItemIds.length > 0
+                    ? 'bg-gradient-to-r from-amber-500 to-amber-600 text-black border-amber-400 ring-2 ring-amber-400/50 shadow-amber-500/25'
+                    : 'bg-slate-950 hover:bg-slate-850 text-amber-400 border-amber-500/40 hover:border-amber-400'
+                }`}
+                title="เปิดตัวกรองไอเทมและสกินแบบเลือกดูจากรูปภาพ (Progressive, ซูเปอร์คาร์, เสื้อผ้าแรร์)"
               >
-                ✕
+                <span className="text-base">🎯</span>
+                <span>{lang === 'th' ? 'กรองด้วยรูปไอเทม' : 'Filter by Item'}</span>
+                {selectedItemIds && selectedItemIds.length > 0 ? (
+                  <span className="w-5 h-5 rounded-full bg-black text-amber-400 text-xs font-black flex items-center justify-center">
+                    {selectedItemIds.length}
+                  </span>
+                ) : (
+                  <span className="text-[10px] bg-amber-500/20 text-amber-300 px-1.5 py-0.5 rounded font-mono border border-amber-500/30">
+                    240+ รูป
+                  </span>
+                )}
               </button>
-            )}
-          </div>
 
-          {/* Item Image Filter Button ⭐ (Noctis-style filter) */}
-          <button
-            type="button"
-            onClick={onOpenItemFilter}
-            className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-black transition-all flex items-center gap-2 border shadow-lg cursor-pointer shrink-0 ${
-              selectedItemIds && selectedItemIds.length > 0
-                ? 'bg-gradient-to-r from-amber-500 to-amber-600 text-black border-amber-400 ring-2 ring-amber-400/50 shadow-amber-500/25 scale-[1.02]'
-                : 'bg-slate-950 hover:bg-slate-850 text-amber-400 border-amber-500/40 hover:border-amber-400'
-            }`}
-            title="เปิดตัวกรองไอเทมและสกินแบบเลือกดูจากรูปภาพ (Progressive, ซูเปอร์คาร์, เสื้อผ้าแรร์)"
-          >
-            <span className="text-base">🎯</span>
-            <span>{lang === 'th' ? 'กรองด้วยรูปไอเทม' : 'Filter by Item'}</span>
-            {selectedItemIds && selectedItemIds.length > 0 ? (
-              <span className="w-5 h-5 rounded-full bg-black text-amber-400 text-xs font-black flex items-center justify-center">
-                {selectedItemIds.length}
-              </span>
-            ) : (
-              <span className="text-[10px] bg-amber-500/20 text-amber-300 px-1.5 py-0.5 rounded font-mono border border-amber-500/30">
-                240+ รูป
-              </span>
-            )}
-          </button>
-
-          {/* Sorting Dropdown */}
-          <div className="flex items-center gap-2">
-            <select 
-              value={sortBy} 
-              onChange={(e) => setSortBy(e.target.value)}
-              className="bg-slate-950 border border-slate-800 rounded-xl px-3 py-2.5 text-xs sm:text-sm text-slate-300 outline-none focus:border-amber-500 cursor-pointer"
-            >
-              <option value="newest">{t.sortNewest}</option>
-              <option value="price-asc">{t.sortPriceAsc}</option>
-              <option value="price-desc">{t.sortPriceDesc}</option>
-            </select>
+              {/* Sorting Dropdown */}
+              <select 
+                value={sortBy} 
+                onChange={(e) => setSortBy(e.target.value)}
+                className="bg-slate-950 border border-slate-700/80 rounded-xl px-3.5 py-2.5 text-xs sm:text-sm text-slate-200 font-semibold outline-none focus:border-amber-500 cursor-pointer shrink-0"
+              >
+                <option value="newest">{t.sortNewest}</option>
+                <option value="price-asc">{t.sortPriceAsc}</option>
+                <option value="price-desc">{t.sortPriceDesc}</option>
+              </select>
+            </div>
           </div>
 
         </div>

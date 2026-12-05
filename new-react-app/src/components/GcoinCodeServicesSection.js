@@ -121,8 +121,11 @@ export default function GcoinCodeServicesSection({ lang = 'th', t = {} }) {
               {/* Card Header */}
               <div className="flex items-center justify-between gap-3 flex-wrap">
                 <div className="flex items-center gap-3">
-                  <div className="w-12 h-12 rounded-2xl bg-blue-500/20 border border-blue-500/40 text-blue-400 flex items-center justify-center text-2xl shadow-inner">
-                    🪙
+                  <div className="w-12 h-12 rounded-2xl bg-blue-500/20 border border-blue-500/40 text-amber-400 flex items-center justify-center shadow-inner">
+                    <svg className="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                      <circle cx="12" cy="12" r="9" className="fill-amber-400/20" />
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M12 7v10M14.5 9.5c0-1.1-1.1-2-2.5-2s-2.5.9-2.5 2 1.1 2 2.5 2 2.5.9 2.5 2-1.1 2-2.5 2-2.5-.9-2.5-2" />
+                    </svg>
                   </div>
                   <div>
                     <span className="text-[11px] font-bold tracking-wider uppercase text-blue-400 block">
@@ -170,7 +173,10 @@ export default function GcoinCodeServicesSection({ lang = 'th', t = {} }) {
                 rel="noopener noreferrer"
                 className="w-full py-3 px-4 rounded-2xl bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-500 hover:from-blue-500 hover:to-indigo-500 text-white font-black text-xs sm:text-sm flex items-center justify-center gap-2 transition-all shadow-lg shadow-blue-950/50 active:scale-98"
               >
-                <span>🪙</span>
+                <svg className="w-4 h-4 text-amber-300 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2">
+                  <circle cx="12" cy="12" r="9" />
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M12 7v10M14.5 9.5c0-1.1-1.1-2-2.5-2s-2.5.9-2.5 2 1.1 2 2.5 2 2.5.9 2.5 2-1.1 2-2.5 2-2.5-.9-2.5-2" />
+                </svg>
                 <span>{isTh ? 'เติม G-Coin เรทพิเศษ ทักเพจนี้' : 'Top-up G-Coin via Facebook'}</span>
                 <span>↗</span>
               </a>
