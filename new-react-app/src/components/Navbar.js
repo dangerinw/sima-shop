@@ -91,7 +91,7 @@ export default function Navbar({
 
       {/* Main Navbar */}
       <header className="sticky top-0 z-40 bg-[#080c14]/95 backdrop-blur-md border-b border-purple-900/40 transition-all">
-        <div className="max-w-[1680px] w-full mx-auto px-3 sm:px-4 xl:px-5 h-16 sm:h-[72px] flex items-center justify-between gap-2 xl:gap-3">
+        <div className="max-w-[1840px] w-full mx-auto px-3 sm:px-4 xl:px-5 h-16 sm:h-[72px] flex items-center justify-between gap-2 xl:gap-3">
 
           {/* LOGO: PUBG SIAM Official Brand Emblem */}
           <a href="#hero" className="flex items-center gap-2 cursor-pointer shrink-0 group">
@@ -107,14 +107,11 @@ export default function Navbar({
                 PUBG<span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-fuchsia-400 to-amber-400"> SIAM</span>
                 <span className="hidden min-[1760px]:inline-block text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-gradient-to-r from-purple-500/20 to-amber-500/20 text-amber-300 border border-purple-500/30 shadow-sm">PUBG PC</span>
               </div>
-              <p className="hidden min-[1760px]:block text-[10px] text-purple-300/80 -mt-0.5 font-semibold tracking-wide whitespace-nowrap">
-                {t.brandSub}
-              </p>
             </div>
           </a>
 
-          {/* DESKTOP NAV LINKS (xl and up) - Guaranteed zero clipping across 1280px, 1440px, 1536px, 1920px */}
-          <nav className="hidden xl:flex flex-1 min-w-0 items-center justify-center gap-1.5 2xl:gap-2 min-[1760px]:gap-3 text-[11.5px] 2xl:text-[12.5px] min-[1760px]:text-[13px] font-semibold">
+          {/* DESKTOP NAV LINKS (xl and up) - Guaranteed zero clipping across 1280px, 1440px, 1536px, 1760px, 1920px */}
+          <nav className="hidden xl:flex flex-1 min-w-0 items-center justify-center gap-1.5 2xl:gap-2 min-[1760px]:gap-2.5 text-[11.5px] 2xl:text-[12.5px] min-[1760px]:text-[13px] font-semibold">
             <a href="#hero" className="text-amber-400 hover:text-amber-300 transition-colors whitespace-nowrap px-0.5 2xl:px-1 py-1 shrink-0">
               {t.navHome}
             </a>
