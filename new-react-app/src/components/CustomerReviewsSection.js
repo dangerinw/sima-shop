@@ -64,7 +64,12 @@ const DEFAULT_VERIFIED_REVIEWS = [
   }
 ];
 
-export default function CustomerReviewsSection({ lang = 'th', t = {}, storeSettings = {} }) {
+export default function CustomerReviewsSection({
+  lang = 'th',
+  t = {},
+  storeSettings = {},
+  onRefreshReviews
+}) {
   const fbPostUrl = 'https://www.facebook.com/photo?fbid=122106639411543579&set=a.122106640989543579';
   const fbEmbedUrl = 'https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fphoto.php%3Ffbid%3D122106639411543579&show_text=true&width=500';
 
@@ -84,49 +89,34 @@ export default function CustomerReviewsSection({ lang = 'th', t = {}, storeSetti
     return DEFAULT_VERIFIED_REVIEWS;
   });
 
-  // Keep reviews in sync when storeSettings updates
+  // Keep reviews synced directly with Firestore / storeSettings without being overwritten by stale FB fallback
   useEffect(() => {
     if (storeSettings?.customReviews && Array.isArray(storeSettings.customReviews) && storeSettings.customReviews.length > 0) {
       setReviews(storeSettings.customReviews);
     }
   }, [storeSettings?.customReviews]);
 
-  const [stats, setStats] = useState({
-    commentsCount: storeSettings?.reviewsCommentsCount || 5,
-    reactionsCount: storeSettings?.reviewsReactionsCount || 3,
-    rating: '5.0'
-  });
-
   const [isRefreshing, setIsRefreshing] = useState(false);
   const [iframeLoaded, setIframeLoaded] = useState(false);
 
-  // Sync latest reviews from endpoint
+  const stats = {
+    commentsCount: Math.max(reviews.length, Number(storeSettings?.reviewsCommentsCount || reviews.length || 5)),
+    reactionsCount: Number(storeSettings?.reviewsReactionsCount || 3),
+    rating: '5.0'
+  };
+
+  // Refresh reviews directly from Firestore cloud settings (no Facebook API required)
   const fetchLatestReviews = async () => {
     setIsRefreshing(true);
     try {
-      const res = await fetch(`/api/fb-reviews?_t=${Date.now()}`);
-      if (res.ok) {
-        const data = await res.json();
-        if (data.success) {
-          if (Array.isArray(data.reviews) && data.reviews.length >= DEFAULT_VERIFIED_REVIEWS.length) {
-            setReviews(data.reviews);
-          }
-          setStats({
-            commentsCount: data.commentsCount || 5,
-            reactionsCount: data.reactionsCount || 3,
-            rating: data.rating || '5.0'
-          });
-        }
+      if (onRefreshReviews) {
+        await onRefreshReviews();
       }
     } catch (_) {
     } finally {
       setIsRefreshing(false);
     }
   };
-
-  useEffect(() => {
-    fetchLatestReviews();
-  }, []);
 
   return (
     <section id="reviews" className="py-14 sm:py-20 bg-gradient-to-b from-slate-950 via-[#0d1424] to-slate-950 border-t border-b border-slate-800/80 relative overflow-hidden">

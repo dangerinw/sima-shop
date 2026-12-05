@@ -500,6 +500,17 @@ export class DbService {
     }
   }
 
+  // 9b. Fetch Store Settings from Cloud
+  async getSettings() {
+    if (!this.useCloudDb) return null;
+
+    if (this.provider === 'firebase' && firebaseService.isInitialized) {
+      return await firebaseService.getSettings();
+    }
+
+    return null;
+  }
+
   // 10. Export entire database as JSON backup
   exportBackup(accounts, orders, users, settings) {
     const backupData = {

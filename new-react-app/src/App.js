@@ -17,6 +17,7 @@ import Pagination from './components/Pagination';
 import AdminDashboard from './components/admin/AdminDashboard';
 import AdminLoginModal from './components/admin/AdminLoginModal';
 import WarrantyForm from './components/WarrantyForm';
+import ReviewImportModal from './components/ReviewImportModal';
 import { mockAccounts } from './data/mockAccounts';
 import { smurfAccounts } from './data/smurfAccounts';
 import { mockOrders } from './data/mockOrders';
@@ -188,6 +189,7 @@ function App() {
 
   // Store Settings (PromptPay, VietQR, Cloud DB, Announcement)
   const [storeSettings, setStoreSettings] = useState(() => getStoredSettings());
+  const [reviewImportItems, setReviewImportItems] = useState(null);
 
   const handleUpdateStoreSettings = (newSettings) => {
     setStoreSettings(newSettings);
@@ -197,6 +199,51 @@ function App() {
       dbService.saveSettings(newSettings);
     }
   };
+
+  const handleRefreshCloudReviews = useCallback(async () => {
+    try {
+      const cloudSettings = await dbService.getSettings();
+      if (cloudSettings && Array.isArray(cloudSettings.customReviews) && cloudSettings.customReviews.length > 0) {
+        setStoreSettings((prev) => {
+          const next = {
+            ...prev,
+            customReviews: cloudSettings.customReviews,
+            reviewsCommentsCount: cloudSettings.reviewsCommentsCount || cloudSettings.customReviews.length,
+            reviewsReactionsCount: cloudSettings.reviewsReactionsCount ?? prev.reviewsReactionsCount
+          };
+          saveStoredSettings(next);
+          return next;
+        });
+        try {
+          localStorage.setItem('sima_custom_reviews', JSON.stringify(cloudSettings.customReviews));
+        } catch (_) {}
+      }
+    } catch (err) {
+      console.warn('Cloud reviews refresh skipped:', err);
+    }
+  }, []);
+
+  // Listen for Bookmarklet #importReviews=... hash payloads (No Facebook API required)
+  useEffect(() => {
+    const parseImportHash = () => {
+      try {
+        const hash = window.location.hash || '';
+        const prefix = '#importReviews=';
+        if (!hash.startsWith(prefix)) return;
+        const encoded = hash.slice(prefix.length);
+        const parsed = JSON.parse(decodeURIComponent(encoded));
+        if (Array.isArray(parsed)) {
+          setReviewImportItems(parsed);
+          window.history.replaceState(null, '', window.location.pathname + window.location.search + '#reviews');
+        }
+      } catch (err) {
+        console.warn('Invalid #importReviews hash payload:', err);
+      }
+    };
+    parseImportHash();
+    window.addEventListener('hashchange', parseImportHash);
+    return () => window.removeEventListener('hashchange', parseImportHash);
+  }, []);
 
   // Sync state with Cloud DB / Storage when enabled (Preserves China Stock permanently!)
   useEffect(() => {
@@ -230,6 +277,7 @@ function App() {
           setSoldAccountIds((prev) => Array.from(new Set([...prev, ...cloudSoldIds])));
         }
       });
+      handleRefreshCloudReviews();
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [storeSettings.useCloudDb, storeSettings.supabaseUrl, storeSettings.supabaseAnonKey]);
@@ -1154,6 +1202,33 @@ function App() {
     setViewMode('store');
   };
 
+  const handleSaveMergedReviews = async (mergedReviews) => {
+    const updatedSettings = {
+      ...storeSettings,
+      customReviews: mergedReviews,
+      reviewsCommentsCount: mergedReviews.length
+    };
+    handleUpdateStoreSettings(updatedSettings);
+    try {
+      localStorage.setItem('sima_custom_reviews', JSON.stringify(mergedReviews));
+    } catch (_) {}
+  };
+
+  const reviewImportModalEl = (
+    <ReviewImportModal
+      isOpen={Array.isArray(reviewImportItems)}
+      initialItems={reviewImportItems || []}
+      existingReviews={storeSettings?.customReviews || []}
+      isAdminLoggedIn={isAdminLoggedIn}
+      onAdminUnlock={() => {
+        setIsAdminLoggedIn(true);
+        sessionStorage.setItem('sima_admin_auth', 'true');
+      }}
+      onSaveMergedReviews={handleSaveMergedReviews}
+      onClose={() => setReviewImportItems(null)}
+    />
+  );
+
   // IF ADMIN VIEW MODE (Double-check auth)
   if (viewMode === 'admin') {
     if (!isAdminLoggedIn) {
@@ -1163,28 +1238,32 @@ function App() {
     }
 
     return (
-      <AdminDashboard
-        accounts={accounts}
-        onAddAccount={handleAddAccount}
-        onAddBatchAccounts={handleAddBatchAccounts}
-        onUpdateAccount={handleUpdateAccount}
-        onDeleteAccount={handleDeleteAccount}
-        onToggleSold={handleToggleSold}
-        onClearAllAccounts={handleClearAllAccounts}
-        onResetDefaultAccounts={handleResetDefaultAccounts}
-        orders={orders}
-        onUpdateOrderStatus={handleUpdateOrderStatus}
-        onClearOrders={handleClearOrders}
-        onResetOrders={handleResetOrders}
-        currency={currency}
-        lang={lang}
-        onSwitchToStore={() => setViewMode('store')}
-        onLogout={handleAdminLogout}
-        onOpenWarranty={handleOpenWarranty}
-        storeSettings={storeSettings}
-        onUpdateStoreSettings={handleUpdateStoreSettings}
-        onRestoreBackup={handleRestoreBackup}
-      />
+      <>
+        <AdminDashboard
+          accounts={accounts}
+          onAddAccount={handleAddAccount}
+          onAddBatchAccounts={handleAddBatchAccounts}
+          onUpdateAccount={handleUpdateAccount}
+          onDeleteAccount={handleDeleteAccount}
+          onToggleSold={handleToggleSold}
+          onClearAllAccounts={handleClearAllAccounts}
+          onResetDefaultAccounts={handleResetDefaultAccounts}
+          orders={orders}
+          onUpdateOrderStatus={handleUpdateOrderStatus}
+          onClearOrders={handleClearOrders}
+          onResetOrders={handleResetOrders}
+          currency={currency}
+          lang={lang}
+          onSwitchToStore={() => setViewMode('store')}
+          onLogout={handleAdminLogout}
+          onOpenWarranty={handleOpenWarranty}
+          storeSettings={storeSettings}
+          onUpdateStoreSettings={handleUpdateStoreSettings}
+          onRestoreBackup={handleRestoreBackup}
+          onOpenReviewImporter={(items) => setReviewImportItems(items)}
+        />
+        {reviewImportModalEl}
+      </>
     );
   }
 
@@ -1346,7 +1425,12 @@ function App() {
       <CommunitySection lang={lang} t={t} />
 
       {/* Verified Customer Reviews & Facebook Testimonials (id="reviews") ⭐ */}
-      <CustomerReviewsSection lang={lang} t={t} storeSettings={storeSettings} />
+      <CustomerReviewsSection
+        lang={lang}
+        t={t}
+        storeSettings={storeSettings}
+        onRefreshReviews={handleRefreshCloudReviews}
+      />
 
       {/* Trust & Guarantee Section */}
       <FeaturesSection t={t} />
@@ -1411,6 +1495,9 @@ function App() {
         onClose={() => setShowAdminLoginModal(false)}
         onLoginSuccess={handleAdminLoginSuccess}
       />
+
+      {/* Review Import Modal (Bookmarklet & Paste Import without FB API) */}
+      {reviewImportModalEl}
     </div>
   );
 }

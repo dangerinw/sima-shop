@@ -355,6 +355,21 @@ export class FirebaseService {
     }
   }
 
+  // 8b. Load Store Settings from Cloud
+  async getSettings() {
+    if (!this.isInitialized || !this.db) return null;
+    try {
+      const snap = await getDoc(doc(this.db, 'store_settings', 'global'));
+      if (snap.exists()) {
+        return snap.data();
+      }
+      return null;
+    } catch (err) {
+      console.warn('[Firebase] getSettings failed:', err);
+      return null;
+    }
+  }
+
   // 9. Upload Image to Firebase Storage
   async uploadImage(fileOrBlobOrDataUrl, folder = 'accounts') {
     if (!this.isInitialized || !this.storage) return null;

@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef, useMemo } from 'react';
 import { chinaSyncService } from '../../services/chinaSync/chinaSyncService';
 import AddAccountModal from './AddAccountModal';
 import BatchAddAccountsModal from './BatchAddAccountsModal';
@@ -6,6 +6,7 @@ import Pagination from '../Pagination';
 import { getSourceUrl } from '../AccountModal';
 import { dbService } from '../../services/dbService';
 import { defaultStoreSettings } from '../../data/defaultSettings';
+import { buildFacebookBookmarkletCode, parsePastedFacebookReviews } from '../../utils/reviewParser';
 
 export default function AdminDashboard({
   accounts,
@@ -27,7 +28,8 @@ export default function AdminDashboard({
   onOpenWarranty,
   storeSettings = defaultStoreSettings,
   onUpdateStoreSettings,
-  onRestoreBackup
+  onRestoreBackup,
+  onOpenReviewImporter
 }) {
   const [activeTab, setActiveTab] = useState('inventory'); // inventory | orders | settings
   const [searchQuery, setSearchQuery] = useState('');
@@ -56,6 +58,43 @@ export default function AdminDashboard({
     highlight: 'ลูกค้ายืนยันจากเพจ PUBG SIAM'
   });
   const [isAddingReview, setIsAddingReview] = useState(false);
+  const [pasteReviewText, setPasteReviewText] = useState('');
+  const [pasteFeedback, setPasteFeedback] = useState('');
+  const [bookmarkletCopied, setBookmarkletCopied] = useState(false);
+  const bookmarkletLinkRef = useRef(null);
+  const bookmarkletCode = useMemo(
+    () => buildFacebookBookmarkletCode(typeof window !== 'undefined' ? window.location.origin : 'https://pubgsiam.shop'),
+    []
+  );
+
+  useEffect(() => {
+    if (activeTab === 'reviews' && bookmarkletLinkRef.current) {
+      bookmarkletLinkRef.current.setAttribute('href', bookmarkletCode);
+    }
+  }, [activeTab, bookmarkletCode]);
+
+  const handleCopyBookmarklet = async () => {
+    try {
+      await navigator.clipboard.writeText(bookmarkletCode);
+      setBookmarkletCopied(true);
+      setTimeout(() => setBookmarkletCopied(false), 2500);
+    } catch (_) {
+      window.prompt('คัดลอกโค้ด Bookmarklet ด้านล่างนี้ไปวางเป็น URL ของบุ๊กมาร์กบน Chrome:', bookmarkletCode);
+    }
+  };
+
+  const handleParseAdminPaste = () => {
+    const parsed = parsePastedFacebookReviews(pasteReviewText);
+    if (parsed.length === 0) {
+      setPasteFeedback('ไม่พบคู่ (ชื่อลูกค้า + คอมเมนต์) ลองลากคลุมช่วงคอมเมนต์จากหน้า Facebook แล้ววางใหม่อีกครั้งครับ');
+      return;
+    }
+    setPasteFeedback('');
+    setPasteReviewText('');
+    if (onOpenReviewImporter) {
+      onOpenReviewImporter(parsed);
+    }
+  };
 
   const handleAddReview = () => {
     if (!newReviewForm.name.trim() || !newReviewForm.comment.trim()) {
@@ -1940,6 +1979,94 @@ export default function AdminDashboard({
               >
                 <span>{isAddingReview ? '✕ ปิดฟอร์ม' : '+ เพิ่มรีวิวใหม่'}</span>
               </button>
+            </div>
+
+            {/* No-Facebook-API Review Sync Hub: 1-Click Chrome Bookmarklet & Paste Import ⭐ */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+              {/* Method 2A: 1-Click Chrome Bookmarklet */}
+              <div className="bg-[#111723] p-5 rounded-2xl border border-blue-500/40 shadow space-y-3">
+                <div className="flex items-center justify-between gap-2 flex-wrap">
+                  <h4 className="text-sm font-black text-blue-300 flex items-center gap-2">
+                    <span>🔖</span>
+                    <span>วิธีที่ 1: ปุ่ม Bookmarklet 1-คลิกบน Chrome (ไม่ต้องใช้ API)</span>
+                  </h4>
+                  <a
+                    href="https://www.facebook.com/photo?fbid=122106639411543579&set=a.122106640989543579"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-[11px] text-sky-400 hover:underline font-bold"
+                  >
+                    เปิดโพสต์รีวิว ↗
+                  </a>
+                </div>
+
+                <ol className="text-xs text-slate-300 space-y-1 list-decimal list-inside leading-relaxed">
+                  <li>ลากปุ่มสีทองด้านล่างไปวางบน <strong>แถบบุ๊กมาร์ก Chrome (Ctrl+Shift+B)</strong></li>
+                  <li>เปิดหน้าโพสต์รีวิว Facebook (กด "ดูความคิดเห็นเพิ่มเติม" ให้ครบ)</li>
+                  <li>คลิกปุ่ม Bookmark นั้น 1 ที → รีวิวทั้งหมดจะเด้งเข้าเว็บนี้ให้อัตโนมัติ!</li>
+                </ol>
+
+                <div className="flex flex-wrap items-center gap-2.5 pt-1">
+                  <a
+                    ref={bookmarkletLinkRef}
+                    href="#bookmarklet-drag"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      alert('อย่าคลิกที่นี่ครับ — ให้ "ลากปุ่มนี้ไปวางบนแถบ Bookmark ด้านบนของ Chrome" แล้วค่อยไปกดตอนเปิดหน้าโพสต์ Facebook ครับ!');
+                    }}
+                    className="px-4 py-2 rounded-xl bg-gradient-to-r from-amber-500 to-yellow-500 text-black font-black text-xs shadow-lg cursor-grab active:cursor-grabbing border border-amber-300 select-none"
+                    title="ลากปุ่มนี้ไปวางบนแถบ Bookmark ของ Chrome"
+                  >
+                    ⭐ ดึงรีวิว FB → PUBG SIAM
+                  </a>
+
+                  <button
+                    type="button"
+                    onClick={handleCopyBookmarklet}
+                    className={`px-3.5 py-2 rounded-xl text-xs font-bold border transition-all cursor-pointer ${
+                      bookmarkletCopied
+                        ? 'bg-emerald-500 text-black border-emerald-400'
+                        : 'bg-slate-900 hover:bg-slate-800 text-slate-200 border-slate-700'
+                    }`}
+                  >
+                    {bookmarkletCopied ? '✓ คัดลอกโค้ด Bookmarklet แล้ว' : '📋 คัดลอกโค้ด Bookmarklet'}
+                  </button>
+                </div>
+              </div>
+
+              {/* Method 2B: Quick Copy & Paste Importer */}
+              <div className="bg-[#111723] p-5 rounded-2xl border border-emerald-500/40 shadow space-y-3">
+                <h4 className="text-sm font-black text-emerald-300 flex items-center gap-2">
+                  <span>📋</span>
+                  <span>วิธีที่ 2: ก๊อปข้อความคอมเมนต์มาวางทีเดียว</span>
+                </h4>
+                <textarea
+                  rows="3"
+                  value={pasteReviewText}
+                  onChange={(e) => setPasteReviewText(e.target.value)}
+                  placeholder="ลากคลุมข้อความคอมเมนต์บนโพสต์ Facebook -> กด Ctrl+C -> กด Ctrl+V วางที่นี่ แล้วกดปุ่มด้านล่าง..."
+                  className="w-full bg-slate-950 border border-slate-800 rounded-xl p-2.5 text-xs text-white placeholder-slate-500 focus:border-emerald-500 outline-none"
+                />
+                {pasteFeedback && (
+                  <div className="text-[11px] text-rose-300">⚠️ {pasteFeedback}</div>
+                )}
+                <div className="flex items-center justify-between gap-2">
+                  <button
+                    type="button"
+                    onClick={() => onOpenReviewImporter && onOpenReviewImporter([])}
+                    className="text-[11px] text-slate-400 hover:text-white underline cursor-pointer"
+                  >
+                    เปิดหน้าต่างนำเข้า
+                  </button>
+                  <button
+                    type="button"
+                    onClick={handleParseAdminPaste}
+                    className="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-black text-xs shadow cursor-pointer"
+                  >
+                    🔍 แปลงเป็นรีวิว & ตรวจสอบก่อนบันทึก
+                  </button>
+                </div>
+              </div>
             </div>
 
             {/* Add Review Form */}
