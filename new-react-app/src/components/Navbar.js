@@ -113,25 +113,25 @@ export default function Navbar({
             </div>
           </a>
 
-          {/* DESKTOP NAV LINKS (xl and up) - Balanced & Guaranteed No Overflow */}
-          <nav className="hidden xl:flex flex-1 min-w-0 items-center justify-center gap-1.5 xl:gap-2 2xl:gap-3 text-xs 2xl:text-[13px] font-semibold">
-            <a href="#hero" className="text-amber-400 hover:text-amber-300 transition-colors whitespace-nowrap px-1 py-1">
+          {/* DESKTOP NAV LINKS (xl and up) - Balanced & Guaranteed No Overlap at 1280px+ */}
+          <nav className="hidden xl:flex flex-1 min-w-0 items-center justify-center gap-1 xl:gap-1.5 2xl:gap-3 text-[11px] xl:text-[11.5px] 2xl:text-[13px] font-semibold overflow-hidden">
+            <a href="#hero" className="text-amber-400 hover:text-amber-300 transition-colors whitespace-nowrap px-0.5 2xl:px-1 py-1 shrink-0">
               {t.navHome}
             </a>
-            <a href="#catalog" className="text-slate-300 hover:text-white transition-colors whitespace-nowrap px-1 py-1">
+            <a href="#catalog" className="text-slate-300 hover:text-white transition-colors whitespace-nowrap px-0.5 2xl:px-1 py-1 shrink-0">
               {t.navCatalog}
             </a>
             <button
               type="button"
               onClick={() => onOpenRules ? onOpenRules('th') : (window.location.hash = '#rules')}
-              className="text-slate-300 hover:text-amber-400 transition-colors whitespace-nowrap px-1 py-1 cursor-pointer"
+              className="text-slate-300 hover:text-amber-400 transition-colors whitespace-nowrap px-0.5 2xl:px-1 py-1 cursor-pointer shrink-0"
             >
               {cleanRulesLabel}
             </button>
             <button
               type="button"
               onClick={() => onOpenRules ? onOpenRules('installment') : (window.location.hash = '#rules')}
-              className="text-purple-300 hover:text-purple-200 font-bold transition-all whitespace-nowrap px-2 py-1 rounded-lg bg-purple-500/10 hover:bg-purple-500/20 border border-purple-500/30 text-[11px] shadow-sm flex items-center gap-1 cursor-pointer"
+              className="text-purple-300 hover:text-purple-200 font-bold transition-all whitespace-nowrap px-1.5 2xl:px-2 py-1 rounded-lg bg-purple-500/10 hover:bg-purple-500/20 border border-purple-500/30 text-[11px] shadow-sm flex items-center gap-1 cursor-pointer shrink-0"
               title="ดูกฎการผ่อนไอดีของทางร้าน"
             >
               <span>⚡</span>
@@ -140,28 +140,30 @@ export default function Navbar({
             <button
               type="button"
               onClick={onOpenWarranty}
-              className="text-amber-300 hover:text-amber-100 font-black transition-all whitespace-nowrap px-2.5 py-1 rounded-xl bg-gradient-to-r from-amber-500/20 via-yellow-500/25 to-amber-500/20 hover:from-amber-500/35 hover:to-yellow-500/35 border border-amber-400/75 hover:border-amber-300 text-xs 2xl:text-[13px] shadow-md shadow-amber-950/40 flex items-center gap-1 cursor-pointer"
+              className="text-amber-300 hover:text-amber-100 font-black transition-all whitespace-nowrap px-2 2xl:px-2.5 py-1 rounded-xl bg-gradient-to-r from-amber-500/20 via-yellow-500/25 to-amber-500/20 hover:from-amber-500/35 hover:to-yellow-500/35 border border-amber-400/75 hover:border-amber-300 text-[11.5px] 2xl:text-[13px] shadow-md shadow-amber-950/40 flex items-center gap-1 cursor-pointer shrink-0"
               title="เปิดระบบสร้างใบสัญญากลางแอดมิน / ใบรับประกันการซื้อขายสด / สัญญาผ่อนชำระไอดี A4"
             >
               <span>🛡️</span>
-              <span className="2xl:hidden">{lang === 'th' ? 'ใบสัญญากลาง' : 'Contract'}</span>
+              <span className="2xl:hidden">{lang === 'th' ? 'สัญญากลาง' : 'Contract'}</span>
               <span className="hidden 2xl:inline">{t.navContractAdmin || 'ใบสัญญากลางแอดมิน'}</span>
             </button>
-            <a href="#gcoin-codes" className="text-amber-300 hover:text-amber-200 transition-colors whitespace-nowrap flex items-center gap-1 font-bold px-1 py-1">
+            <a href="#gcoin-codes" className="text-amber-300 hover:text-amber-200 transition-colors whitespace-nowrap flex items-center gap-1 font-bold px-0.5 2xl:px-1 py-1 shrink-0">
               <CoinIcon className="w-3.5 h-3.5 text-amber-400 shrink-0" />
-              <span>{cleanGcoinLabel}</span>
+              <span className="2xl:hidden">G-Coin</span>
+              <span className="hidden 2xl:inline">{cleanGcoinLabel}</span>
             </a>
-            <a href="#community" className="text-cyan-300 hover:text-cyan-200 transition-colors whitespace-nowrap flex items-center gap-1 font-bold px-1 py-1">
+            <a href="#community" className="text-cyan-300 hover:text-cyan-200 transition-colors whitespace-nowrap flex items-center gap-1 font-bold px-0.5 2xl:px-1 py-1 shrink-0">
               <HeadsetIcon className="w-3.5 h-3.5 text-cyan-400 shrink-0" />
-              <span>{cleanCommunityLabel}</span>
+              <span className="2xl:hidden">{lang === 'th' ? 'ตี้ TS' : 'TS3'}</span>
+              <span className="hidden 2xl:inline">{cleanCommunityLabel}</span>
             </a>
-            <a href="#reviews" className="text-slate-300 hover:text-white transition-colors whitespace-nowrap px-1 py-1">
+            <a href="#reviews" className="text-slate-300 hover:text-white transition-colors whitespace-nowrap px-0.5 2xl:px-1 py-1 shrink-0">
               {t.navReviews}
             </a>
-            <a href="#features" className="text-slate-300 hover:text-white transition-colors whitespace-nowrap px-1 py-1">
+            <a href="#features" className="text-slate-300 hover:text-white transition-colors whitespace-nowrap px-0.5 2xl:px-1 py-1 shrink-0">
               {t.navWarranty}
             </a>
-            <a href="#faq" className="text-slate-300 hover:text-white transition-colors whitespace-nowrap px-1 py-1">
+            <a href="#faq" className="text-slate-300 hover:text-white transition-colors whitespace-nowrap px-0.5 2xl:px-1 py-1 shrink-0">
               {t.navFaq}
             </a>
           </nav>

@@ -178,7 +178,7 @@ export default function FilterToolbar({
     { id: 'Progressive', label: t.tagProgressive },
     { id: 'RankReady', label: t.tagRankReady },
     { id: 'BAPE', label: t.tagBape },
-    { id: 'Budget', label: t.tagBudget },
+    { id: 'Budget', label: currency === 'CNY' ? (lang === 'th' ? '💰 ไอดีงบประหยัด (< ¥120)' : '💰 Budget (< ¥120)') : t.tagBudget },
   ];
 
   // Resolve current selected tags supporting both array selectedTags and legacy selectedTag
@@ -227,34 +227,34 @@ export default function FilterToolbar({
         <div className="flex flex-col gap-3">
           
           {/* Row 1: Category Filter Tabs */}
-          <div className="flex flex-wrap items-center bg-slate-950 p-1.5 rounded-xl border border-slate-800 text-xs sm:text-sm font-bold gap-1.5">
+          <div className="flex flex-wrap items-center bg-slate-950 p-1 rounded-xl border border-slate-800 text-xs sm:text-[13px] font-bold gap-1">
             <button 
               onClick={() => setActiveCategory('all')} 
-              className={`px-3.5 py-2 rounded-lg transition-all whitespace-nowrap ${activeCategory === 'all' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
+              className={`px-3 py-2 rounded-lg transition-all whitespace-nowrap ${activeCategory === 'all' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
             >
               {t.catAll} ({counts.all})
             </button>
             <button 
               onClick={() => setActiveCategory('progressive')} 
-              className={`px-3.5 py-2 rounded-lg transition-all whitespace-nowrap ${activeCategory === 'progressive' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
+              className={`px-3 py-2 rounded-lg transition-all whitespace-nowrap ${activeCategory === 'progressive' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
             >
               {t.catProgressive} ({counts.progressive})
             </button>
             <button 
               onClick={() => setActiveCategory('rank-ready')} 
-              className={`px-3.5 py-2 rounded-lg transition-all whitespace-nowrap ${activeCategory === 'rank-ready' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
+              className={`px-3 py-2 rounded-lg transition-all whitespace-nowrap ${activeCategory === 'rank-ready' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
             >
               {t.catRankReady} ({counts.rankReady})
             </button>
             <button 
               onClick={() => setActiveCategory('rare-skins')} 
-              className={`px-3.5 py-2 rounded-lg transition-all whitespace-nowrap ${activeCategory === 'rare-skins' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
+              className={`px-3 py-2 rounded-lg transition-all whitespace-nowrap ${activeCategory === 'rare-skins' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
             >
               {t.catRareSkins} ({counts.rareSkins})
             </button>
             <button 
               onClick={() => setActiveCategory('smurf')} 
-              className={`px-3.5 py-2 rounded-lg transition-all flex items-center gap-1.5 whitespace-nowrap ${activeCategory === 'smurf' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
+              className={`px-3 py-2 rounded-lg transition-all flex items-center gap-1.5 whitespace-nowrap ${activeCategory === 'smurf' ? 'bg-amber-500 text-black shadow' : 'text-slate-400 hover:text-white'}`}
             >
               <span>🐔</span>
               <span>{t.catSmurf || 'คลังแพ็กเกจจีน & กล่องสุ่ม'}</span>
