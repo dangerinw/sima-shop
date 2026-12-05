@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import {
   normalizeReviewItem,
   reviewDedupKey,
@@ -110,9 +111,9 @@ export default function ReviewImportModal({
     }
   };
 
-  return (
+  return createPortal(
     <div
-      className="fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-4"
+      className="fixed inset-0 z-[120] bg-black/85 flex items-center justify-center p-4"
       onClick={onClose}
     >
       <div
@@ -299,6 +300,7 @@ export default function ReviewImportModal({
           </button>
         </div>
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }
