@@ -1083,7 +1083,7 @@ export default function WarrantyForm({ onBack, initialAccount = null, initialDoc
     ctx.fillStyle = '#1e293b';
 
     const tIdClean = username.trim() || '.......................';
-    const bullet1Text = `• หากไอดี ${tIdClean} ถูกแบนจากการใช้โปรแกรมช่วยเล่นหรือเกิดความเสียหาย ผู้ขายยินดีรับผิดชอบชดใช้ 10 เท่าของราคาไอดี ตามเงื่อนไขที่ตกลงกัน`;
+    const bullet1Text = `• หากไอดี ${tIdClean} ถูกแบนจากการใช้โปรแกรมช่วยเล่นหรือเกิดความเสียหาย ผู้ซื้อ (หรือผู้ผ่อน) ยินดีรับผิดชอบชดใช้ 10 เท่าของราคาไอดี ตามเงื่อนไขที่ตกลงกัน`;
     bulletY = wrapText(ctx, bullet1Text, 85, bulletY, box2W - 40, 24) + 28;
 
     const bullet2Text = '• หากผู้ซื้อหรือผู้ขายหนีหาย ไม่ตอบข้อความ สามารถดำเนินการตามกฎหมายได้';
