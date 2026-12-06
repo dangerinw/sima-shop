@@ -287,7 +287,8 @@ async function fetchFacebookCommentsLive({ objectId, accessToken }) {
   const mapped = rawComments
     .filter((c) => c && String(c.message || '').trim().length > 0)
     .map((c, idx) => {
-      const authorName = c.from?.name || 'ลูกค้า Facebook';
+      // Meta API only reveals `from.name` for the app developer, so keep all Graph-synced cards uniformly anonymous unless manually named
+      const authorName = 'ลูกค้า Facebook';
       return {
         id: `fb_live_${c.id || idx}`,
         fbCommentId: c.id || '',
