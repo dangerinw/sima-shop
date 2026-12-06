@@ -165,8 +165,21 @@ async function patchReviewsToFirestore({
 
 async function resolvePagePostIdForMedia(objectId, accessToken) {
   try {
+    const directRes = await fetch(
+      `https://graph.facebook.com/v21.0/${encodeURIComponent(objectId)}?fields=id,page_story_id&access_token=${encodeURIComponent(accessToken)}`,
+      { signal: AbortSignal.timeout(8000) }
+    );
+    if (directRes.ok) {
+      const directJson = await directRes.json().catch(() => null);
+      if (directJson?.page_story_id) {
+        return directJson.page_story_id;
+      }
+    }
+  } catch (_) {}
+
+  try {
     const res = await fetch(
-      `https://graph.facebook.com/v21.0/me/published_posts?fields=id,attachments{target}&limit=30&access_token=${encodeURIComponent(accessToken)}`,
+      `https://graph.facebook.com/v21.0/me/published_posts?fields=id,attachments{target}&limit=100&access_token=${encodeURIComponent(accessToken)}`,
       { signal: AbortSignal.timeout(10000) }
     );
     if (!res.ok) return null;
@@ -225,6 +238,13 @@ async function fetchNodeSummary(id, accessToken) {
 
 async function fetchFacebookCommentsLive({ objectId, accessToken }) {
   let targetId = objectId;
+  if (!String(objectId).includes('_')) {
+    const parentPostId = await resolvePagePostIdForMedia(objectId, accessToken);
+    if (parentPostId) {
+      targetId = parentPostId;
+    }
+  }
+
   const buildCommentsUrl = (id) =>
     `https://graph.facebook.com/v21.0/${encodeURIComponent(id)}/comments` +
     `?fields=id,from,message,created_time,like_count&filter=toplevel&order=reverse_chronological&limit=50&summary=true` +
@@ -233,14 +253,10 @@ async function fetchFacebookCommentsLive({ objectId, accessToken }) {
   let commentsRes = await fetch(buildCommentsUrl(targetId), { signal: AbortSignal.timeout(10000) });
   let commentsJson = await commentsRes.json().catch(() => ({}));
 
-  // If objectId is a photo/video node returning #200/#100, resolve its parent Page Post ID via me/published_posts
-  if ((!commentsRes.ok || commentsJson?.error) && !String(targetId).includes('_')) {
-    const parentPostId = await resolvePagePostIdForMedia(targetId, accessToken);
-    if (parentPostId) {
-      targetId = parentPostId;
-      commentsRes = await fetch(buildCommentsUrl(targetId), { signal: AbortSignal.timeout(10000) });
-      commentsJson = await commentsRes.json().catch(() => ({}));
-    }
+  if ((!commentsRes.ok || commentsJson?.error) && targetId !== objectId) {
+    targetId = objectId;
+    commentsRes = await fetch(buildCommentsUrl(targetId), { signal: AbortSignal.timeout(10000) });
+    commentsJson = await commentsRes.json().catch(() => ({}));
   }
 
   if (!commentsRes.ok || commentsJson?.error) {
