@@ -181,6 +181,48 @@ async function resolvePagePostIdForMedia(objectId, accessToken) {
   }
 }
 
+async function fetchNodeSummary(id, accessToken) {
+  if (!id) return null;
+  try {
+    const url =
+      `https://graph.facebook.com/v21.0/${encodeURIComponent(id)}` +
+      `?fields=reactions.summary(total_count),likes.summary(total_count),comments.limit(0).summary(true)` +
+      `&access_token=${encodeURIComponent(accessToken)}`;
+    const res = await fetch(url, { signal: AbortSignal.timeout(10000) });
+    if (!res.ok) return null;
+    const json = await res.json().catch(() => null);
+    if (!json || json.error) return null;
+
+    let streamCommentsTotal = null;
+    try {
+      const streamUrl =
+        `https://graph.facebook.com/v21.0/${encodeURIComponent(id)}/comments` +
+        `?filter=stream&limit=0&summary=true&access_token=${encodeURIComponent(accessToken)}`;
+      const sRes = await fetch(streamUrl, { signal: AbortSignal.timeout(8000) });
+      if (sRes.ok) {
+        const sJson = await sRes.json().catch(() => null);
+        if (typeof sJson?.summary?.total_count === 'number') {
+          streamCommentsTotal = sJson.summary.total_count;
+        }
+      }
+    } catch (_) {}
+
+    const rCount = json?.reactions?.summary?.total_count;
+    const lCount = json?.likes?.summary?.total_count;
+    const cCount = json?.comments?.summary?.total_count;
+
+    const reactionsCandidates = [rCount, lCount].filter((n) => typeof n === 'number');
+    const commentsCandidates = [streamCommentsTotal, cCount].filter((n) => typeof n === 'number');
+
+    return {
+      reactions: reactionsCandidates.length ? Math.max(...reactionsCandidates) : null,
+      comments: commentsCandidates.length ? Math.max(...commentsCandidates) : null
+    };
+  } catch (_) {
+    return null;
+  }
+}
+
 async function fetchFacebookCommentsLive({ objectId, accessToken }) {
   let targetId = objectId;
   const buildCommentsUrl = (id) =>
@@ -201,13 +243,6 @@ async function fetchFacebookCommentsLive({ objectId, accessToken }) {
     }
   }
 
-  const summaryUrl =
-    `https://graph.facebook.com/v21.0/${encodeURIComponent(targetId)}` +
-    `?fields=reactions.summary(total_count),comments.summary(total_count)` +
-    `&access_token=${encodeURIComponent(accessToken)}`;
-
-  const summaryRes = await fetch(summaryUrl, { signal: AbortSignal.timeout(10000) }).catch(() => null);
-
   if (!commentsRes.ok || commentsJson?.error) {
     return {
       ok: false,
@@ -216,19 +251,21 @@ async function fetchFacebookCommentsLive({ objectId, accessToken }) {
     };
   }
 
-  let reactionsCount = null;
-  let metaSummaryComments = null;
-  if (summaryRes && summaryRes.ok) {
-    try {
-      const summaryJson = await summaryRes.json();
-      if (typeof summaryJson?.reactions?.summary?.total_count === 'number') {
-        reactionsCount = summaryJson.reactions.summary.total_count;
-      }
-      if (typeof summaryJson?.comments?.summary?.total_count === 'number') {
-        metaSummaryComments = summaryJson.comments.summary.total_count;
-      }
-    } catch (_) {}
-  }
+  // Query summary on BOTH original photo/object node and resolved Page Post node (Facebook splits photo vs story counts)
+  const [targetSummary, objectSummary] = await Promise.all([
+    fetchNodeSummary(targetId, accessToken),
+    targetId !== objectId ? fetchNodeSummary(objectId, accessToken) : Promise.resolve(null)
+  ]);
+
+  const reactionNums = [targetSummary?.reactions, objectSummary?.reactions].filter((n) => typeof n === 'number');
+  const reactionsCount = reactionNums.length ? Math.max(...reactionNums) : null;
+
+  const commentNums = [
+    targetSummary?.comments,
+    objectSummary?.comments,
+    commentsJson?.summary?.total_count
+  ].filter((n) => typeof n === 'number');
+  const metaSummaryComments = commentNums.length ? Math.max(...commentNums) : null;
 
   const rawComments = Array.isArray(commentsJson?.data) ? commentsJson.data : [];
   const mapped = rawComments
@@ -253,8 +290,9 @@ async function fetchFacebookCommentsLive({ objectId, accessToken }) {
   return {
     ok: true,
     objectId,
+    resolvedTargetId: targetId,
     reviews: mapped,
-    commentsCount: commentsJson?.summary?.total_count || metaSummaryComments || mapped.length,
+    commentsCount: Math.max(mapped.length, metaSummaryComments || 0),
     reactionsCount
   };
 }
@@ -387,9 +425,15 @@ async function syncFacebookReviews({
   }
 
   const { merged, newAdded } = mergeLiveAndExistingReviews(liveRes.reviews, existingReviews);
-  const nextCommentsCount = Math.max(merged.length, Number(liveRes.commentsCount || merged.length));
+  const nextCommentsCount = Math.max(
+    merged.length,
+    Number(liveRes.commentsCount || merged.length),
+    Number(cloud?.reviewsCommentsCount || 0)
+  );
   const nextReactionsCount =
-    typeof liveRes.reactionsCount === 'number' ? liveRes.reactionsCount : fallbackReactions;
+    typeof liveRes.reactionsCount === 'number'
+      ? Math.max(liveRes.reactionsCount, Number(cloud?.reviewsReactionsCount || 0))
+      : fallbackReactions;
 
   let persisted = false;
   if (

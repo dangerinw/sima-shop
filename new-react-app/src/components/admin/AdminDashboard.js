@@ -50,6 +50,22 @@ export default function AdminDashboard({
   const [testingCloud, setTestingCloud] = useState(false);
   const [cloudTestResult, setCloudTestResult] = useState(null);
   const [showAnonKey, setShowAnonKey] = useState(false);
+  const [statsSavedFeedback, setStatsSavedFeedback] = useState('');
+
+  const cloudReviews = storeSettings?.customReviews;
+  const cloudCommentsCount = storeSettings?.reviewsCommentsCount;
+  const cloudReactionsCount = storeSettings?.reviewsReactionsCount;
+  const cloudPostUrl = storeSettings?.fbReviewsPostUrl;
+
+  useEffect(() => {
+    setSettingsForm((prev) => ({
+      ...prev,
+      customReviews: cloudReviews ?? prev.customReviews,
+      reviewsCommentsCount: cloudCommentsCount ?? prev.reviewsCommentsCount,
+      reviewsReactionsCount: cloudReactionsCount ?? prev.reviewsReactionsCount,
+      fbReviewsPostUrl: cloudPostUrl ?? prev.fbReviewsPostUrl
+    }));
+  }, [cloudReviews, cloudCommentsCount, cloudReactionsCount, cloudPostUrl]);
 
   // Customer Reviews Management State
   const [newReviewForm, setNewReviewForm] = useState({
@@ -2110,6 +2126,56 @@ export default function AdminDashboard({
                   {fbSyncStatus.message}
                 </div>
               )}
+
+              {/* Direct Post Stats Controls (Likes & Comments Counter) */}
+              <div className="pt-3 mt-1 border-t border-slate-800/80 flex flex-wrap items-end gap-3">
+                <div>
+                  <label className="block text-[11px] font-bold text-rose-300 mb-1">❤️ ยอดถูกใจโพสต์ (Reactions)</label>
+                  <input
+                    type="number"
+                    min="0"
+                    value={settingsForm.reviewsReactionsCount ?? 3}
+                    onChange={(e) =>
+                      setSettingsForm({
+                        ...settingsForm,
+                        reviewsReactionsCount: Math.max(0, parseInt(e.target.value, 10) || 0)
+                      })
+                    }
+                    className="w-32 bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs sm:text-sm text-white font-mono focus:outline-none focus:border-rose-400"
+                  />
+                </div>
+                <div>
+                  <label className="block text-[11px] font-bold text-sky-300 mb-1">💬 ยอดความคิดเห็นรวม (Comments)</label>
+                  <input
+                    type="number"
+                    min="0"
+                    value={settingsForm.reviewsCommentsCount ?? (settingsForm.customReviews || []).length}
+                    onChange={(e) =>
+                      setSettingsForm({
+                        ...settingsForm,
+                        reviewsCommentsCount: Math.max(0, parseInt(e.target.value, 10) || 0)
+                      })
+                    }
+                    className="w-32 bg-slate-950 border border-slate-700 rounded-xl px-3 py-2 text-xs sm:text-sm text-white font-mono focus:outline-none focus:border-sky-400"
+                  />
+                </div>
+                <button
+                  type="button"
+                  onClick={() => {
+                    if (onUpdateStoreSettings) {
+                      onUpdateStoreSettings(settingsForm);
+                    }
+                    setStatsSavedFeedback('✓ บันทึกยอดไลค์และคอมเมนต์ลงเว็บแล้ว!');
+                    setTimeout(() => setStatsSavedFeedback(''), 3000);
+                  }}
+                  className="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-black text-xs shadow cursor-pointer"
+                >
+                  💾 บันทึกตัวเลขแสดงหน้าร้าน
+                </button>
+                {statsSavedFeedback && (
+                  <span className="text-xs font-bold text-emerald-400">{statsSavedFeedback}</span>
+                )}
+              </div>
             </div>
 
             {/* No-Facebook-API Review Sync Hub: 1-Click Chrome Bookmarklet & Paste Import ⭐ */}
