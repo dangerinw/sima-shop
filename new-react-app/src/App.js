@@ -960,6 +960,9 @@ function App() {
         if (terms.length > 0) {
           const allMatched = terms.every((term) => {
             if (fullCorpus.includes(term)) return true;
+            // Support pasted China listing badges with trailing Chinese status text (e.g. "AJ-9058异地令牌上")
+            const mixedCodeMatch = term.match(/^([a-z0-9_-]{4,})[\u4e00-\u9fa5]+$/i);
+            if (mixedCodeMatch && fullCorpus.includes(mixedCodeMatch[1])) return true;
             // Smart Gun & Skin Aliases
             if ((term === 'm4' || term === 'm416') && (fullCorpus.includes('m416') || fullCorpus.includes('หมูชมพู') || fullCorpus.includes('กลาเซีย') || fullCorpus.includes('ฟักทอง') || fullCorpus.includes('glacier'))) return true;
             if (term === 'aug' && (fullCorpus.includes('aug') || fullCorpus.includes('มิโนทอร์') || fullCorpus.includes('นีออน') || fullCorpus.includes('กระทิงทอง') || fullCorpus.includes('ระเบิดศึก') || fullCorpus.includes('minotaur'))) return true;

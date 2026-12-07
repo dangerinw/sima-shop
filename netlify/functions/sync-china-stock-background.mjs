@@ -32,19 +32,32 @@ export default async (req) => {
 
   console.log('[sync-china-stock-background] Starting full 3-shop China stock collection...');
 
-  const { accounts, sourceStats, elapsedMs } = await collectChinaStock({
+  const { accounts, sourceStats, totalTargetPages, totalFailedPages, elapsedMs } = await collectChinaStock({
     fetchAll: true,
-    concurrency: 20,
+    concurrency: 3,
+    batchDelayMs: 350,
     cnyRateThb,
     cnyRateVnd,
     markupTier1Percent,
     markupTier2Percent
   });
 
-  console.log('[sync-china-stock-background] Collected accounts:', accounts.length, 'in', Math.round(elapsedMs / 1000), 's', JSON.stringify(sourceStats));
+  console.log(
+    '[sync-china-stock-background] Collected accounts:',
+    accounts.length,
+    'failedPages:',
+    `${totalFailedPages}/${totalTargetPages}`,
+    'in',
+    Math.round(elapsedMs / 1000),
+    's',
+    JSON.stringify(sourceStats)
+  );
 
-  if (!Array.isArray(accounts) || accounts.length < 1000) {
-    console.error(`[sync-china-stock-background] Safety abort: collected only ${accounts?.length || 0} accounts (< 1000).`);
+  const failureRatio = totalTargetPages > 0 ? totalFailedPages / totalTargetPages : 1;
+  if (!Array.isArray(accounts) || accounts.length < 8000 || failureRatio > 0.15) {
+    console.error(
+      `[sync-china-stock-background] Safety abort: collected ${accounts?.length || 0} accounts (< 8000) or too many failed pages (${totalFailedPages}/${totalTargetPages}). Keeping existing inventory untouched.`
+    );
     return;
   }
 

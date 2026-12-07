@@ -484,7 +484,7 @@ function httpRequest(url, method, payload, customHeaders = {}, timeoutMs = 8000)
   });
 }
 
-async function fetchSourcePage(src, page, retries = 2) {
+async function fetchSourcePage(src, page, retries = 3) {
   for (let attempt = 0; attempt <= retries; attempt++) {
     try {
       const res = await httpRequest('https://fzht.xuxug.com/api/api/newShangpinList', 'POST', {
@@ -495,16 +495,22 @@ async function fetchSourcePage(src, page, retries = 2) {
         'Origin': src.origin,
         'Referer': `${src.origin}/`,
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
-      });
-      if (res.data?.data) {
-        return res.data.data;
+      }, 15000);
+      if (res.data?.data && Array.isArray(res.data.data.data)) {
+        return { ok: true, data: res.data.data };
       }
-    } catch (_) {}
-    if (attempt < retries) {
-      await new Promise(r => setTimeout(r, 400));
+      // fzht.xuxug.com returns HTTP 200 with empty body when burst rate-limited; back off smoothly
+      if (attempt < retries) {
+        await new Promise(r => setTimeout(r, 2500 * (attempt + 1)));
+        continue;
+      }
+    } catch (_) {
+      if (attempt < retries) {
+        await new Promise(r => setTimeout(r, 1000 * (attempt + 1)));
+      }
     }
   }
-  return {};
+  return { ok: false, data: {} };
 }
 
 function classifyRankAndSanitize(rawTitle, rawOriginal, uniqueCode, titleTh, titleEn) {
@@ -605,7 +611,8 @@ function classifyRankAndSanitize(rawTitle, rawOriginal, uniqueCode, titleTh, tit
 async function collectChinaStock(options = {}) {
   const fetchAll = options.fetchAll !== false;
   const maxPages = Number(options.pages || 9999);
-  const concurrency = Number(options.concurrency || 20);
+  const concurrency = Number(options.concurrency || 3);
+  const batchDelayMs = Number(options.batchDelayMs ?? 350);
   const preloaded = Array.isArray(options.preloaded) ? options.preloaded : [];
   const onProgress = typeof options.onProgress === 'function' ? options.onProgress : null;
   const startTime = Date.now();
@@ -618,96 +625,115 @@ async function collectChinaStock(options = {}) {
   });
 
   const sourceStats = [];
+  let totalTargetPagesAll = 0;
+  let totalFailedPagesAll = 0;
+
+  const ingestPageData = (src, pageData) => {
+    const items = pageData.data || [];
+    items.forEach((item) => {
+      const { cleanCode, rawOriginal } = cleanBianhao(item.bianhao || item.id);
+
+      let dedupKey = '';
+      if (item.img) {
+        const mImg = item.img.match(/([0-9a-zA-Z_-]+\.(png|jpg|jpeg|webp))/i);
+        if (mImg && !mImg[1].toLowerCase().startsWith('default')) {
+          dedupKey = 'IMG_' + mImg[1].toLowerCase();
+        }
+      }
+      if (!dedupKey) {
+        dedupKey = 'CODE_' + cleanCode.toUpperCase();
+      }
+
+      if (seenDedupKeys.has(dedupKey)) return;
+      seenDedupKeys.add(dedupKey);
+
+      let uniqueCode = cleanCode;
+      if (!uniqueCode.toLowerCase().startsWith(src.key.toLowerCase())) {
+        uniqueCode = `${src.key.toUpperCase()}-${uniqueCode}`;
+      }
+      const id = `CN-${uniqueCode}`;
+      if (accountMap.has(id)) return;
+
+      const rmbPrice = Number(item.shoujia || 0);
+      const priceInfo = calculateTieredPrice(rmbPrice, options);
+      if (priceInfo.priceTHB < 500) return;
+
+      const rawTitle = item.title || 'PUBG PC Steam Account';
+      const translatedTitleTh = translateToThai(rawTitle);
+      const translatedTitleEn = translateToEnglish(rawTitle);
+      const gunLevelTh = extractGunLevels(rawTitle);
+      const rankInfo = classifyRankAndSanitize(
+        rawTitle,
+        rawOriginal,
+        uniqueCode,
+        translatedTitleTh,
+        translatedTitleEn
+      );
+
+      accountMap.set(id, {
+        id,
+        rawId: item.id,
+        bianhao: uniqueCode,
+        rawBianhao: rawOriginal,
+        sourceShop: src.name,
+        sourceKey: src.key,
+        region: 'cn',
+        category: detectCategory(rawTitle),
+        title_th: rankInfo.title_th,
+        title_en: rankInfo.title_en,
+        rmbPrice,
+        priceTHB: priceInfo.priceTHB,
+        priceVND: priceInfo.priceVND,
+        originalPriceTHB: priceInfo.originalPriceTHB,
+        originalPriceVND: priceInfo.originalPriceVND,
+        markupAppliedPercent: priceInfo.activeMarkupPercent,
+        profitTHB: priceInfo.profitTHB,
+        tags: extractTags(rawTitle),
+        images: item.img ? [item.img] : [],
+        coverImg: item.img || '',
+        rank: rankInfo.rankTierTh,
+        rank_th: rankInfo.rankTierTh,
+        rank_en: rankInfo.rankTierEn,
+        playtime_th: rankInfo.playtime,
+        playtime_en: rankInfo.playtimeEn,
+        gunLevel_th: gunLevelTh,
+        isSold: false,
+        isHot: rmbPrice >= 5000 || rawTitle.includes('极品') || rawTitle.includes('柏林')
+      });
+    });
+  };
 
   for (const src of SOURCES) {
-    const firstPage = await fetchSourcePage(src, 1);
+    const firstResp = await fetchSourcePage(src, 1);
+    const firstPage = firstResp.data || {};
     const totalInMarket = firstPage.total || 0;
     const lastPageInMarket = firstPage.last_page || 1;
     const targetPages = fetchAll ? lastPageInMarket : Math.min(Math.ceil(maxPages / SOURCES.length), lastPageInMarket);
+    totalTargetPagesAll += targetPages;
 
-    sourceStats.push({ key: src.key, name: src.name, totalInMarket, targetPages });
+    const failedPages = [];
+    if (firstResp.ok) {
+      ingestPageData(src, firstPage);
+    } else {
+      failedPages.push(1);
+    }
 
-    for (let p = 1; p <= targetPages; p += concurrency) {
+    for (let p = 2; p <= targetPages; p += concurrency) {
       const batchPages = [];
       for (let offset = 0; offset < concurrency && (p + offset) <= targetPages; offset++) {
         batchPages.push(p + offset);
       }
 
-      const results = await Promise.all(batchPages.map(page => fetchSourcePage(src, page)));
+      const results = await Promise.all(
+        batchPages.map(async (page) => ({ page, res: await fetchSourcePage(src, page) }))
+      );
 
-      results.forEach((pageData) => {
-        const items = pageData.data || [];
-        items.forEach((item) => {
-          const { cleanCode, rawOriginal } = cleanBianhao(item.bianhao || item.id);
-
-          let dedupKey = '';
-          if (item.img) {
-            const mImg = item.img.match(/([0-9a-zA-Z_-]+\.(png|jpg|jpeg|webp))/i);
-            if (mImg && !mImg[1].toLowerCase().startsWith('default')) {
-              dedupKey = 'IMG_' + mImg[1].toLowerCase();
-            }
-          }
-          if (!dedupKey) {
-            dedupKey = 'CODE_' + cleanCode.toUpperCase();
-          }
-
-          if (seenDedupKeys.has(dedupKey)) return;
-          seenDedupKeys.add(dedupKey);
-
-          let uniqueCode = cleanCode;
-          if (!uniqueCode.toLowerCase().startsWith(src.key.toLowerCase())) {
-            uniqueCode = `${src.key.toUpperCase()}-${uniqueCode}`;
-          }
-          const id = `CN-${uniqueCode}`;
-          if (accountMap.has(id)) return;
-
-          const rmbPrice = Number(item.shoujia || 0);
-          const priceInfo = calculateTieredPrice(rmbPrice, options);
-          if (priceInfo.priceTHB < 500) return;
-
-          const rawTitle = item.title || 'PUBG PC Steam Account';
-          const translatedTitleTh = translateToThai(rawTitle);
-          const translatedTitleEn = translateToEnglish(rawTitle);
-          const gunLevelTh = extractGunLevels(rawTitle);
-          const rankInfo = classifyRankAndSanitize(
-            rawTitle,
-            rawOriginal,
-            uniqueCode,
-            translatedTitleTh,
-            translatedTitleEn
-          );
-
-          accountMap.set(id, {
-            id,
-            rawId: item.id,
-            bianhao: uniqueCode,
-            rawBianhao: rawOriginal,
-            sourceShop: src.name,
-            sourceKey: src.key,
-            region: 'cn',
-            category: detectCategory(rawTitle),
-            title_th: rankInfo.title_th,
-            title_en: rankInfo.title_en,
-            rmbPrice,
-            priceTHB: priceInfo.priceTHB,
-            priceVND: priceInfo.priceVND,
-            originalPriceTHB: priceInfo.originalPriceTHB,
-            originalPriceVND: priceInfo.originalPriceVND,
-            markupAppliedPercent: priceInfo.activeMarkupPercent,
-            profitTHB: priceInfo.profitTHB,
-            tags: extractTags(rawTitle),
-            images: item.img ? [item.img] : [],
-            coverImg: item.img || '',
-            rank: rankInfo.rankTierTh,
-            rank_th: rankInfo.rankTierTh,
-            rank_en: rankInfo.rankTierEn,
-            playtime_th: rankInfo.playtime,
-            playtime_en: rankInfo.playtimeEn,
-            gunLevel_th: gunLevelTh,
-            isSold: false,
-            isHot: rmbPrice >= 5000 || rawTitle.includes('极品') || rawTitle.includes('柏林')
-          });
-        });
+      results.forEach(({ page, res }) => {
+        if (res.ok) {
+          ingestPageData(src, res.data);
+        } else {
+          failedPages.push(page);
+        }
       });
 
       if (onProgress) {
@@ -716,12 +742,46 @@ async function collectChinaStock(options = {}) {
         const elapsedSec = Math.round((Date.now() - startTime) / 1000);
         onProgress({ src, p, endPage, targetPages, percent, totalCollected: accountMap.size, elapsedSec });
       }
+
+      if (batchDelayMs > 0 && p + concurrency <= targetPages) {
+        await new Promise((r) => setTimeout(r, batchDelayMs));
+      }
     }
+
+    // Second-pass recovery for any rate-limited pages using low concurrency (3)
+    let remainingFailed = [];
+    if (failedPages.length > 0) {
+      await new Promise((r) => setTimeout(r, 1200));
+      for (let i = 0; i < failedPages.length; i += 3) {
+        const slice = failedPages.slice(i, i + 3);
+        const retried = await Promise.all(
+          slice.map(async (page) => ({ page, res: await fetchSourcePage(src, page, 3) }))
+        );
+        retried.forEach(({ page, res }) => {
+          if (res.ok) {
+            ingestPageData(src, res.data);
+          } else {
+            remainingFailed.push(page);
+          }
+        });
+      }
+    }
+
+    totalFailedPagesAll += remainingFailed.length;
+    sourceStats.push({
+      key: src.key,
+      name: src.name,
+      totalInMarket,
+      targetPages,
+      failedPages: remainingFailed.length
+    });
   }
 
   return {
     accounts: Array.from(accountMap.values()),
     sourceStats,
+    totalTargetPages: totalTargetPagesAll,
+    totalFailedPages: totalFailedPagesAll,
     elapsedMs: Date.now() - startTime
   };
 }

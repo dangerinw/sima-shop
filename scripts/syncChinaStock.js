@@ -73,8 +73,9 @@ async function syncCycle() {
     }
   });
 
-  if (allAccounts.length < 1000) {
-    console.error(`⚠️ Safety Abort: กวาดได้เพียง ${allAccounts.length} ไอดี (ต่ำกว่าเกณฑ์ขั้นต่ำ 1,000 ไอดี) จึงไม่เขียนทับไฟล์สต็อกเดิม`);
+  const minSafeCount = fetchAll ? 8000 : 500;
+  if (allAccounts.length < minSafeCount) {
+    console.error(`⚠️ Safety Abort: กวาดได้เพียง ${allAccounts.length} ไอดี (ต่ำกว่าเกณฑ์ขั้นต่ำ ${minSafeCount.toLocaleString()} ไอดี) จึงไม่เขียนทับไฟล์สต็อกเดิม`);
     process.exitCode = 1;
     return allAccounts.length;
   }
