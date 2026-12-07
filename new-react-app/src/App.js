@@ -25,7 +25,7 @@ import { translations } from './data/translations';
 import { getStoredSettings, saveStoredSettings } from './data/defaultSettings';
 import { dbService } from './services/dbService';
 import { getNumericPrice } from './utils/currency';
-import { isSkinMatchingAccount } from './utils/pubgSkinMatcher';
+import { isSkinWithLevelMatchingAccount } from './utils/pubgSkinMatcher';
 import { WEAPON_MAP, isWeaponMatchingAccount } from './data/pubgWeapons';
 
 // Cross-shop deduplication key helper for Chinese accounts
@@ -103,8 +103,9 @@ function App() {
     }
   };
 
-  // Item Image Filter States ⭐ (Noctis-style filter)
+  // Item Image Filter States ⭐ (Noctis-style filter + per-character level filter)
   const [selectedItemIds, setSelectedItemIds] = useState([]);
+  const [selectedCharacterLevels, setSelectedCharacterLevels] = useState({});
   const [isItemFilterOpen, setIsItemFilterOpen] = useState(false);
 
   // Base Weapons Filter States ⭐ (AUG, ACE32, M24, Dragunov, etc.)
@@ -935,10 +936,10 @@ function App() {
         }
       }
 
-      // 5. Item image / skin filter ⭐ (Noctis-style filter with Smart Fuzzy Alias Matcher)
+      // 5. Item image / skin + character level filter ⭐ (Noctis-style filter with Smart Fuzzy Alias Matcher)
       if (selectedFilterItems.length > 0) {
         const matchEveryItem = selectedFilterItems.every((selItem) => {
-          return isSkinMatchingAccount(selItem, item);
+          return isSkinWithLevelMatchingAccount(selItem, selectedCharacterLevels[selItem.id], item);
         });
         if (!matchEveryItem) return false;
       }
@@ -1009,7 +1010,7 @@ function App() {
       }
       return a.id === b.id ? 0 : (b.id > a.id ? 1 : -1);
     });
-  }, [accounts, soldIdsSet, activeCategory, packageSubFilter, activeRegion, selectedTags, searchQuery, sortBy, currency, selectedFilterItems, selectedWeaponIds, weaponMatchMode, priceRange, storeSettings?.chinaCnyRateThb]);
+  }, [accounts, soldIdsSet, activeCategory, packageSubFilter, activeRegion, selectedTags, searchQuery, sortBy, currency, selectedFilterItems, selectedCharacterLevels, selectedWeaponIds, weaponMatchMode, priceRange, storeSettings?.chinaCnyRateThb]);
 
   // Storefront Pagination Calculations
   const totalPages = Math.max(1, Math.ceil(filteredAccounts.length / pageSize));
@@ -1046,6 +1047,7 @@ function App() {
     setSearchQuery('');
     setSortBy('newest');
     setSelectedItemIds([]);
+    setSelectedCharacterLevels({});
   };
 
   // Inventory Management Handlers
@@ -1345,8 +1347,20 @@ function App() {
         totalAccountsCount={accounts.filter((a) => !a.isSold && !soldIdsSet.has(a.id) && (activeRegion === 'all' || a.region === activeRegion)).length}
         onOpenItemFilter={() => setIsItemFilterOpen(true)}
         selectedItemIds={selectedItemIds}
-        onRemoveSelectedItem={(id) => setSelectedItemIds((prev) => prev.filter((i) => i !== id))}
-        onClearItemFilter={() => setSelectedItemIds([])}
+        selectedCharacterLevels={selectedCharacterLevels}
+        onRemoveSelectedItem={(id) => {
+          setSelectedItemIds((prev) => prev.filter((i) => i !== id));
+          setSelectedCharacterLevels((prev) => {
+            if (!prev[id]) return prev;
+            const next = { ...prev };
+            delete next[id];
+            return next;
+          });
+        }}
+        onClearItemFilter={() => {
+          setSelectedItemIds([]);
+          setSelectedCharacterLevels({});
+        }}
         selectedWeaponIds={selectedWeaponIds}
         onToggleWeapon={handleToggleWeapon}
         onClearWeapons={handleClearWeapons}
@@ -1483,6 +1497,11 @@ function App() {
         selectedItemIds={selectedItemIds}
         onApplyFilter={(ids) => {
           setSelectedItemIds(ids);
+          setCurrentPage(1);
+        }}
+        selectedCharacterLevels={selectedCharacterLevels}
+        onApplyCharacterLevels={(levels) => {
+          setSelectedCharacterLevels(levels || {});
           setCurrentPage(1);
         }}
         selectedWeaponIds={selectedWeaponIds}

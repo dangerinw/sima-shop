@@ -56,6 +56,7 @@ export default function FilterToolbar({
   totalAccountsCount,
   onOpenItemFilter,
   selectedItemIds = [],
+  selectedCharacterLevels = {},
   onRemoveSelectedItem,
   onClearItemFilter,
   selectedWeaponIds = [],
@@ -541,29 +542,37 @@ export default function FilterToolbar({
               <span>{lang === 'th' ? 'ไอเทมที่เลือกกรอง:' : 'Selected Items:'}</span>
             </span>
 
-            {selectedItems.map((it) => (
-              <span
-                key={it.id}
-                className="inline-flex items-center gap-1.5 pl-1.5 pr-2 py-1 rounded-xl bg-amber-500/15 border border-amber-500/50 text-amber-300 text-xs font-bold shadow-sm"
-              >
-                {it.localIcon && (
-                  <img
-                    src={it.localIcon}
-                    alt={it.name}
-                    className="w-5 h-5 object-contain"
-                  />
-                )}
-                <span>{lang === 'th' && it.thaiName ? it.thaiName : it.name}</span>
-                <button
-                  type="button"
-                  onClick={() => onRemoveSelectedItem && onRemoveSelectedItem(it.id)}
-                  className="w-4 h-4 rounded-full bg-slate-800 hover:bg-rose-600 text-slate-300 hover:text-white flex items-center justify-center text-[10px] transition-colors ml-0.5 cursor-pointer"
-                  title="ลบตัวกรองไอเทมนี้"
+            {selectedItems.map((it) => {
+              const charLv = selectedCharacterLevels?.[it.id];
+              return (
+                <span
+                  key={it.id}
+                  className="inline-flex items-center gap-1.5 pl-1.5 pr-2 py-1 rounded-xl bg-amber-500/15 border border-amber-500/50 text-amber-300 text-xs font-bold shadow-sm"
                 >
-                  ✕
-                </button>
-              </span>
-            ))}
+                  {it.localIcon && (
+                    <img
+                      src={it.localIcon}
+                      alt={it.name}
+                      className="w-5 h-5 object-contain"
+                    />
+                  )}
+                  <span>{lang === 'th' && it.thaiName ? it.thaiName : it.name}</span>
+                  {charLv && (
+                    <span className="px-1.5 py-0.2 rounded bg-purple-500/30 border border-purple-400/60 text-purple-200 text-[10px] font-black font-mono">
+                      Lv.{charLv}
+                    </span>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => onRemoveSelectedItem && onRemoveSelectedItem(it.id)}
+                    className="w-4 h-4 rounded-full bg-slate-800 hover:bg-rose-600 text-slate-300 hover:text-white flex items-center justify-center text-[10px] transition-colors ml-0.5 cursor-pointer"
+                    title="ลบตัวกรองไอเทมนี้"
+                  >
+                    ✕
+                  </button>
+                </span>
+              );
+            })}
 
             <button
               type="button"

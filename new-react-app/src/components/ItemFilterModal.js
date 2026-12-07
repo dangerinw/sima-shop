@@ -5,13 +5,20 @@ import {
   WEAPON_CATEGORIES,
   isWeaponMatchingAccount
 } from '../data/pubgWeapons';
-import { isSkinMatchingAccount } from '../utils/pubgSkinMatcher';
+import {
+  isSkinWithLevelMatchingAccount,
+  UPGRADEABLE_CHARACTERS,
+  getUpgradeableCharacterConfig,
+  extractAccountCharacterLevels
+} from '../utils/pubgSkinMatcher';
 
 export default function ItemFilterModal({
   isOpen,
   onClose,
   selectedItemIds = [],
   onApplyFilter,
+  selectedCharacterLevels = {},
+  onApplyCharacterLevels,
   selectedWeaponIds = [],
   onApplyWeapons,
   weaponMatchMode = 'and',
@@ -29,6 +36,7 @@ export default function ItemFilterModal({
 
   // Skins Filter Local State
   const [selectedIds, setSelectedIds] = useState(selectedItemIds || []);
+  const [localCharLevels, setLocalCharLevels] = useState(selectedCharacterLevels || {});
   const [activeCategoryId, setActiveCategoryId] = useState('all');
 
   // Shared Search Query
@@ -39,6 +47,7 @@ export default function ItemFilterModal({
     if (isOpen) {
       setSelectedWIds(selectedWeaponIds || []);
       setSelectedIds(selectedItemIds || []);
+      setLocalCharLevels(selectedCharacterLevels || {});
       setLocalMatchMode(weaponMatchMode || 'and');
       setSearchQuery('');
       // If user had selected skins but no weapons, open skins tab; otherwise default to weapons
@@ -48,7 +57,7 @@ export default function ItemFilterModal({
         setFilterMode('weapons');
       }
     }
-  }, [isOpen, selectedItemIds, selectedWeaponIds, weaponMatchMode]);
+  }, [isOpen, selectedItemIds, selectedCharacterLevels, selectedWeaponIds, weaponMatchMode]);
 
   // Handle ESC key
   useEffect(() => {
@@ -87,6 +96,39 @@ export default function ItemFilterModal({
     });
     return counts;
   }, [accounts]);
+
+  // Pre-calculate live per-character & per-level match counts for upgradeable Contender characters
+  const characterMatchStats = useMemo(() => {
+    const stats = {};
+    const skinById = new Map(allSkinItems.map((it) => [it.id, it]));
+    const charEntries = Object.values(UPGRADEABLE_CHARACTERS).map((cfg) => ({
+      cfg,
+      filterObj: skinById.get(cfg.id)
+    }));
+
+    charEntries.forEach(({ cfg }) => {
+      stats[cfg.id] = { any: 0, byLevel: {} };
+      cfg.levels.forEach((lv) => {
+        stats[cfg.id].byLevel[lv] = 0;
+      });
+    });
+
+    accounts.forEach((acc) => {
+      charEntries.forEach(({ cfg, filterObj }) => {
+        if (filterObj && isSkinWithLevelMatchingAccount(filterObj, null, acc)) {
+          stats[cfg.id].any += 1;
+          const foundLvs = extractAccountCharacterLevels(acc, cfg.id);
+          foundLvs.forEach((lv) => {
+            if (stats[cfg.id].byLevel[lv] !== undefined) {
+              stats[cfg.id].byLevel[lv] += 1;
+            }
+          });
+        }
+      });
+    });
+
+    return stats;
+  }, [accounts, allSkinItems]);
 
   // Filtered Weapons list based on active category and search
   const displayedWeapons = useMemo(() => {
@@ -143,16 +185,38 @@ export default function ItemFilterModal({
   const handleToggleSkin = (itemId) => {
     setSelectedIds((prev) => {
       if (prev.includes(itemId)) {
+        setLocalCharLevels((lvPrev) => {
+          if (!lvPrev[itemId]) return lvPrev;
+          const next = { ...lvPrev };
+          delete next[itemId];
+          return next;
+        });
         return prev.filter((id) => id !== itemId);
       }
       return [...prev, itemId];
     });
   };
 
-  // Clear all selections (both weapons and skins)
+  // Select specific level for an upgradeable Contender character (e.g., Dorian Lv.5, Hanna Lv.4)
+  const handleSelectCharacterLevel = (e, itemId, levelVal) => {
+    e.stopPropagation();
+    setSelectedIds((prev) => (prev.includes(itemId) ? prev : [...prev, itemId]));
+    setLocalCharLevels((prev) => {
+      const next = { ...prev };
+      if (!levelVal || prev[itemId] === levelVal) {
+        delete next[itemId];
+      } else {
+        next[itemId] = levelVal;
+      }
+      return next;
+    });
+  };
+
+  // Clear all selections (weapons, skins, and character levels)
   const handleClearAll = () => {
     setSelectedWIds([]);
     setSelectedIds([]);
+    setLocalCharLevels({});
   };
 
   // Confirm and Apply Filters
@@ -162,6 +226,9 @@ export default function ItemFilterModal({
     }
     if (onSetWeaponMatchMode) {
       onSetWeaponMatchMode(localMatchMode);
+    }
+    if (onApplyCharacterLevels) {
+      onApplyCharacterLevels(localCharLevels);
     }
     if (onApplyFilter) {
       onApplyFilter(selectedIds);
@@ -199,15 +266,17 @@ export default function ItemFilterModal({
         }
       }
 
-      // 2. Skin check (if any specific skins selected)
+      // 2. Skin + Character Level check (if any specific skins/characters selected)
       if (selectedIds.length > 0) {
-        const skinMatches = selectedSkins.every((skin) => isSkinMatchingAccount(skin, acc));
+        const skinMatches = selectedSkins.every((skin) =>
+          isSkinWithLevelMatchingAccount(skin, localCharLevels[skin.id], acc)
+        );
         if (!skinMatches) return false;
       }
 
       return true;
     }).length;
-  }, [selectedWIds, selectedWeapons, localMatchMode, selectedIds, selectedSkins, accounts]);
+  }, [selectedWIds, selectedWeapons, localMatchMode, selectedIds, selectedSkins, localCharLevels, accounts]);
 
   if (!isOpen) return null;
 
@@ -610,12 +679,27 @@ export default function ItemFilterModal({
                   {displayedSkins.map((item) => {
                     const isSelected = selectedIds.includes(item.id);
                     const imgSrc = item.localIcon || item.iconUrl;
+                    const charCfg = getUpgradeableCharacterConfig(item.id);
+                    const activeCharLv = localCharLevels[item.id] || null;
+                    const charStats = charCfg ? characterMatchStats[item.id] : null;
+                    const displayCount = charCfg
+                      ? activeCharLv
+                        ? charStats?.byLevel?.[activeCharLv] || 0
+                        : charStats?.any || 0
+                      : item.matchCount || 0;
 
                     return (
-                      <button
+                      <div
                         key={item.id}
-                        type="button"
+                        role="button"
+                        tabIndex={0}
                         onClick={() => handleToggleSkin(item.id)}
+                        onKeyDown={(e) => {
+                          if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            handleToggleSkin(item.id);
+                          }
+                        }}
                         className={`group relative flex flex-col items-center justify-between p-3 rounded-2xl border text-center transition-all cursor-pointer overflow-hidden ${
                           isSelected
                             ? 'bg-amber-500/15 border-amber-400 text-white shadow-[0_0_16px_rgba(245,158,11,0.3)] ring-2 ring-amber-400/60 scale-[1.02]'
@@ -631,7 +715,7 @@ export default function ItemFilterModal({
                         <div className="w-full flex items-center justify-between gap-1 z-10 mb-1">
                           {/* Match Count Badge */}
                           <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-black/60 text-amber-400 border border-amber-500/30">
-                            {item.matchCount ? `${item.matchCount.toLocaleString()} ไอดี` : 'แรร์'}
+                            {displayCount > 0 ? `${displayCount.toLocaleString()} ไอดี` : 'แรร์'}
                           </span>
 
                           {/* Selection Checkmark */}
@@ -669,14 +753,66 @@ export default function ItemFilterModal({
 
                         {/* Item Name */}
                         <div className="w-full z-10 mt-1">
-                          <div className="text-xs font-bold text-white line-clamp-1 group-hover:text-amber-300 transition-colors">
-                            {lang === 'th' && item.thaiName ? item.thaiName : item.name}
+                          <div className="text-xs font-bold text-white line-clamp-1 group-hover:text-amber-300 transition-colors flex items-center justify-center gap-1">
+                            <span>{lang === 'th' && item.thaiName ? item.thaiName : item.name}</span>
+                            {activeCharLv && (
+                              <span className="px-1.5 py-0.2 rounded bg-purple-500/30 border border-purple-400/60 text-purple-200 text-[10px] font-black">
+                                Lv.{activeCharLv}
+                              </span>
+                            )}
                           </div>
                           <div className="text-[10px] text-slate-400 line-clamp-1 font-mono mt-0.5">
                             {item.name}
                           </div>
                         </div>
-                      </button>
+
+                        {/* Per-Character Level Filter Pills (Contender Upgradeable Characters) ⭐ */}
+                        {charCfg && (
+                          <div
+                            className="w-full z-20 mt-2 pt-2 border-t border-slate-800/90 space-y-1"
+                            onClick={(e) => e.stopPropagation()}
+                          >
+                            <div className="text-[9px] font-bold text-purple-300/90 uppercase tracking-wider">
+                              {lang === 'th' ? 'เลือกเลเวลตัวละคร' : 'Character Level'}
+                            </div>
+                            <div className="flex flex-wrap items-center justify-center gap-1">
+                              <button
+                                type="button"
+                                onClick={(e) => handleSelectCharacterLevel(e, item.id, null)}
+                                className={`px-1.5 py-0.5 rounded text-[9px] font-bold border transition-all cursor-pointer ${
+                                  isSelected && !activeCharLv
+                                    ? 'bg-amber-400 text-black border-amber-300 shadow'
+                                    : 'bg-slate-900/90 text-slate-300 border-slate-700 hover:border-slate-500'
+                                }`}
+                                title={lang === 'th' ? 'ทุกระดับ (ทั้งหมด)' : 'All levels'}
+                              >
+                                {lang === 'th' ? 'ทั้งหมด' : 'All'}
+                              </button>
+                              {charCfg.levels.map((lv) => {
+                                const lvCnt = charStats?.byLevel?.[lv] || 0;
+                                const isLvActive = activeCharLv === lv;
+                                return (
+                                  <button
+                                    key={lv}
+                                    type="button"
+                                    onClick={(e) => handleSelectCharacterLevel(e, item.id, lv)}
+                                    className={`px-1.5 py-0.5 rounded text-[9px] font-mono font-black border transition-all cursor-pointer ${
+                                      isLvActive
+                                        ? 'bg-purple-500 text-white border-purple-300 shadow shadow-purple-500/40 scale-105'
+                                        : lvCnt > 0
+                                        ? 'bg-slate-900/90 text-slate-200 border-slate-700 hover:border-purple-400/70 hover:text-purple-200'
+                                        : 'bg-slate-950/70 text-slate-500 border-slate-800/80 opacity-60 hover:opacity-100'
+                                    }`}
+                                    title={`${charCfg.name} Lv.${lv} (${lvCnt.toLocaleString()} ${lang === 'th' ? 'ไอดี' : 'accounts'})`}
+                                  >
+                                    Lv.{lv}
+                                  </button>
+                                );
+                              })}
+                            </div>
+                          </div>
+                        )}
+                      </div>
                     );
                   })}
                 </div>
@@ -716,6 +852,14 @@ export default function ItemFilterModal({
                 {selectedIds.length > 0 && (
                   <strong className="text-purple-400 font-bold mr-1.5">
                     {selectedIds.length} {lang === 'th' ? 'สกิน' : 'skins'}
+                    {Object.keys(localCharLevels).length > 0 && (
+                      <span className="ml-1 text-purple-300 font-mono text-[11px]">
+                        ({selectedSkins
+                          .filter((s) => localCharLevels[s.id])
+                          .map((s) => `${s.name} Lv.${localCharLevels[s.id]}`)
+                          .join(', ')})
+                      </span>
+                    )}
                   </strong>
                 )}
                 <span>(พบ <strong className="text-emerald-400 font-bold mx-0.5">{matchingAccountsCount.toLocaleString()}</strong> ไอดีที่ตรงเงื่อนไข)</span>

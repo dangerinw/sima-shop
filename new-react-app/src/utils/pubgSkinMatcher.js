@@ -328,6 +328,99 @@ export const matchSkinsFromText = (text, catalog = ALL_FILTER_SKINS) => {
   return matchedItems;
 };
 
+// Upgradeable Contender Characters (Character / Hair) with per-character Lv.1 - Lv.5/6 matching
+export const UPGRADEABLE_CHARACTERS = {
+  '7bd5fedb-f120-411b-a9e8-2a15f0f86357': {
+    id: '7bd5fedb-f120-411b-a9e8-2a15f0f86357',
+    name: 'Dorian',
+    levels: [1, 2, 3, 4, 5],
+    pattern: 'โดเรียน|\\bdorian\\b|多利安'
+  },
+  '33f48865-658e-4ecc-b531-a179440c3878': {
+    id: '33f48865-658e-4ecc-b531-a179440c3878',
+    name: 'Hanna',
+    levels: [1, 2, 3, 4, 5],
+    pattern: 'ฮันน่า|\\bhanna\\b|瀚娜'
+  },
+  'f39eb62e-7481-4fe5-8f0a-96230ee0b268': {
+    id: 'f39eb62e-7481-4fe5-8f0a-96230ee0b268',
+    name: 'EVE',
+    levels: [1, 2, 3, 4, 5, 6],
+    pattern: 'อีฟ|\\beve\\b|伊芙'
+  },
+  '193ec53b-9825-4309-a3fb-13204f63f3a4': {
+    id: '193ec53b-9825-4309-a3fb-13204f63f3a4',
+    name: 'Glasya',
+    levels: [1, 2, 3, 4, 5],
+    pattern: '\\bglasya\\b|กลาเซียตัวละคร|格拉西亚'
+  }
+};
+
+export const getUpgradeableCharacterConfig = (itemId) =>
+  UPGRADEABLE_CHARACTERS[itemId] || null;
+
+const buildAccountCorpusText = (account) => {
+  if (!account) return '';
+  return [
+    account.title,
+    account.title_th,
+    account.title_en,
+    account.gunLevel,
+    account.gunLevel_th,
+    account.gunLevel_en,
+    account.details,
+    account.details_th,
+    account.details_en,
+    account.subtitle,
+    account.subtitle_th,
+    account.subtitle_en,
+    (account.tags || []).join(' ')
+  ]
+    .filter(Boolean)
+    .join(' ');
+};
+
+export const extractAccountCharacterLevels = (account, characterId) => {
+  const cfg = getUpgradeableCharacterConfig(characterId);
+  const foundLevels = new Set();
+  if (!cfg || !account) return foundLevels;
+
+  const corpus = buildAccountCorpusText(account);
+  if (!corpus) return foundLevels;
+
+  const lvRe = new RegExp(
+    `(?:\\bLv\\.?\\s*([1-6])\\s+|([1-6])\\s*级\\s*)(?:${cfg.pattern})|(?:${cfg.pattern})\\s*(?:[\\(（]\\s*Lv\\.?\\s*([1-6])\\s*[\\)）]|\\bLv\\.?\\s*([1-6])\\s*(?=$|[|,;/\\n+]|\\bLv\\.?\\s*\\d))`,
+    'gi'
+  );
+
+  let match;
+  while ((match = lvRe.exec(corpus)) !== null) {
+    const lv = Number(match[1] || match[2] || match[3] || match[4] || 0);
+    if (lv >= 1 && lv <= 6) {
+      foundLevels.add(lv);
+    }
+  }
+  return foundLevels;
+};
+
+export const isCharacterLevelMatchingAccount = (characterId, targetLevel, account) => {
+  const cfg = getUpgradeableCharacterConfig(characterId);
+  if (!cfg || !account) return false;
+
+  const corpus = buildAccountCorpusText(account);
+  if (!corpus) return false;
+
+  const charRe = new RegExp(`(?:${cfg.pattern})`, 'i');
+  if (!charRe.test(corpus)) return false;
+
+  if (!targetLevel || targetLevel === 'all') return true;
+  const lvNum = Number(targetLevel);
+  if (!lvNum) return true;
+
+  const levels = extractAccountCharacterLevels(account, characterId);
+  return levels.has(lvNum);
+};
+
 /**
  * Storefront Filter Helper:
  * Determines if a selected Noctis Filter skin matches a given account.
@@ -344,22 +437,15 @@ export const isSkinMatchingAccount = (filterItem, account) => {
     return true;
   }
 
+  // Upgradeable Contender Characters use word-bounded matching (prevents "eve" matching "level")
+  const charCfg = getUpgradeableCharacterConfig(filterItem.id);
+  if (charCfg) {
+    const rawCorpus = buildAccountCorpusText(account);
+    return new RegExp(`(?:${charCfg.pattern})`, 'i').test(rawCorpus);
+  }
+
   // 2. Check full corpus of the account
-  const fullCorpus = [
-    account.title,
-    account.title_th,
-    account.title_en,
-    account.gunLevel,
-    account.gunLevel_th,
-    account.gunLevel_en,
-    account.details,
-    account.details_th,
-    account.details_en,
-    account.subtitle,
-    account.subtitle_th,
-    account.subtitle_en,
-    (account.tags || []).join(' ')
-  ].filter(Boolean).join(' ').toLowerCase();
+  const fullCorpus = buildAccountCorpusText(account).toLowerCase();
 
   // Direct catalog keywords
   const keywords = [
@@ -384,4 +470,12 @@ export const isSkinMatchingAccount = (filterItem, account) => {
   }
 
   return false;
+};
+
+export const isSkinWithLevelMatchingAccount = (filterItem, characterLevel, account) => {
+  if (!isSkinMatchingAccount(filterItem, account)) return false;
+  if (characterLevel && getUpgradeableCharacterConfig(filterItem.id)) {
+    return isCharacterLevelMatchingAccount(filterItem.id, characterLevel, account);
+  }
+  return true;
 };
