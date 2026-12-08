@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="docs/images/github-banner.png" alt="PUBG SIAM Full-Stack E-Commerce Platform" width="100%" />
+<a href="https://pubgsiam.shop/" target="_blank">
+  <img src="docs/images/github-banner.png" alt="PUBG SIAM Full-Stack E-Commerce Platform" width="100%" />
+</a>
 
 # PUBG SIAM — Full-Stack Digital Marketplace & Automation Platform
 
