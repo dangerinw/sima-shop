@@ -372,10 +372,13 @@ function detectCategory(title = '') {
 
 function extractTags(title = '') {
   const tags = ['ChineseServer', 'OriginalMail'];
+  const isNotPlus = /带初始|初始|免费版|不可排|不能排|未排位|未满80|未到80|未开通plus|\bf2p\b/i.test(title);
   if (title.includes('升级武器') || title.includes('满级') || title.includes('火麒麟') || title.includes('美杜莎')) tags.push('Progressive');
   if (title.includes('柏林') || title.includes('东南亚') || title.includes('金手指') || title.includes('尼尔') || title.includes('女团')) tags.push('RareSkins');
   if (title.includes('跑车') || title.includes('车')) tags.push('Supercars');
-  if (title.includes('排位') || title.includes('阶段')) tags.push('RankReady');
+  if (!isNotPlus && (/[2-5]阶段|[二三四五]阶段|排位|能否排位|已开plus/i.test(title))) {
+    tags.push('RankReady');
+  }
   if (title.includes('极品') || title.includes('柏林')) tags.push('HotDeal');
   return Array.from(new Set(tags));
 }
@@ -536,10 +539,10 @@ function classifyRankAndSanitize(rawTitle, rawOriginal, uniqueCode, titleTh, tit
     fullCheck.includes('未满80') ||
     fullCheck.includes('未到80');
 
-  let rankTierTh = 'แรงค์ Tier 3 (Rank Ready Plus)';
-  let rankTierEn = 'Tier 3 (Rank Ready Plus)';
-  let playtime = '800+ ชม.';
-  let playtimeEn = '800+ hrs';
+  let rankTierTh = 'เช็กสถานะแรงค์ & Plus ในรูปเกม';
+  let rankTierEn = 'Check Rank & Plus in Screenshots';
+  let playtime = 'เช็กในรูปเกม';
+  let playtimeEn = 'Check in-game';
   let sanitizedTitleTh = titleTh;
   let sanitizedTitleEn = titleEn;
 
@@ -586,12 +589,30 @@ function classifyRankAndSanitize(rawTitle, rawOriginal, uniqueCode, titleTh, tit
       rankTierEn = 'Tier 4 (Rank Ready Plus)';
       playtime = '1,000+ ชม.';
       playtimeEn = '1,000+ hrs';
+    } else if (rawTitle.includes('3阶段') || rawTitle.includes('三阶段')) {
+      rankTierTh = 'แรงค์ Tier 3 (Rank Ready Plus)';
+      rankTierEn = 'Tier 3 (Rank Ready Plus)';
+      playtime = '800+ ชม.';
+      playtimeEn = '800+ hrs';
     } else if (rawTitle.includes('2阶段') || rawTitle.includes('二阶段')) {
       rankTierTh = 'แรงค์ Tier 2 (Rank Ready Plus)';
       rankTierEn = 'Tier 2 (Rank Ready Plus)';
+      playtime = '400+ ชม.';
+      playtimeEn = '400+ hrs';
     } else if (rawTitle.includes('1阶段') || rawTitle.includes('一阶段')) {
-      rankTierTh = 'แรงค์ Tier 1 (Rank Ready Plus)';
-      rankTierEn = 'Tier 1 (Rank Ready Plus)';
+      rankTierTh = rawTitle.includes('排位')
+        ? 'แรงค์ Tier 1 (Rank Ready Plus)'
+        : 'Survival Tier 1 (เช็กเวล 80 / Plus ในรูปเกม)';
+      rankTierEn = rawTitle.includes('排位')
+        ? 'Tier 1 (Rank Ready Plus)'
+        : 'Survival Tier 1 (Check Lv.80 / Plus in Screenshots)';
+      playtime = 'เช็กในรูปเกม';
+      playtimeEn = 'Check in-game';
+    } else if (rawTitle.includes('排位') || rawTitle.includes('能否排位')) {
+      rankTierTh = 'พร้อมลงแรงค์ (Rank Ready Plus)';
+      rankTierEn = 'Rank Ready (Plus)';
+      playtime = 'ปลดแรงค์แล้ว';
+      playtimeEn = 'Rank Ready';
     }
   }
 

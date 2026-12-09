@@ -140,6 +140,7 @@ export default function AccountModal({
   const [coverImg, setCoverImg] = useState('');
   const [confirmedSoldOut, setConfirmedSoldOut] = useState(false);
   const [liveRawId, setLiveRawId] = useState(null);
+  const [liveSpecs, setLiveSpecs] = useState(null);
   const onMarkSoldRef = useRef(onMarkSold);
   useEffect(() => {
     onMarkSoldRef.current = onMarkSold;
@@ -185,6 +186,7 @@ export default function AccountModal({
     setLightboxZoom('fit');
     setConfirmedSoldOut(false);
     setLiveRawId(null);
+    setLiveSpecs(account.liveSpecs || null);
 
     const cacheKey = getCacheKey(account);
     const cached = clientDetailCache.get(cacheKey);
@@ -193,6 +195,9 @@ export default function AccountModal({
     }
     if (cached?.rawId) {
       setLiveRawId(cached.rawId);
+    }
+    if (cached?.specs) {
+      setLiveSpecs(cached.specs);
     }
 
     const initialCover = cached?.coverImg || account.coverImg || account.images?.[0] || '';
@@ -238,6 +243,10 @@ export default function AccountModal({
               setLiveRawId(data.rawId);
               account.rawId = data.rawId;
             }
+            if (data.specs) {
+              setLiveSpecs(data.specs);
+              account.liveSpecs = data.specs;
+            }
             if (data.coverImg && !initialCover) {
               setCoverImg(data.coverImg);
               account.coverImg = data.coverImg;
@@ -245,10 +254,10 @@ export default function AccountModal({
             if (data.detailImages && data.detailImages.length > 0) {
               setDetailImages(data.detailImages);
               account.detailImages = data.detailImages;
-              clientDetailCache.set(cacheKey, { rawId: data.rawId, coverImg: data.coverImg || initialCover, detailImages: data.detailImages });
+              clientDetailCache.set(cacheKey, { rawId: data.rawId, specs: data.specs, coverImg: data.coverImg || initialCover, detailImages: data.detailImages });
               setActiveTab('detail');
             } else {
-              clientDetailCache.set(cacheKey, { rawId: data.rawId, coverImg: initialCover, detailImages: [] });
+              clientDetailCache.set(cacheKey, { rawId: data.rawId, specs: data.specs, coverImg: initialCover, detailImages: [] });
               setActiveTab('cover');
             }
           } else {
@@ -293,9 +302,13 @@ export default function AccountModal({
             setLiveRawId(data.rawId);
             account.rawId = data.rawId;
           }
+          if (data.specs) {
+            setLiveSpecs(data.specs);
+            account.liveSpecs = data.specs;
+          }
           setDetailImages(data.detailImages);
           account.detailImages = data.detailImages;
-          clientDetailCache.set(cacheKey, { rawId: data.rawId, coverImg: data.coverImg || coverImg, detailImages: data.detailImages });
+          clientDetailCache.set(cacheKey, { rawId: data.rawId, specs: data.specs, coverImg: data.coverImg || coverImg, detailImages: data.detailImages });
           setActiveTab('detail');
         } else {
           setActiveTab('cover');
@@ -914,8 +927,21 @@ export default function AccountModal({
                 </div>
                 {(() => {
                   const rankStr = String(account.rank || '');
-                  const isStarter = rankStr.includes('ไม่ถึงเวล 80') || rankStr.includes('ยังลงแรงค์ไม่ได้') || rankStr.includes('ไอดีเริ่มต้น') || rankStr.includes('ยังไม่ปลด Plus') || rankStr.includes('F2P');
+                  const paiweiRaw = String(liveSpecs?.shifoupaiwei ?? '').trim();
+                  const liveNotPlus = paiweiRaw === '否' || paiweiRaw === '0' || paiweiRaw === '否/不可排位' || paiweiRaw.includes('不可');
+                  const liveIsPlus = paiweiRaw === '是' || paiweiRaw === '1' || paiweiRaw === '可排位';
+
+                  const isStarter = liveNotPlus || (
+                    !liveIsPlus && (
+                      rankStr.includes('ไม่ถึงเวล 80') ||
+                      rankStr.includes('ยังลงแรงค์ไม่ได้') ||
+                      rankStr.includes('ไอดีเริ่มต้น') ||
+                      rankStr.includes('ยังไม่ปลด Plus') ||
+                      rankStr.includes('F2P')
+                    )
+                  );
                   if (isStarter) {
+                    const displayRank = liveNotPlus ? 'ยังไม่ปลด Plus (ลงแรงค์ไม่ได้)' : rank;
                     return (
                       <div className="p-3 rounded-xl border bg-sky-950/30 border-sky-500/40">
                         <span className="text-[10px] text-slate-400 block font-semibold flex items-center justify-between">
@@ -926,13 +952,18 @@ export default function AccountModal({
                         </span>
                         <span className="text-sky-300 font-bold text-xs flex items-center gap-1 mt-0.5">
                           <span>🌱</span>
-                          <span>{rank}</span>
-                          <span className="text-slate-400 text-[11px] font-normal">({playtime})</span>
+                          <span>{displayRank}</span>
+                          {!liveNotPlus && (
+                            <span className="text-slate-400 text-[11px] font-normal">({playtime})</span>
+                          )}
                         </span>
                       </div>
                     );
                   }
-                  const isRankReady = rankStr.includes('Rank Ready') || rankStr.includes('Tier');
+                  const isRankReady = liveIsPlus || rankStr.includes('Rank Ready');
+                  const displayRank = liveIsPlus && !rankStr.includes('Rank Ready')
+                    ? 'ปลด Plus แล้ว / พร้อมแรงค์'
+                    : rank;
                   return (
                     <div className={`p-3 rounded-xl border ${
                       isRankReady ? 'bg-amber-950/20 border-amber-500/40' : 'bg-slate-950 border-slate-800/80'
@@ -941,13 +972,13 @@ export default function AccountModal({
                         <span>ระดับ & เวลาเล่น</span>
                         {isRankReady && (
                           <span className="text-[9px] px-1.5 py-0.2 rounded bg-emerald-500/20 text-emerald-300 font-bold border border-emerald-500/30">
-                            พร้อมเล่นแรงค์ 80+
+                            {liveIsPlus ? 'ปลด Plus แล้ว / พร้อมแรงค์' : 'พร้อมเล่นแรงค์ 80+'}
                           </span>
                         )}
                       </span>
                       <span className="text-white font-bold text-xs flex items-center gap-1 mt-0.5">
-                        <span>🎖️</span>
-                        <span>{rank} ({playtime})</span>
+                        <span>{isRankReady ? '🎖️' : '🔍'}</span>
+                        <span>{isRankReady ? `${displayRank} (${playtime})` : displayRank}</span>
                       </span>
                     </div>
                   );

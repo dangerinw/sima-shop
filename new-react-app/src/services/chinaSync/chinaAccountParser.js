@@ -511,9 +511,9 @@ export function normalizeChinaAccount(rawItem, rawDetail = {}, config = {}) {
   const isStarter = fullCheck.includes('带初始') || fullCheck.includes('初始') || fullCheck.includes('withinit') || fullCheck.includes('chushi') || fullCheck.includes('白号') || fullCheck.includes('自抽');
   const isF2p = fullCheck.includes('免费版') || /\bf2p\b/i.test(fullCheck) || fullCheck.includes('不可排') || fullCheck.includes('不能排') || fullCheck.includes('未排位') || rawDetail.shifoupaiwei === '否' || rawDetail.shifoupaiwei === '0';
 
-  let rankTh = 'แรงค์ Tier 3 (Rank Ready Plus)';
-  let playtime = '800+ ชม.';
-  let playtimeEn = '800+ hrs';
+  let rankTh = 'เช็กสถานะแรงค์ & Plus ในรูปเกม';
+  let playtime = 'เช็กในรูปเกม';
+  let playtimeEn = 'Check in-game';
 
   if (isStarter) {
     rankTh = 'ไอดีเริ่มต้น Lv.1 (ยังไม่ถึงเวล 80 / ยังลงแรงค์ไม่ได้)';
@@ -524,10 +524,32 @@ export function normalizeChinaAccount(rawItem, rawDetail = {}, config = {}) {
     playtime = '10-50 ชม.';
     playtimeEn = '10-50 hrs';
   } else {
-    const survivalTier = rawDetail.shengcundengji || (title.includes('5阶段') ? '5阶段' : (title.includes('4阶段') ? '4阶段' : (title.includes('2阶段') ? '2阶段' : (title.includes('1阶段') ? '1阶段' : '3阶段'))));
-    rankTh = survivalTier.includes('5') ? 'แรงค์ Tier 5 (Rank Ready Plus)' : (survivalTier.includes('4') ? 'แรงค์ Tier 4 (Rank Ready Plus)' : (survivalTier.includes('2') ? 'แรงค์ Tier 2 (Rank Ready Plus)' : (survivalTier.includes('1') ? 'แรงค์ Tier 1 (Rank Ready Plus)' : 'แรงค์ Tier 3 (Rank Ready Plus)')));
-    playtime = survivalTier.includes('5') ? '1,500+ ชม.' : (survivalTier.includes('4') ? '1,000+ ชม.' : '800+ ชม.');
-    playtimeEn = survivalTier.includes('5') ? '1,500+ hrs' : (survivalTier.includes('4') ? '1,000+ hrs' : '800+ hrs');
+    const survivalTier = rawDetail.shengcundengji || (title.includes('5阶段') ? '5阶段' : (title.includes('4阶段') ? '4阶段' : (title.includes('3阶段') ? '3阶段' : (title.includes('2阶段') ? '2阶段' : (title.includes('1阶段') ? '1阶段' : '')))));
+    if (survivalTier.includes('5')) {
+      rankTh = 'แรงค์ Tier 5 (Rank Ready Plus)';
+      playtime = '1,500+ ชม.';
+      playtimeEn = '1,500+ hrs';
+    } else if (survivalTier.includes('4')) {
+      rankTh = 'แรงค์ Tier 4 (Rank Ready Plus)';
+      playtime = '1,000+ ชม.';
+      playtimeEn = '1,000+ hrs';
+    } else if (survivalTier.includes('3')) {
+      rankTh = 'แรงค์ Tier 3 (Rank Ready Plus)';
+      playtime = '800+ ชม.';
+      playtimeEn = '800+ hrs';
+    } else if (survivalTier.includes('2')) {
+      rankTh = 'แรงค์ Tier 2 (Rank Ready Plus)';
+      playtime = '400+ ชม.';
+      playtimeEn = '400+ hrs';
+    } else if (survivalTier.includes('1')) {
+      rankTh = (title.includes('排位') || rawDetail.shifoupaiwei === '是')
+        ? 'แรงค์ Tier 1 (Rank Ready Plus)'
+        : 'Survival Tier 1 (เช็กเวล 80 / Plus ในรูปเกม)';
+    } else if (title.includes('排位') || rawDetail.shifoupaiwei === '是') {
+      rankTh = 'พร้อมลงแรงค์ (Rank Ready Plus)';
+      playtime = 'ปลดแรงค์แล้ว';
+      playtimeEn = 'Rank Ready';
+    }
   }
 
   const translatedTitle = translateChinesePubgTitle(title);

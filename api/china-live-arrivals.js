@@ -173,8 +173,8 @@ module.exports = async function handler(req, res) {
         const isStarter = fullCheck.includes('带初始') || fullCheck.includes('初始') || fullCheck.includes('withinit') || fullCheck.includes('chushi') || fullCheck.includes('白号') || fullCheck.includes('自抽');
         const isF2p = fullCheck.includes('免费版') || /\bf2p\b/i.test(fullCheck) || fullCheck.includes('不可排') || fullCheck.includes('不能排') || fullCheck.includes('未排位');
 
-        let rankStr = 'แรงค์ Tier 3 (Rank Ready Plus)';
-        let playtimeStr = '800+ ชม.';
+        let rankStr = 'เช็กสถานะแรงค์ & Plus ในรูปเกม';
+        let playtimeStr = 'เช็กในรูปเกม';
         if (isStarter) {
           rankStr = 'ไอดีเริ่มต้น Lv.1 (ยังไม่ถึงเวล 80 / ยังลงแรงค์ไม่ได้)';
           playtimeStr = '1-10 ชม. (ไอดีเริ่มต้น)';
@@ -187,10 +187,19 @@ module.exports = async function handler(req, res) {
         } else if (rawTitle.includes('4阶段') || rawTitle.includes('四阶段')) {
           rankStr = 'แรงค์ Tier 4 (Rank Ready Plus)';
           playtimeStr = '1,000+ ชม.';
+        } else if (rawTitle.includes('3阶段') || rawTitle.includes('三阶段')) {
+          rankStr = 'แรงค์ Tier 3 (Rank Ready Plus)';
+          playtimeStr = '800+ ชม.';
         } else if (rawTitle.includes('2阶段') || rawTitle.includes('二阶段')) {
           rankStr = 'แรงค์ Tier 2 (Rank Ready Plus)';
+          playtimeStr = '400+ ชม.';
         } else if (rawTitle.includes('1阶段') || rawTitle.includes('一阶段')) {
-          rankStr = 'แรงค์ Tier 1 (Rank Ready Plus)';
+          rankStr = rawTitle.includes('排位')
+            ? 'แรงค์ Tier 1 (Rank Ready Plus)'
+            : 'Survival Tier 1 (เช็กเวล 80 / Plus ในรูปเกม)';
+        } else if (rawTitle.includes('排位') || rawTitle.includes('能否排位')) {
+          rankStr = 'พร้อมลงแรงค์ (Rank Ready Plus)';
+          playtimeStr = 'ปลดแรงค์แล้ว';
         }
 
         if (!itemMap.has(id)) {

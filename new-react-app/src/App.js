@@ -28,6 +28,55 @@ import { getNumericPrice } from './utils/currency';
 import { isSkinWithLevelMatchingAccount } from './utils/pubgSkinMatcher';
 import { WEAPON_MAP, isWeaponMatchingAccount } from './data/pubgWeapons';
 
+// Shared check for whether an account is genuinely Rank Ready (Plus unlocked / Tier >= 2+ verified)
+function isAccountRankReady(account, fullText) {
+  if (!account) return false;
+  const rankStr = String(account.rank || '');
+  const rankLower = rankStr.toLowerCase();
+  const isNotRankReady =
+    (rankStr && (
+      rankStr.includes('ไม่ถึงเวล 80') ||
+      rankStr.includes('ยังลงแรงค์ไม่ได้') ||
+      rankStr.includes('ไอดีเริ่มต้น') ||
+      rankStr.includes('ยังไม่ปลด Plus') ||
+      rankStr.includes('เช็กสถานะ') ||
+      rankStr.includes('ยังไม่ระบุ') ||
+      rankStr.includes('เช็กเวล 80') ||
+      rankStr.includes('Survival Tier 1') ||
+      rankStr.includes('CDK') ||
+      rankStr.includes('กล่อง')
+    )) ||
+    rankLower.includes('check rank') ||
+    fullText.includes('带初始') ||
+    fullText.includes('初始') ||
+    fullText.includes('withinit') ||
+    fullText.includes('chushi') ||
+    fullText.includes('白号') ||
+    fullText.includes('自抽') ||
+    fullText.includes('不可排') ||
+    fullText.includes('不能排') ||
+    fullText.includes('未排位') ||
+    fullText.includes('未满80') ||
+    fullText.includes('免费版') ||
+    /\bf2p\b/i.test(fullText);
+
+  if (isNotRankReady) return false;
+
+  const hasRankReadyTag = Array.isArray(account.tags) && account.tags.some(
+    (t) => String(t).toLowerCase().replace(/[-_\s]/g, '') === 'rankready'
+  );
+
+  return (
+    account.category === 'rank-ready' ||
+    hasRankReadyTag ||
+    rankLower.includes('rank ready') ||
+    fullText.includes('rank ready') ||
+    fullText.includes('พร้อมแรงค์') ||
+    fullText.includes('diamond') ||
+    fullText.includes('master')
+  );
+}
+
 // Cross-shop deduplication key helper for Chinese accounts
 function getCnDedupKey(acc) {
   if (!acc) return '';
@@ -654,35 +703,8 @@ function App() {
         smurf++;
       } else {
         all++;
-        const isNotRankReady = 
-          (a.rank && (
-            a.rank.includes('ไม่ถึงเวล 80') || 
-            a.rank.includes('ยังลงแรงค์ไม่ได้') || 
-            a.rank.includes('ไอดีเริ่มต้น') || 
-            a.rank.includes('ยังไม่ปลด Plus') || 
-            a.rank.includes('CDK') || 
-            a.rank.includes('กล่อง')
-          )) ||
-          fullText.includes('带初始') || 
-          fullText.includes('初始') || 
-          fullText.includes('withinit') || 
-          fullText.includes('chushi') || 
-          fullText.includes('白号') || 
-          fullText.includes('自抽') || 
-          fullText.includes('不可排') || 
-          fullText.includes('不能排') || 
-          fullText.includes('未排位') || 
-          fullText.includes('未满80') || 
-          fullText.includes('免费版') || 
-          /\bf2p\b/i.test(fullText);
-
         if (a.category === 'progressive' || fullText.includes('progressive') || fullText.includes('lv.') || fullText.includes('max') || fullText.includes('ปืนอัปเกรด')) progressive++;
-        if (!isNotRankReady && (
-          a.category === 'rank-ready' || 
-          (a.rank && (a.rank.toLowerCase().includes('rank ready') || a.rank.toLowerCase().includes('tier'))) || 
-          fullText.includes('rank ready') || 
-          fullText.includes('พร้อมแรงค์')
-        )) {
+        if (isAccountRankReady(a, fullText)) {
           rankReady++;
         }
         if (a.category === 'rare-skins' || fullText.includes('แรร์') || fullText.includes('bape') || fullText.includes('shroud') || fullText.includes('ทรงจีน') || fullText.includes('urus') || fullText.includes('aston') || fullText.includes('cayenne') || fullText.includes('lambo')) rareSkins++;
@@ -760,35 +782,9 @@ function App() {
           item.description
         ].filter(Boolean).join(' ').toLowerCase();
 
-        const isNotRankReady = 
-          (item.rank && (
-            item.rank.includes('ไม่ถึงเวล 80') || 
-            item.rank.includes('ยังลงแรงค์ไม่ได้') || 
-            item.rank.includes('ไอดีเริ่มต้น') || 
-            item.rank.includes('ยังไม่ปลด Plus') || 
-            item.rank.includes('CDK') || 
-            item.rank.includes('กล่อง')
-          )) ||
-          fullText.includes('带初始') || 
-          fullText.includes('初始') || 
-          fullText.includes('withinit') || 
-          fullText.includes('chushi') || 
-          fullText.includes('白号') || 
-          fullText.includes('自抽') || 
-          fullText.includes('不可排') || 
-          fullText.includes('不能排') || 
-          fullText.includes('未排位') || 
-          fullText.includes('未满80') || 
-          fullText.includes('免费版') || 
-          /\bf2p\b/i.test(fullText);
-
         const matchesKeywords = 
           (activeCategory === 'progressive' && (fullText.includes('progressive') || fullText.includes('lv.') || fullText.includes('max') || fullText.includes('ปืนอัปเกรด') || fullText.includes('เติบโต') || fullText.includes('ปืนโต') || fullText.includes('chroma'))) ||
-          (activeCategory === 'rank-ready' && !isNotRankReady && (
-            item.category === 'rank-ready' ||
-            (item.rank && (item.rank.toLowerCase().includes('rank ready') || item.rank.toLowerCase().includes('tier'))) ||
-            fullText.includes('rank ready') || fullText.includes('พร้อมแรงค์') || fullText.includes('diamond') || fullText.includes('master')
-          )) ||
+          (activeCategory === 'rank-ready' && isAccountRankReady(item, fullText)) ||
           (activeCategory === 'rare-skins' && (fullText.includes('แรร์') || fullText.includes('bape') || fullText.includes('shroud') || fullText.includes('ชุดแรร์') || fullText.includes('ทรงจีน') || fullText.includes('มัมมี่') || fullText.includes('urus') || fullText.includes('aston') || fullText.includes('cayenne') || fullText.includes('lambo')));
 
         if (!matchesDirect && !matchesTag && !matchesKeywords) return false;
@@ -825,29 +821,10 @@ function App() {
 
         const matchesAllTags = selectedTags.every((tagId) => {
           const targetTag = String(tagId).toLowerCase().replace(/[-_\s]/g, '');
+          if (targetTag === 'rankready') {
+            return isAccountRankReady(item, fullText);
+          }
           const matchesDirect = tagList.includes(targetTag);
-
-          const isNotRankReady = 
-            (item.rank && (
-              item.rank.includes('ไม่ถึงเวล 80') || 
-              item.rank.includes('ยังลงแรงค์ไม่ได้') || 
-              item.rank.includes('ไอดีเริ่มต้น') || 
-              item.rank.includes('ยังไม่ปลด Plus') || 
-              item.rank.includes('CDK') || 
-              item.rank.includes('กล่อง')
-            )) ||
-            fullText.includes('带初始') || 
-            fullText.includes('初始') || 
-            fullText.includes('withinit') || 
-            fullText.includes('chushi') || 
-            fullText.includes('白号') || 
-            fullText.includes('自抽') || 
-            fullText.includes('不可排') || 
-            fullText.includes('不能排') || 
-            fullText.includes('未排位') || 
-            fullText.includes('未满80') || 
-            fullText.includes('免费版') || 
-            /\bf2p\b/i.test(fullText);
 
           const matchesTagHeuristics =
             (targetTag === 'progressive' && (
@@ -864,12 +841,6 @@ function App() {
               fullText.includes('ประกัน') ||
               fullText.includes('1st hand') ||
               fullText.includes('warranty')
-            )) ||
-            (targetTag === 'rankready' && !isNotRankReady && (
-              item.category === 'rank-ready' ||
-              (item.rank && (item.rank.toLowerCase().includes('rank ready') || item.rank.toLowerCase().includes('tier'))) ||
-              fullText.includes('rank ready') ||
-              fullText.includes('พร้อมแรงค์')
             )) ||
             (targetTag === 'bape' && (
               item.category === 'rare-skins' ||
