@@ -34,8 +34,9 @@ export default async (req) => {
 
   const { accounts, sourceStats, totalTargetPages, totalFailedPages, elapsedMs } = await collectChinaStock({
     fetchAll: true,
-    concurrency: 3,
-    batchDelayMs: 350,
+    concurrency: 2,
+    batchDelayMs: 800,
+    mirrorPages: 15,
     cnyRateThb,
     cnyRateVnd,
     markupTier1Percent,

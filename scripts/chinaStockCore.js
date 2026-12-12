@@ -632,8 +632,10 @@ function classifyRankAndSanitize(rawTitle, rawOriginal, uniqueCode, titleTh, tit
 async function collectChinaStock(options = {}) {
   const fetchAll = options.fetchAll !== false;
   const maxPages = Number(options.pages || 9999);
-  const concurrency = Number(options.concurrency || 3);
-  const batchDelayMs = Number(options.batchDelayMs ?? 350);
+  const concurrency = Number(options.concurrency || 2);
+  const batchDelayMs = Number(options.batchDelayMs ?? 800);
+  const mirrorPages = Number(options.mirrorPages ?? 15);
+  const allMirrorsFull = Boolean(options.allMirrorsFull);
   const preloaded = Array.isArray(options.preloaded) ? options.preloaded : [];
   const onProgress = typeof options.onProgress === 'function' ? options.onProgress : null;
   const startTime = Date.now();
@@ -662,7 +664,7 @@ async function collectChinaStock(options = {}) {
         }
       }
       if (!dedupKey) {
-        dedupKey = 'CODE_' + cleanCode.toUpperCase();
+        dedupKey = `RAWID_${src.key}_${item.id || cleanCode}`;
       }
 
       if (seenDedupKeys.has(dedupKey)) return;
@@ -672,8 +674,12 @@ async function collectChinaStock(options = {}) {
       if (!uniqueCode.toLowerCase().startsWith(src.key.toLowerCase())) {
         uniqueCode = `${src.key.toUpperCase()}-${uniqueCode}`;
       }
-      const id = `CN-${uniqueCode}`;
-      if (accountMap.has(id)) return;
+      let id = `CN-${uniqueCode}`;
+      if (accountMap.has(id)) {
+        const existing = accountMap.get(id);
+        if (existing && String(existing.rawId) === String(item.id)) return;
+        id = item.id ? `CN-${uniqueCode}-${item.id}` : `CN-${uniqueCode}-${accountMap.size}`;
+      }
 
       const rmbPrice = Number(item.shoujia || 0);
       const priceInfo = calculateTieredPrice(rmbPrice, options);
@@ -724,12 +730,20 @@ async function collectChinaStock(options = {}) {
     });
   };
 
-  for (const src of SOURCES) {
+  for (let sIdx = 0; sIdx < SOURCES.length; sIdx++) {
+    const src = SOURCES[sIdx];
+    if (sIdx > 0) {
+      await new Promise((r) => setTimeout(r, 3000));
+    }
+
     const firstResp = await fetchSourcePage(src, 1);
     const firstPage = firstResp.data || {};
     const totalInMarket = firstPage.total || 0;
     const lastPageInMarket = firstPage.last_page || 1;
-    const targetPages = fetchAll ? lastPageInMarket : Math.min(Math.ceil(maxPages / SOURCES.length), lastPageInMarket);
+    const isRedundantMirror = sIdx > 0 && accountMap.size >= 8000 && !allMirrorsFull;
+    const targetPages = fetchAll
+      ? (isRedundantMirror ? Math.min(mirrorPages, lastPageInMarket) : lastPageInMarket)
+      : Math.min(Math.ceil(maxPages / SOURCES.length), lastPageInMarket);
     totalTargetPagesAll += targetPages;
 
     const failedPages = [];
@@ -749,10 +763,12 @@ async function collectChinaStock(options = {}) {
         batchPages.map(async (page) => ({ page, res: await fetchSourcePage(src, page) }))
       );
 
+      let batchFailed = false;
       results.forEach(({ page, res }) => {
         if (res.ok) {
           ingestPageData(src, res.data);
         } else {
+          batchFailed = true;
           failedPages.push(page);
         }
       });
@@ -764,17 +780,19 @@ async function collectChinaStock(options = {}) {
         onProgress({ src, p, endPage, targetPages, percent, totalCollected: accountMap.size, elapsedSec });
       }
 
-      if (batchDelayMs > 0 && p + concurrency <= targetPages) {
+      if (batchFailed) {
+        await new Promise((r) => setTimeout(r, 5000));
+      } else if (batchDelayMs > 0 && p + concurrency <= targetPages) {
         await new Promise((r) => setTimeout(r, batchDelayMs));
       }
     }
 
-    // Second-pass recovery for any rate-limited pages using low concurrency (3)
+    // Second-pass recovery for any rate-limited pages using low concurrency (2)
     let remainingFailed = [];
     if (failedPages.length > 0) {
-      await new Promise((r) => setTimeout(r, 1200));
-      for (let i = 0; i < failedPages.length; i += 3) {
-        const slice = failedPages.slice(i, i + 3);
+      await new Promise((r) => setTimeout(r, 4000));
+      for (let i = 0; i < failedPages.length; i += 2) {
+        const slice = failedPages.slice(i, i + 2);
         const retried = await Promise.all(
           slice.map(async (page) => ({ page, res: await fetchSourcePage(src, page, 3) }))
         );
@@ -785,6 +803,7 @@ async function collectChinaStock(options = {}) {
             remainingFailed.push(page);
           }
         });
+        await new Promise((r) => setTimeout(r, 1000));
       }
     }
 

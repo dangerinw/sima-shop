@@ -89,12 +89,7 @@ function getCnDedupKey(acc) {
     const mImg = acc.coverImg.match(/([0-9a-zA-Z_-]+\.(png|jpg|jpeg|webp))/i);
     if (mImg && !mImg[1].toLowerCase().startsWith('default')) return 'IMG_' + mImg[1].toLowerCase();
   }
-  const code = (acc.bianhao || acc.id || '')
-    .replace(/^CN-/, '')
-    .replace(/^(XMGG|XGKK|XF)-/i, '')
-    .trim()
-    .toUpperCase();
-  if (code && code.length >= 4) return 'CODE_' + code;
+  if (acc.id) return 'ID_' + acc.id;
   if (acc.rawBianhao) return 'RAW_' + acc.rawBianhao.trim();
   return acc.id;
 }

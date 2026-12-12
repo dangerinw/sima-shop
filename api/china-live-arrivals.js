@@ -162,7 +162,7 @@ module.exports = async function handler(req, res) {
           if (mImg && !mImg[1].startsWith('default')) dedupKey = `IMG_${mImg[1].toLowerCase()}`;
         }
         if (!dedupKey) {
-          dedupKey = `CODE_${cleanCode.toUpperCase()}`;
+          dedupKey = `RAWID_${src.key}_${item.id || cleanCode}`;
         }
 
         if (seenDedupKeys.has(dedupKey)) continue;
@@ -171,7 +171,12 @@ module.exports = async function handler(req, res) {
         if (priceTHB < 500) continue;
 
         const priceVND = Math.round((rawVnd * (1 + activeMarkup / 100)) / 1000) * 1000;
-        const id = `CN-${src.key.toUpperCase()}-${cleanCode}`;
+        let id = `CN-${src.key.toUpperCase()}-${cleanCode}`;
+        if (itemMap.has(id)) {
+          const existing = itemMap.get(id);
+          if (existing && String(existing.rawId) === String(item.id)) continue;
+          id = item.id ? `${id}-${item.id}` : `${id}-${itemMap.size}`;
+        }
 
         const rawTitle = item.title || '';
         const fullCheck = `${rawTitle} ${item.bianhao || ''} ${cleanCode}`.toLowerCase();
