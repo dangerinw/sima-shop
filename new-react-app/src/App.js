@@ -528,6 +528,79 @@ function App() {
     };
   }, [refreshChinaStock]);
 
+  // Live China upstream search fallback so colliding/fresh listings (e.g. "Mao") appear immediately on search
+  const liveSearchCacheRef = useRef(new Map());
+  useEffect(() => {
+    const q = searchQuery.trim();
+    if (q.length < 2 || activeRegion === 'th' || activeRegion === 'vn') return;
+
+    const normalizedKey = q.toLowerCase();
+    if (liveSearchCacheRef.current.has(normalizedKey)) return;
+
+    const timer = setTimeout(async () => {
+      try {
+        const searchParams = new URLSearchParams({
+          q,
+          cnyRateThb: String(storeSettings.chinaCnyRateThb || 5.2),
+          mode: String(storeSettings.chinaMarkupMode || 'tiered'),
+          threshold: String(storeSettings.chinaMarkupThreshold || 100000),
+          tier1: String(storeSettings.chinaMarkupTier1Percent ?? 10),
+          tier2: String(storeSettings.chinaMarkupTier2Percent ?? 13),
+          markupPercent: String(storeSettings.chinaMarkupPercent ?? 10)
+        });
+        const res = await fetch(`/api/china-search?${searchParams.toString()}`);
+        if (!res.ok) return;
+        const data = await res.json();
+        const liveHits = Array.isArray(data?.items) ? data.items : [];
+        liveSearchCacheRef.current.set(normalizedKey, true);
+        if (liveHits.length === 0) return;
+
+        setAccounts((prev) => {
+          const map = new Map();
+          const seenCnKeys = new Set();
+          prev.forEach((a) => {
+            if (!a || !a.id) return;
+            map.set(a.id, a);
+            if (a.region === 'cn') {
+              const dk = getCnDedupKey(a);
+              if (dk) seenCnKeys.add(dk);
+            }
+          });
+
+          let added = 0;
+          liveHits.forEach((acc) => {
+            const priced = calculateCnPricing(acc);
+            if (Number(priced.priceTHB) < 500) return;
+            const dk = getCnDedupKey(priced);
+            if (dk && seenCnKeys.has(dk)) return;
+            if (map.has(priced.id)) {
+              const existing = map.get(priced.id);
+              if (existing && String(existing.rawId) === String(priced.rawId)) return;
+              priced.id = priced.rawId ? `${priced.id}-${priced.rawId}` : `${priced.id}-${map.size}`;
+            }
+            if (dk) seenCnKeys.add(dk);
+            map.set(priced.id, priced);
+            added++;
+          });
+
+          return added > 0 ? Array.from(map.values()) : prev;
+        });
+      } catch (_) {}
+    }, 450);
+
+    return () => clearTimeout(timer);
+  }, [
+    searchQuery,
+    activeRegion,
+    calculateCnPricing,
+    storeSettings.chinaCnyRateThb,
+    storeSettings.chinaMarkupMode,
+    storeSettings.chinaMarkupThreshold,
+    storeSettings.chinaMarkupTier1Percent,
+    storeSettings.chinaMarkupTier2Percent,
+    storeSettings.chinaMarkupPercent
+  ]);
+
   // Admin Authentication State
   const [isAdminLoggedIn, setIsAdminLoggedIn] = useState(() => {
     return sessionStorage.getItem('sima_admin_auth') === 'true';
@@ -859,6 +932,7 @@ function App() {
         item.rawBianhao,
         item.rawId,
         item.title,
+        item.rawTitle,
         item.title_th,
         item.title_en,
         item.gunLevel,
@@ -918,7 +992,7 @@ function App() {
 
       // 6. Multi-term Search match (supports multiple guns/skins: "AUG M416", "AUG, Beryl", "หมูชมพู กระทิงทอง", "AWM Kar98")
       if (searchQuery.trim()) {
-        const terms = searchQuery.toLowerCase().split(/[\s,+/|]+/).map((t) => t.trim()).filter(Boolean);
+        const terms = searchQuery.toLowerCase().split(/[\s,+/|]+/).map((t) => t.replace(/^#/, '').trim()).filter(Boolean);
         if (terms.length > 0) {
           const allMatched = terms.every((term) => {
             if (fullCorpus.includes(term)) return true;
