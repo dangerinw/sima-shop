@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { translateChinesePubgTitle } from '../services/chinaSync/chinaAccountParser';
 import { formatCurrencyPrice } from '../utils/currency';
+import { getProxiedChinaImageUrl } from '../utils/chinaImage';
 
 // In-memory cache for ultra-fast instant opening of account detail images (0ms on revisit)
 const clientDetailCache = new Map();
@@ -200,12 +201,14 @@ export default function AccountModal({
       setLiveSpecs(cached.specs);
     }
 
-    const initialCover = cached?.coverImg || account.coverImg || account.images?.[0] || '';
+    const rawInitialCover = cached?.coverImg || account.coverImg || account.images?.[0] || '';
+    const initialCover = getProxiedChinaImageUrl(rawInitialCover, account);
     setCoverImg(initialCover);
 
-    const initialDetails = (cached?.detailImages && cached.detailImages.length > 0)
+    const rawInitialDetails = (cached?.detailImages && cached.detailImages.length > 0)
       ? cached.detailImages
       : (account.detailImages || (account.images && account.images.length > 1 ? account.images.slice(1) : []));
+    const initialDetails = rawInitialDetails.map((imgUrl) => getProxiedChinaImageUrl(imgUrl, account));
     setDetailImages(initialDetails);
     
     // Check if package/smurf
@@ -247,14 +250,21 @@ export default function AccountModal({
               setLiveSpecs(data.specs);
               account.liveSpecs = data.specs;
             }
-            if (data.coverImg && !initialCover) {
-              setCoverImg(data.coverImg);
-              account.coverImg = data.coverImg;
+            const proxiedCover = data.coverImg
+              ? getProxiedChinaImageUrl(data.coverImg, data.source || account)
+              : '';
+            const proxiedDetails = Array.isArray(data.detailImages)
+              ? data.detailImages.map((imgUrl) => getProxiedChinaImageUrl(imgUrl, data.source || account))
+              : [];
+
+            if (proxiedCover && !initialCover) {
+              setCoverImg(proxiedCover);
+              account.coverImg = proxiedCover;
             }
-            if (data.detailImages && data.detailImages.length > 0) {
-              setDetailImages(data.detailImages);
-              account.detailImages = data.detailImages;
-              clientDetailCache.set(cacheKey, { rawId: data.rawId, specs: data.specs, coverImg: data.coverImg || initialCover, detailImages: data.detailImages });
+            if (proxiedDetails.length > 0) {
+              setDetailImages(proxiedDetails);
+              account.detailImages = proxiedDetails;
+              clientDetailCache.set(cacheKey, { rawId: data.rawId, specs: data.specs, coverImg: proxiedCover || initialCover, detailImages: proxiedDetails });
               setActiveTab('detail');
             } else {
               clientDetailCache.set(cacheKey, { rawId: data.rawId, specs: data.specs, coverImg: initialCover, detailImages: [] });
@@ -306,9 +316,13 @@ export default function AccountModal({
             setLiveSpecs(data.specs);
             account.liveSpecs = data.specs;
           }
-          setDetailImages(data.detailImages);
-          account.detailImages = data.detailImages;
-          clientDetailCache.set(cacheKey, { rawId: data.rawId, specs: data.specs, coverImg: data.coverImg || coverImg, detailImages: data.detailImages });
+          const proxiedCover = data.coverImg
+            ? getProxiedChinaImageUrl(data.coverImg, data.source || account)
+            : coverImg;
+          const proxiedDetails = data.detailImages.map((imgUrl) => getProxiedChinaImageUrl(imgUrl, data.source || account));
+          setDetailImages(proxiedDetails);
+          account.detailImages = proxiedDetails;
+          clientDetailCache.set(cacheKey, { rawId: data.rawId, specs: data.specs, coverImg: proxiedCover, detailImages: proxiedDetails });
           setActiveTab('detail');
         } else {
           setActiveTab('cover');
@@ -437,7 +451,7 @@ export default function AccountModal({
   const currentDetailImg = detailImages[0] || '';
   const activeImageUrl = activeTab === 'detail' && currentDetailImg 
     ? currentDetailImg 
-    : (coverImg || account.images?.[0] || '');
+    : (coverImg || getProxiedChinaImageUrl(account.images?.[0] || '', account));
 
   return (
     <>
@@ -834,7 +848,6 @@ export default function AccountModal({
                         alt={title}
                         className="w-full h-full max-h-[62vh] object-contain transition-all duration-300 cursor-zoom-in"
                         onClick={() => setIsLightboxOpen(true)}
-                        referrerPolicy="no-referrer"
                       />
                     ) : (
                       <div className="flex flex-col items-center justify-center p-8 text-center text-slate-500">

@@ -434,18 +434,31 @@ export function extractGunLevels(title = '') {
 export function calculateTieredPrice(rmbPrice, config = {}) {
   const {
     cnyRateThb = 5.2,
-    cnyRateVnd = 3700
+    cnyRateVnd = 3700,
+    markupMode = 'tiered',
+    markupThreshold = 100000,
+    markupTier1Percent = 10,
+    markupTier2Percent = 13,
+    markupPercent = 10
   } = config;
 
   const rawRmb = Number(rmbPrice || 0);
   const rawThb = rawRmb * Number(cnyRateThb || 5.2);
   const rawVnd = rawRmb * Number(cnyRateVnd || 3700);
+  const threshold = Number(markupThreshold || 100000);
+  const tier1Pct = Number(markupTier1Percent ?? 10);
+  const tier2Pct = Number(markupTier2Percent ?? 13);
+  const flatPct = Number(markupPercent ?? 10);
 
   let priceTHB = 0;
   let profitTHB = 0;
   let activeMarkupPercent = 0;
 
-  if (rawThb < 500) {
+  if (markupMode === 'flat') {
+    activeMarkupPercent = flatPct;
+    profitTHB = Math.round(rawThb * (flatPct / 100));
+    priceTHB = Math.round((rawThb * (1 + flatPct / 100)) / 10) * 10;
+  } else if (rawThb < 500) {
     // ไอดีต่ำกว่า 500 + 50 บาท
     profitTHB = 50;
     priceTHB = Math.round((rawThb + 50) / 10) * 10;
@@ -455,19 +468,17 @@ export function calculateTieredPrice(rmbPrice, config = {}) {
     profitTHB = 100;
     priceTHB = Math.round((rawThb + 100) / 10) * 10;
     activeMarkupPercent = rawThb > 0 ? Math.round((100 / rawThb) * 100) : 0;
-  } else if (rawThb < 100000) {
-    // ต่ำกว่า 100000 + 10%
-    activeMarkupPercent = 10;
-    profitTHB = Math.round(rawThb * 0.10);
-    priceTHB = Math.round((rawThb * 1.10) / 10) * 10;
+  } else if (rawThb < threshold) {
+    activeMarkupPercent = tier1Pct;
+    profitTHB = Math.round(rawThb * (tier1Pct / 100));
+    priceTHB = Math.round((rawThb * (1 + tier1Pct / 100)) / 10) * 10;
   } else {
-    // มากกว่า 100000 + 13%
-    activeMarkupPercent = 13;
-    profitTHB = Math.round(rawThb * 0.13);
-    priceTHB = Math.round((rawThb * 1.13) / 10) * 10;
+    activeMarkupPercent = tier2Pct;
+    profitTHB = Math.round(rawThb * (tier2Pct / 100));
+    priceTHB = Math.round((rawThb * (1 + tier2Pct / 100)) / 10) * 10;
   }
 
-  const multiplier = rawThb > 0 ? priceTHB / rawThb : 1.10;
+  const multiplier = rawThb > 0 ? priceTHB / rawThb : (1 + (markupMode === 'flat' ? flatPct : tier1Pct) / 100);
   const priceVND = Math.round((rawVnd * multiplier) / 1000) * 1000;
 
   return {

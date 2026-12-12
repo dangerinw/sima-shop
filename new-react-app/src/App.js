@@ -27,6 +27,7 @@ import { dbService } from './services/dbService';
 import { getNumericPrice } from './utils/currency';
 import { isSkinWithLevelMatchingAccount } from './utils/pubgSkinMatcher';
 import { WEAPON_MAP, isWeaponMatchingAccount } from './data/pubgWeapons';
+import { calculateTieredPrice } from './services/chinaSync/chinaAccountParser';
 
 // Shared check for whether an account is genuinely Rank Ready (Plus unlocked / Tier >= 2+ verified)
 function isAccountRankReady(account, fullText) {
@@ -355,51 +356,37 @@ function App() {
   const [isStockRefreshing, setIsStockRefreshing] = useState(false);
   const [lastStockUpdated, setLastStockUpdated] = useState(() => new Date());
 
-  // Dynamic Tiered Price Markup Calculator for CN accounts (Universal 4-Tier Rates)
+  // Dynamic Tiered/Flat Price Markup Calculator for CN accounts honoring Admin settings
   const calculateCnPricing = useCallback((acc) => {
     if (!acc.rmbPrice) return acc;
-    const rawRmb = Number(acc.rmbPrice || 0);
-    const rawThb = rawRmb * Number(storeSettings.chinaCnyRateThb || 5.2);
-    const rawVnd = rawRmb * Number(storeSettings.chinaCnyRateVnd || 3700);
-
-    let priceTHB = 0;
-    let profitTHB = 0;
-    let activeMarkup = 0;
-
-    if (rawThb < 500) {
-      profitTHB = 50;
-      priceTHB = Math.round((rawThb + 50) / 10) * 10;
-      activeMarkup = rawThb > 0 ? Math.round((50 / rawThb) * 100) : 0;
-    } else if (rawThb < 1000) {
-      profitTHB = 100;
-      priceTHB = Math.round((rawThb + 100) / 10) * 10;
-      activeMarkup = rawThb > 0 ? Math.round((100 / rawThb) * 100) : 0;
-    } else if (rawThb < 100000) {
-      activeMarkup = 10;
-      profitTHB = Math.round(rawThb * 0.10);
-      priceTHB = Math.round((rawThb * 1.10) / 10) * 10;
-    } else {
-      activeMarkup = 13;
-      profitTHB = Math.round(rawThb * 0.13);
-      priceTHB = Math.round((rawThb * 1.13) / 10) * 10;
-    }
-
-    const multiplier = rawThb > 0 ? priceTHB / rawThb : 1.10;
-    const priceVND = Math.round((rawVnd * multiplier) / 1000) * 1000;
+    const priceInfo = calculateTieredPrice(acc.rmbPrice, {
+      cnyRateThb: Number(storeSettings.chinaCnyRateThb || 5.2),
+      cnyRateVnd: Number(storeSettings.chinaCnyRateVnd || 3700),
+      markupMode: storeSettings.chinaMarkupMode || 'tiered',
+      markupThreshold: Number(storeSettings.chinaMarkupThreshold || 100000),
+      markupTier1Percent: Number(storeSettings.chinaMarkupTier1Percent ?? 10),
+      markupTier2Percent: Number(storeSettings.chinaMarkupTier2Percent ?? 13),
+      markupPercent: Number(storeSettings.chinaMarkupPercent ?? 10)
+    });
 
     return {
       ...acc,
-      priceTHB,
-      priceVND,
-      originalPriceTHB: Math.round(priceTHB * 1.15),
-      originalPriceVND: Math.round(priceVND * 1.15),
-      markupAppliedPercent: activeMarkup,
-      profitTHB,
+      priceTHB: priceInfo.priceTHB,
+      priceVND: priceInfo.priceVND,
+      originalPriceTHB: priceInfo.originalPriceTHB,
+      originalPriceVND: priceInfo.originalPriceVND,
+      markupAppliedPercent: priceInfo.activeMarkupPercent,
+      profitTHB: priceInfo.profitTHB,
       isSold: Boolean(acc.isSold || soldAccountIds.includes(acc.id))
     };
   }, [
     storeSettings.chinaCnyRateThb,
     storeSettings.chinaCnyRateVnd,
+    storeSettings.chinaMarkupMode,
+    storeSettings.chinaMarkupThreshold,
+    storeSettings.chinaMarkupTier1Percent,
+    storeSettings.chinaMarkupTier2Percent,
+    storeSettings.chinaMarkupPercent,
     soldAccountIds
   ]);
 
@@ -435,8 +422,17 @@ function App() {
           .catch(() => null);
       }
 
-      // 2. Query Vercel live serverless proxy for new arrivals (Lightweight ~10-20KB only!)
-      const livePromise = fetch(`/api/china-live-arrivals?pages=2&cnyRateThb=${storeSettings.chinaCnyRateThb || 5.2}&tier1=${storeSettings.chinaMarkupTier1Percent ?? 10}&tier2=${storeSettings.chinaMarkupTier2Percent ?? 13}`)
+      // 2. Query live serverless proxy for new arrivals (Lightweight ~10-20KB only!)
+      const liveParams = new URLSearchParams({
+        pages: '2',
+        cnyRateThb: String(storeSettings.chinaCnyRateThb || 5.2),
+        mode: String(storeSettings.chinaMarkupMode || 'tiered'),
+        threshold: String(storeSettings.chinaMarkupThreshold || 100000),
+        tier1: String(storeSettings.chinaMarkupTier1Percent ?? 10),
+        tier2: String(storeSettings.chinaMarkupTier2Percent ?? 13),
+        markupPercent: String(storeSettings.chinaMarkupPercent ?? 10)
+      });
+      const livePromise = fetch(`/api/china-live-arrivals?${liveParams.toString()}`)
         .then((res) => (res.ok ? res.json() : null))
         .catch(() => null);
 
@@ -511,7 +507,7 @@ function App() {
     } finally {
       setIsStockRefreshing(false);
     }
-  }, [calculateCnPricing, storeSettings.chinaCnyRateThb, storeSettings.chinaMarkupTier1Percent, storeSettings.chinaMarkupTier2Percent]);
+  }, [calculateCnPricing, storeSettings.chinaCnyRateThb, storeSettings.chinaMarkupMode, storeSettings.chinaMarkupThreshold, storeSettings.chinaMarkupTier1Percent, storeSettings.chinaMarkupTier2Percent, storeSettings.chinaMarkupPercent]);
 
   // Auto-refresh lifecycle: Initial fetch (with static stock) + Interval (live arrivals every 10 mins)
   useEffect(() => {

@@ -109,8 +109,10 @@ module.exports = async function handler(req, res) {
     const pages = Math.min(parseInt(req.query.pages || '2', 10), 3);
     const cnyRateThb = parseFloat(req.query.cnyRateThb || '5.2');
     const cnyRateVnd = parseFloat(req.query.cnyRateVnd || '3700');
-    const markupTier1 = parseFloat(req.query.tier1 || '10');
-    const markupTier2 = parseFloat(req.query.tier2 || '13');
+    const markupMode = String(req.query.mode || 'tiered').toLowerCase();
+    const markupTier1 = parseFloat(req.query.tier1 ?? '10');
+    const markupTier2 = parseFloat(req.query.tier2 ?? '13');
+    const markupPercent = parseFloat(req.query.markupPercent ?? '10');
     const threshold = parseFloat(req.query.threshold || '100000');
 
     // Fetch across all 3 stores concurrently
@@ -136,18 +138,21 @@ module.exports = async function handler(req, res) {
         
         let priceTHB = 0;
         let activeMarkup = 0;
-        if (rawThb < 500) {
+        if (markupMode === 'flat') {
+          activeMarkup = markupPercent;
+          priceTHB = Math.round((rawThb * (1 + markupPercent / 100)) / 10) * 10;
+        } else if (rawThb < 500) {
           priceTHB = Math.round((rawThb + 50) / 10) * 10;
           activeMarkup = rawThb > 0 ? Math.round((50 / rawThb) * 100) : 0;
         } else if (rawThb < 1000) {
           priceTHB = Math.round((rawThb + 100) / 10) * 10;
           activeMarkup = rawThb > 0 ? Math.round((100 / rawThb) * 100) : 0;
-        } else if (rawThb < 100000) {
-          priceTHB = Math.round((rawThb * 1.10) / 10) * 10;
-          activeMarkup = 10;
+        } else if (rawThb < threshold) {
+          activeMarkup = markupTier1;
+          priceTHB = Math.round((rawThb * (1 + markupTier1 / 100)) / 10) * 10;
         } else {
-          priceTHB = Math.round((rawThb * 1.13) / 10) * 10;
-          activeMarkup = 13;
+          activeMarkup = markupTier2;
+          priceTHB = Math.round((rawThb * (1 + markupTier2 / 100)) / 10) * 10;
         }
 
         // Cross-shop deduplication key to eliminate duplicate listings

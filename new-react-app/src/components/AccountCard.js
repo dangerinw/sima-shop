@@ -1,6 +1,7 @@
 import React from 'react';
 import { translateChinesePubgTitle } from '../services/chinaSync/chinaAccountParser';
 import { formatCurrencyPrice } from '../utils/currency';
+import { getProxiedChinaImageUrl, attachProxyFallback } from '../utils/chinaImage';
 
 export default function AccountCard({ account, currency, lang, t, onSelect, cnyRateThb = 5.2 }) {
   const formatPrice = (vnd, thb) => formatCurrencyPrice({ vnd, thb, currency, cnyRateThb });
@@ -18,7 +19,8 @@ export default function AccountCard({ account, currency, lang, t, onSelect, cnyR
   const rawGun = lang === 'th' ? (account.gunLevel_th || 'ปืนอัปเกรด Progressive') : (account.gunLevel_en || 'Progressive Weapons');
   const gunLevel = (isPackageOrSmurf || lang !== 'th') ? rawGun : translateChinesePubgTitle(rawGun);
   const warranty = lang === 'th' ? (account.warranty_th || 'มีประกันมือ 1 แท้ (ปลอดภัย 100% ไม่ดึงคืน)') : (account.warranty_en || '1st Hand Owner Warranty');
-  const coverImage = account.coverImg || account.images?.[0];
+  const rawCoverImage = account.coverImg || account.images?.[0];
+  const coverImage = getProxiedChinaImageUrl(rawCoverImage, account);
 
   // Determine if account is pulled from external API vs posted by our shop
   const isApiStock = Boolean(
@@ -94,7 +96,7 @@ export default function AccountCard({ account, currency, lang, t, onSelect, cnyR
             alt={title}
             className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-300 opacity-90"
             loading="lazy"
-            referrerPolicy="no-referrer"
+            onError={(e) => attachProxyFallback(e, rawCoverImage, account)}
           />
         )}
         

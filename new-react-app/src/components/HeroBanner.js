@@ -1,5 +1,6 @@
 import React from 'react';
 import { formatCurrencyPrice } from '../utils/currency';
+import { getProxiedChinaImageUrl } from '../utils/chinaImage';
 
 export default function HeroBanner({ currency, lang, t, onOpenAccount, hotAccount, deliveredCount = 0, storeSettings = {}, onOpenRules }) {
   const formatPrice = (vnd, thb) => formatCurrencyPrice({
@@ -17,9 +18,10 @@ export default function HeroBanner({ currency, lang, t, onOpenAccount, hotAccoun
     ? `${deliveredCount.toLocaleString()}+`
     : '1,850+';
 
-  const accountImg = hotAccount?.coverImg || 
+  const rawAccountImg = hotAccount?.coverImg || 
     (hotAccount?.images && hotAccount.images.length > 0 ? hotAccount.images[0] : null) || 
     '/images/hot-deal-showcase.jpg';
+  const accountImg = getProxiedChinaImageUrl(rawAccountImg, hotAccount);
 
   const discountPercent = (hotAccount?.originalPriceTHB && hotAccount?.priceTHB && hotAccount.originalPriceTHB > hotAccount.priceTHB)
     ? Math.round(((hotAccount.originalPriceTHB - hotAccount.priceTHB) / hotAccount.originalPriceTHB) * 100)
